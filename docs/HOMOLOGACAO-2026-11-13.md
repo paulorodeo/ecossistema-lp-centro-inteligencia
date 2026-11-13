@@ -39,3 +39,18 @@ Confirmacao do plano efetivo e consumo de franquia permanecem pendentes; nao dec
 Antes da primeira exposicao, Access deve proteger todos os caminhos e o Worker precisa rejeitar identidade ausente/forjada.
 Primeiro deploy pode ser retirado desabilitando somente seu workers.dev; preservar D1 e exportacoes. Rollback Worker nao reverte dados.
 Pendente: upload Worker, testes HTTP remotos autenticados/negados, revogacao, backup/exportacao e restore remoto isolado, verificacao de custos, CI, QA navegador atual e checklist final G0-G5.
+
+## Diagnostico do dominio de producao (13/11/2026)
+O usuario vinculou ecosistema-lp.topleo.app ao Worker centro-inteligencia-hml (Worker Domain ID ef6fd394abe94f12645e1c5e9a36cbb5431b91d6). DNS AAAA proxy read_only 100:: foi criado pela Cloudflare. HTTP anonimo redireciona para lively-art-6d4f.cloudflareaccess.com; o Worker de homologacao tambem rejeita host alternativo. Por isso a pagina nao e publica.
+O plano de correcao e criar um D1 exclusivo de producao, aplicar migration 0001, implantar centro-inteligencia-prod e trocar somente o Worker Domain ecosistema-lp.topleo.app para esse Worker. O release proposto tem assets e SSR publicos, API publica sanitizada, endpoints internos 404 e rejeicao de outros hostnames. A mudanca remota de producao aguarda aceite final especifico conforme autorizacao recebida.
+
+## Gate ADR-002 para esta release
+- G0: repositorio privado, arquitetura e rotas documentadas; responsavel operacional nominal da producao ainda pendente.
+- G1: tipos, testes, build e workerd local aprovados; homologacao HTTP autenticada ainda pendente.
+- G2: homologacao protegida por Access e teste anonimo redireciona; producao fecha rotas internas e exige revisao de conteudo e rate limiting publico antes da troca.
+- G3: D1 homologacao migrado e imutabilidade/atomicidade comprovadas; backup/restore remoto e alertas ainda pendentes.
+- G4: SSR local aprovado; SEO/canonical e revisao editorial do resumo publico pendentes.
+- G5: nao atendido; aceite do responsavel e validacao HTTP real de producao apos troca ainda pendentes.
+
+## Retorno da alteracao do dominio
+Registrar o Worker Domain atual e version ID antes da troca. Se houver falha, reassociar ecosistema-lp.topleo.app ao Worker centro-inteligencia-hml e confirmar o redirecionamento Access. Nao remover D1 antigo nem reverter dados por deploy. Restaurar D1 de producao somente por procedimento separado, a partir de exportacao validada e em destino isolado.

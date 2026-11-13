@@ -1,6 +1,6 @@
 # Estado da homologacao - 13/11/2026
 
-Consulte [a execucao atual](docs/HOMOLOGACAO-2026-11-13.md). Os relatos abaixo preservam o historico e nao substituem as evidencias atuais. Producao ainda nao publicada.
+Consulte [a execucao atual](docs/HOMOLOGACAO-2026-11-13.md). Os relatos abaixo preservam o historico e nao substituem as evidencias atuais. O dominio de producao foi ligado pelo usuario ao Worker de homologacao e continua protegido por Access; a release publica esta preparada e aguarda gates finais.
 
 # Centro de Inteligência — Ecossistema Luciano Pires
 

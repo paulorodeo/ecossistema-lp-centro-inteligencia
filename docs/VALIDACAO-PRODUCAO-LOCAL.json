@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-13T09:44:26.839Z",
+  "passed": true,
+  "checks": [
+    "SSR public 200",
+    "health 200",
+    "public API sanitized",
+    "internal events 404",
+    "audit 404",
+    "alternate host 403"
+  ],
+  "bundleSha256": "d9763198cd2021a732305ea2d9705df825455c2ef637a9a4940feb0b3bf02995",
+  "scope": "Production-mode workerd local with disposable D1. Not remote production validation."
+}
