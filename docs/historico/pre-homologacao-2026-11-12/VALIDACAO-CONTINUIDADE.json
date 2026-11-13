@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0.0",
+  "recordedAt": "2026-11-12T13:26:06.126Z",
+  "source": "local-check-runner",
+  "sourceHash": "2b728e2581804d58981bfddea90d125c383de959404ac46a2472f4028603ee44",
+  "scope": "MVP local: tipos, domínio/API, build e SSR em processo. Não inclui navegador, transporte HTTP real, workerd, D1 remoto, homologação ou produção.",
+  "passed": true,
+  "results": [
+    {
+      "id": "types",
+      "passed": true,
+      "exitCode": 0,
+      "executionError": null,
+      "tests": null
+    },
+    {
+      "id": "domain-api",
+      "passed": true,
+      "exitCode": 0,
+      "executionError": null,
+      "tests": 13
+    },
+    {
+      "id": "build",
+      "passed": true,
+      "exitCode": 0,
+      "executionError": null,
+      "tests": null
+    },
+    {
+      "id": "ssr",
+      "passed": true,
+      "exitCode": 0,
+      "executionError": null,
+      "tests": 4
+    },
+    {
+      "id": "public-scan",
+      "passed": true,
+      "exitCode": 0,
+      "executionError": null,
+      "tests": null
+    }
+  ],
+  "limitations": [
+    "Este runner não executa navegador, HTTP real, workerd ou D1 remoto; consultar relatórios específicos.",
+    "O resultado não comprova homologação remota nem publicação."
+  ]
+}

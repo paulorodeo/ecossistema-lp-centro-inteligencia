@@ -1,0 +1,610 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "lastVerifiedAt",
+    "audience",
+    "project",
+    "modules",
+    "events",
+    "evidence",
+    "decisions",
+    "risks"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "lastVerifiedAt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "audience": {
+      "enum": [
+        "public",
+        "client",
+        "development"
+      ]
+    },
+    "project": {
+      "type": "object"
+    },
+    "modules": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/Module"
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "readerToken": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Credencial de leitura com papel cliente ou desenvolvimento. Nunca concede escrita."
+      }
+    },
+    "schemas": {
+      "EventInput": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "schemaVersion",
+          "id",
+          "occurredAt",
+          "source",
+          "moduleId",
+          "dimension",
+          "state",
+          "summary",
+          "visibility",
+          "evidenceIds"
+        ],
+        "properties": {
+          "schemaVersion": {
+            "const": "1.0.0"
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._-]{0,95}$"
+          },
+          "occurredAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "source": {
+            "type": "string"
+          },
+          "moduleId": {
+            "enum": [
+              "governanca",
+              "portal",
+              "fundacao",
+              "wordpress",
+              "identidade",
+              "relacionamento",
+              "inteligencia",
+              "bule"
+            ]
+          },
+          "dimension": {
+            "enum": [
+              "documentation",
+              "implementation",
+              "tests",
+              "homologation",
+              "production",
+              "validation"
+            ]
+          },
+          "state": {
+            "enum": [
+              "nao_verificado",
+              "planejado",
+              "em_desenvolvimento",
+              "implementado",
+              "testado",
+              "homologado",
+              "publicado",
+              "validado"
+            ]
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "visibility": {
+            "enum": [
+              "public",
+              "client",
+              "development"
+            ]
+          },
+          "evidenceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 20
+          },
+          "supersedes": {
+            "type": "string"
+          }
+        }
+      },
+      "Module": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "description",
+          "owner",
+          "nextStep",
+          "states"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "owner": {
+            "type": "string"
+          },
+          "nextStep": {
+            "type": "string"
+          },
+          "states": {
+            "type": "object",
+            "required": [
+              "documentation",
+              "implementation",
+              "tests",
+              "homologation",
+              "production",
+              "validation"
+            ],
+            "properties": {
+              "documentation": {
+                "type": "object",
+                "required": [
+                  "state",
+                  "eventId",
+                  "verifiedAt",
+                  "evidenceIds"
+                ],
+                "properties": {
+                  "state": {
+                    "enum": [
+                      "nao_verificado",
+                      "planejado",
+                      "em_desenvolvimento",
+                      "implementado",
+                      "testado",
+                      "homologado",
+                      "publicado",
+                      "validado"
+                    ]
+                  },
+                  "eventId": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "verifiedAt": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "additionalProperties": false
+              },
+              "implementation": {
+                "type": "object",
+                "required": [
+                  "state",
+                  "eventId",
+                  "verifiedAt",
+                  "evidenceIds"
+                ],
+                "properties": {
+                  "state": {
+                    "enum": [
+                      "nao_verificado",
+                      "planejado",
+                      "em_desenvolvimento",
+                      "implementado",
+                      "testado",
+                      "homologado",
+                      "publicado",
+                      "validado"
+                    ]
+                  },
+                  "eventId": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "verifiedAt": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "additionalProperties": false
+              },
+              "tests": {
+                "type": "object",
+                "required": [
+                  "state",
+                  "eventId",
+                  "verifiedAt",
+                  "evidenceIds"
+                ],
+                "properties": {
+                  "state": {
+                    "enum": [
+                      "nao_verificado",
+                      "planejado",
+                      "em_desenvolvimento",
+                      "implementado",
+                      "testado",
+                      "homologado",
+                      "publicado",
+                      "validado"
+                    ]
+                  },
+                  "eventId": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "verifiedAt": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "additionalProperties": false
+              },
+              "homologation": {
+                "type": "object",
+                "required": [
+                  "state",
+                  "eventId",
+                  "verifiedAt",
+                  "evidenceIds"
+                ],
+                "properties": {
+                  "state": {
+                    "enum": [
+                      "nao_verificado",
+                      "planejado",
+                      "em_desenvolvimento",
+                      "implementado",
+                      "testado",
+                      "homologado",
+                      "publicado",
+                      "validado"
+                    ]
+                  },
+                  "eventId": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "verifiedAt": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "additionalProperties": false
+              },
+              "production": {
+                "type": "object",
+                "required": [
+                  "state",
+                  "eventId",
+                  "verifiedAt",
+                  "evidenceIds"
+                ],
+                "properties": {
+                  "state": {
+                    "enum": [
+                      "nao_verificado",
+                      "planejado",
+                      "em_desenvolvimento",
+                      "implementado",
+                      "testado",
+                      "homologado",
+                      "publicado",
+                      "validado"
+                    ]
+                  },
+                  "eventId": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "verifiedAt": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "additionalProperties": false
+              },
+              "validation": {
+                "type": "object",
+                "required": [
+                  "state",
+                  "eventId",
+                  "verifiedAt",
+                  "evidenceIds"
+                ],
+                "properties": {
+                  "state": {
+                    "enum": [
+                      "nao_verificado",
+                      "planejado",
+                      "em_desenvolvimento",
+                      "implementado",
+                      "testado",
+                      "homologado",
+                      "publicado",
+                      "validado"
+                    ]
+                  },
+                  "eventId": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "verifiedAt": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProjectView": {
+        "type": "object",
+        "required": [
+          "schemaVersion",
+          "generatedAt",
+          "lastVerifiedAt",
+          "audience",
+          "project",
+          "modules",
+          "events",
+          "evidence",
+          "decisions",
+          "risks"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "schemaVersion": {
+            "const": "1.0.0"
+          },
+          "generatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "lastVerifiedAt": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "audience": {
+            "enum": [
+              "public",
+              "client",
+              "development"
+            ]
+          },
+          "project": {
+            "type": "object"
+          },
+          "modules": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Module"
+            }
+          },
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "decisions": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "risks": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        }
+      },
+      "Collection": {
+        "type": "object",
+        "required": [
+          "schemaVersion",
+          "generatedAt",
+          "lastVerifiedAt",
+          "audience",
+          "items"
+        ],
+        "properties": {
+          "schemaVersion": {
+            "const": "1.0.0"
+          },
+          "generatedAt": {
+            "type": "string"
+          },
+          "lastVerifiedAt": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "audience": {
+            "enum": [
+              "public",
+              "client",
+              "development"
+            ]
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "ModuleReply": {
+        "type": "object",
+        "required": [
+          "schemaVersion",
+          "generatedAt",
+          "lastVerifiedAt",
+          "audience",
+          "item"
+        ],
+        "properties": {
+          "schemaVersion": {
+            "const": "1.0.0"
+          },
+          "generatedAt": {
+            "type": "string"
+          },
+          "lastVerifiedAt": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "audience": {
+            "enum": [
+              "public",
+              "client",
+              "development"
+            ]
+          },
+          "item": {
+            "$ref": "#/components/schemas/Module"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

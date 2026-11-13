@@ -1,0 +1,89 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "occurredAt",
+    "source",
+    "moduleId",
+    "dimension",
+    "state",
+    "summary",
+    "visibility",
+    "evidenceIds"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{0,95}$"
+    },
+    "occurredAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source": {
+      "type": "string"
+    },
+    "moduleId": {
+      "enum": [
+        "governanca",
+        "portal",
+        "fundacao",
+        "wordpress",
+        "identidade",
+        "relacionamento",
+        "inteligencia",
+        "bule"
+      ]
+    },
+    "dimension": {
+      "enum": [
+        "documentation",
+        "implementation",
+        "tests",
+        "homologation",
+        "production",
+        "validation"
+      ]
+    },
+    "state": {
+      "enum": [
+        "nao_verificado",
+        "planejado",
+        "em_desenvolvimento",
+        "implementado",
+        "testado",
+        "homologado",
+        "publicado",
+        "validado"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "visibility": {
+      "enum": [
+        "public",
+        "client",
+        "development"
+      ]
+    },
+    "evidenceIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 20
+    },
+    "supersedes": {
+      "type": "string"
+    }
+  }
+}

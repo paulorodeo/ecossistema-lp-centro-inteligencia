@@ -1,0 +1,23 @@
+import {protectRequest,type AccessEnv} from './server/access';
+import start from '@tanstack/react-start/server-entry';
+import {createApi,type AuthConfig} from './core/api';
+import {Store} from './core/store';
+import {D1DatabaseAdapter,type D1Port} from './core/database';
+export type WorkerEnv=AccessEnv & {DB?:D1Port;INTEL_READER_TOKEN?:string;INTEL_CLIENT_TOKEN?:string;INTEL_WRITER_TOKEN?:string;INTEL_VERIFIER_TOKEN?:string;INTEL_REVIEWER_TOKEN?:string};
+export default {
+ async fetch(request:Request,env:WorkerEnv={}){
+  const denied=await protectRequest(request,import.meta.env.MODE==='homologation'?{...env,INTEL_DEPLOYMENT:'homologation'}:env);if(denied)return denied;
+  if(env.INTEL_DEPLOYMENT&&new URL(request.url).pathname.startsWith('/assets/')&&env.ASSETS)return env.ASSETS.fetch(request);
+  if(!env.DB){
+   if(import.meta.env.DEV)return start.fetch(request,{context:{}});
+   return new Response('Persistência não configurada. Publicação indisponível.',{status:503,headers:{'cache-control':'no-store','x-content-type-options':'nosniff'}});
+  }
+  const auth:AuthConfig={reader:env.INTEL_READER_TOKEN,client:env.INTEL_CLIENT_TOKEN,writer:env.INTEL_WRITER_TOKEN,verifier:env.INTEL_VERIFIER_TOKEN,reviewer:env.INTEL_REVIEWER_TOKEN};
+  const api=createApi(new Store(new D1DatabaseAdapter(env.DB)),auth);
+  const path=new URL(request.url).pathname;
+  if(path.startsWith('/api/')||path.startsWith('/internal/')||['/openapi.json','/informacoes-para-agente.json','/health','/robots.txt'].includes(path))return api(request);
+  const response=await start.fetch(request,{context:{intelApi:api}});
+  const headers=new Headers(response.headers);headers.set('cache-control','no-store');headers.set('x-content-type-options','nosniff');headers.set('referrer-policy','no-referrer');headers.set('x-frame-options','DENY');
+  return new Response(response.body,{status:response.status,headers});
+ }
+};

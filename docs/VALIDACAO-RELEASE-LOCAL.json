@@ -1,0 +1,64 @@
+{
+  "at": "2026-11-13T03:00:19.516879+00:00",
+  "node": "v24.22.0",
+  "passed": true,
+  "results": [
+    {
+      "command": [
+        "scripts/check.ts"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "tests/access.test.ts"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "scripts/test-restore.ts"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "scripts/test-http-auth.mjs"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "node_modules/vite/bin/vite.js",
+        "build",
+        "--config",
+        "vite.workers.config.ts",
+        "--configLoader",
+        "runner",
+        "--mode",
+        "workers-local"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "scripts/test-workerd.mjs"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "node_modules/vite/bin/vite.js",
+        "build",
+        "--config",
+        "vite.workers.config.ts",
+        "--configLoader",
+        "runner",
+        "--mode",
+        "homologation"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "scope": "Local only. Remote validation remains separate."
+}

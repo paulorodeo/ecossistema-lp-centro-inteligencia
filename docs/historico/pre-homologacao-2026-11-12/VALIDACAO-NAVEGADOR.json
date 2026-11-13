@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-12T13:17:06.375Z",
+  "passed": true,
+  "checks": [
+    "HTTP home 200",
+    "hidratação e busca",
+    "detalhes e Escape",
+    "oito seções navegáveis",
+    "mobile sem overflow horizontal",
+    "visão restrita bloqueada",
+    "HTTP health OpenAPI resumo e módulos",
+    "API privada 401",
+    "sem erros JavaScript"
+  ],
+  "errors": []
+}

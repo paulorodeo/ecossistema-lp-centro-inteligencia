@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-12T13:26:06.822Z",
+  "passed": true,
+  "checks": [
+    "SQLite online backup",
+    "restore isolated copy",
+    "integrity_check",
+    "foreign_key_check",
+    "table counts",
+    "restored API 200"
+  ],
+  "counts": {
+    "schema_versions": 1,
+    "events": 12,
+    "evidence": 12,
+    "event_evidence": 12,
+    "approvals": 12,
+    "audit": 36
+  },
+  "snapshotSha256": "375ff59f1fb534802e05c43960d6b6f7625691ff748c68e9e723a6a98cb19748",
+  "durationMs": 49,
+  "scope": "Recuperação local isolada; não comprova backup offsite nem D1 remoto."
+}

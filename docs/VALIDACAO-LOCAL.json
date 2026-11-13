@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "recordedAt": "2026-11-12T13:07:06.616Z",
+  "source": "local-check-runner",
+  "sourceHash": "0eeb168f5875fc102e8ee2dd2b1cbf4d55a965db1caf5d3d051a2b6476902128",
+  "scope": "MVP local: tipos, domínio/API, build e SSR em processo. Não inclui navegador, transporte HTTP real, workerd, D1 remoto, homologação ou produção.",
+  "passed": true,
+  "results": [
+    {
+      "id": "types",
+      "passed": true,
+      "exitCode": 0,
+      "executionError": null,
+      "tests": null
+    },
+    {
+      "id": "domain-api",
+      "passed": true,
+      "exitCode": 0,
+      "executionError": null,
+      "tests": 13
+    },
+    {
+      "id": "build",
+      "passed": true,
+      "exitCode": 0,
+      "executionError": null,
+      "tests": null
+    },
+    {
+      "id": "ssr",
+      "passed": true,
+      "exitCode": 0,
+      "executionError": null,
+      "tests": 4
+    },
+    {
+      "id": "public-scan",
+      "passed": true,
+      "exitCode": 0,
+      "executionError": null,
+      "tests": null
+    }
+  ],
+  "limitations": [
+    "npm indisponível por DNS neste ambiente; dependências locais reutilizadas, instalação limpa não validada.",
+    "Portas locais bloqueadas (EPERM); Chromium não iniciou por restrição de sandbox.",
+    "Conta TopLeo aparece no catálogo; consultas não concluíram autenticação."
+  ]
+}

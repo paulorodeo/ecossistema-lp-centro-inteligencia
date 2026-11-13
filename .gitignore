@@ -1,0 +1,15 @@
+node_modules/
+.local/
+.cache/
+.tanstack/
+dist/
+src/routeTree.gen.ts
+.env*
+!.env.example
+*.sqlite*
+
+.cloudflare/
+
+*.pem
+*.key
+*.p12

@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-12T13:25:53.913775+00:00",
+  "passed": true,
+  "checked": 3,
+  "forbiddenMatches": 0,
+  "scope": "Assets públicos do build Workers; padrões conhecidos, não substitui revisão editorial.",
+  "sha256": {
+    "assets/styles-j7nZ1T7K.css": "315c8d77d754ab3d2ba4bae8d9ee2e11a80200f094e4c813ba261edd0787f222",
+    "assets/routes-B24wXmR6.js": "d588a0a1538c0d6c3fd7a68c481c0aa7f3c876921e1a554fcad116dc1d58640c",
+    "assets/index-CBr-NwzK.js": "9560d722a3ccd1f80ebb68f50b82f207da774be1d93c88f05c51e4805cde8142"
+  }
+}

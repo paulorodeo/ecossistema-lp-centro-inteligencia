@@ -1,0 +1,15 @@
+{
+  "at": "2026-11-13T03:00:12.453Z",
+  "passed": true,
+  "checks": [
+    "migração D1 e triggers em workerd",
+    "SSR em workerd",
+    "papéis separados e idempotência concorrente D1",
+    "aprovação e projeção pública sanitizada",
+    "imutabilidade por trigger D1",
+    "batch D1 atômico com rollback",
+    "isolamento público cliente desenvolvimento"
+  ],
+  "bundleSha256": "454722c0e59e3ee78a2256dcb7c28ae8f4cc038591b1cdfae3c4530053981431",
+  "scope": "workerd/Miniflare com D1 local descartável; sem D1 remoto, publicação ou homologação de Access."
+}

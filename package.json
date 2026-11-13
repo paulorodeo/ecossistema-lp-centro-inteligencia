@@ -1,0 +1,47 @@
+{
+  "name": "ecossistema-lp-inteligencia",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^24.22.0 || ^26.12.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:ui": "vite --configLoader runner --host 127.0.0.1 --port 4310",
+    "dev:api": "node scripts/api.ts",
+    "build": "vite build --configLoader runner",
+    "typecheck": "tsc --noEmit",
+    "test": "node tests/core.test.ts",
+    "test:ssr": "node scripts/test-ssr.ts",
+    "scan:public": "node scripts/scan-public.ts",
+    "check": "node scripts/check.ts",
+    "import:docs": "node scripts/import-documents.ts",
+    "record": "node scripts/record.ts",
+    "test:restore": "node scripts/test-restore.ts",
+    "build:workers": "vite build --config vite.workers.config.ts --configLoader runner --mode workers-local",
+    "dev:workers": "vite --config vite.workers.config.ts --configLoader runner --mode workers-local",
+    "test:workerd": "node scripts/test-workerd.mjs",
+    "build:homologation": "vite build --config vite.workers.config.ts --configLoader runner --mode homologation"
+  },
+  "dependencies": {
+    "@tanstack/react-router": "1.170.41",
+    "@tanstack/react-start": "1.168.60",
+    "jose": "6.2.17",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "2.0.0-beta.v.15",
+    "@types/node": "22.20.1",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.2.0",
+    "ajv": "6.15.0",
+    "cf": "1.0.0-beta.30",
+    "miniflare": "5.20261110.1-beta",
+    "typescript": "5.9.3",
+    "vite": "8.1.5"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-12T13:23:16.311Z",
+  "passed": true,
+  "checks": [
+    "origem externa rejeitada",
+    "cookie cliente sem acesso desenvolvimento ou escrita",
+    "sessão desenvolvimento autenticada",
+    "logout remove cookie"
+  ],
+  "scope": "HTTP real com fixture SQLite isolada e tokens efêmeros; não homologa identidade pessoal/Access."
+}

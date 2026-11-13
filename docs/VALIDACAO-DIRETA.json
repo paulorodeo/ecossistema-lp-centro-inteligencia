@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0.0",
+  "recordedAt": "2026-11-12T12:19:17.236Z",
+  "source": "recibos_exec_command_write_stdin",
+  "scope": "Execução direta no executor; não equivale ao runner composto, navegador, workerd, D1 remoto ou produção.",
+  "results": [
+    {
+      "command": "npm run typecheck",
+      "chunk_id": "46385d",
+      "wall_time_seconds": 0.000956282,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    },
+    {
+      "command": "npm test",
+      "chunk_id": "00ebbf",
+      "wall_time_seconds": 0.000020879,
+      "exit_code": 0,
+      "original_token_count": 312,
+      "output": "\n> ecossistema-lp-inteligencia@0.1.0 test\n> node tests/core.test.ts\n\n✔ estados independentes e desconhecidos não viram sucesso (237.697791ms)\n✔ alegação textual persiste mas não pode ser aprovada nem promover estado (76.674022ms)\n✔ evidência compatível e revisão promovem somente uma dimensão (15.483918ms)\n✔ idempotência e colisão de evento são distintas (7.263517ms)\n✔ correção não apaga histórico e não vaza correção interna (20.054765ms)\n✔ evidência de documento não prova teste ou produção (10.681088ms)\n✔ autorizações de escrita, verificação, revisão e leitura são distintas (259.379419ms)\n✔ escrita rejeita dados inválidos, campos extras e tamanho excessivo (17.763817ms)\n✔ projeção pública não expõe caminhos, credenciais, emails ou evidência interna (14.748407ms)\n✔ cliente não recebe atividade de desenvolvimento (6.658194ms)\n✔ persistência sobrevive ao fechamento e reabertura do processo lógico (33.721723ms)\n✔ contrato OpenAPI e schemas validam respostas reais (221.835307ms)\n✔ cookie de sessão é HttpOnly, SameSite e não concede escrita (8.820914ms)\nℹ tests 13\nℹ suites 0\nℹ pass 13\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 979.931088\n"
+    },
+    {
+      "command": "npm run build",
+      "chunk_id": "abc7a5",
+      "wall_time_seconds": 0.000011542,
+      "exit_code": 0,
+      "original_token_count": 333,
+      "output": "\n> ecossistema-lp-inteligencia@0.1.0 build\n> vite build --configLoader runner\n\nvite v8.1.5 building client environment for production...\n\u001b[2K\rtransforming...✓ 164 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/client/assets/styles-j7nZ1T7K.css   20.08 kB │ gzip:   5.39 kB\ndist/client/assets/routes-CsIIK6pL.js    80.61 kB │ gzip:  20.22 kB\ndist/client/assets/index-BtvOjDtU.js    315.49 kB │ gzip: 102.22 kB\n\n✓ built in 1.66s\nvite v8.1.5 building ssr environment for production...\n\u001b[2K\rtransforming...✓ 68 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/server/assets/start-IvA1rgjA.js                         0.15 kB │ gzip:  0.14 kB\ndist/server/assets/empty-plugin-adapters-DOl2STFp.js         0.23 kB │ gzip:  0.17 kB\ndist/server/assets/_tanstack-start-manifest_v-C0r3Nnna.js    0.56 kB │ gzip:  0.31 kB\ndist/server/assets/routes-BhdcRvZp.js                        1.00 kB │ gzip:  0.56 kB\ndist/server/assets/routes-BnL1NcHa.js                        1.46 kB │ gzip:  0.74 kB\ndist/server/assets/router-u0gvmeAO.js                        2.13 kB │ gzip:  0.93 kB\ndist/server/assets/routes-Bqjx0_Nq.js                       35.12 kB │ gzip:  8.33 kB\ndist/server/server.js                                      107.22 kB │ gzip: 28.34 kB\n\n✓ built in 398ms\n"
+    },
+    {
+      "command": "npm run test:ssr",
+      "exit_code": 0,
+      "output": "{\"checks\":4,\"passed\":4,\"ssr\":true,\"accessGate\":true,\"bindingRequired\":true,\"publicProjection\":true,\"browser\":\"nao_executado\",\"preview\":\".local/preview.html\"}",
+      "source": "Resposta exec_command/write_stdin, chunk cff241"
+    },
+    {
+      "command": "npm run scan:public",
+      "exit_code": 0,
+      "output": "{\"checked\":6,\"forbiddenMatches\":0,\"scope\":\"Padrões conhecidos em assets públicos e projeções; não substitui revisão de conteúdo/autorização.\"}",
+      "source": "Resposta exec_command/write_stdin, chunks 5d99c2/4fba99"
+    }
+  ],
+  "originalDocuments": {
+    "checked": 270,
+    "changed": []
+  },
+  "sourceFilesSha256": {
+    "migrations/0001.sql": "bed6794537a5f422e3c3beb4538afabeac389d3e5a059c78f6eaf8c2dd751acd",
+    "package.json": "620bad77a635021b4d571b233bdff618ee42224b4f67d6cf7d5fa14a1577ba91",
+    "schemas/event-v1.schema.json": "6774a6f758638a92fd74b0bf75fe68413218ba05623135818fbf196ec15754f3",
+    "schemas/project-view-v1.schema.json": "08eb7c7036f61bff989ebfe3b16b4ddfd9810d1a270a67d322d12bb25d9477da",
+    "scripts/api.ts": "0a4992d3296929ef1c516853242341e0234d09bb8a6565208b520bf8e03efa39",
+    "scripts/check.ts": "49a62032cc134e1c818c55af22a282f1f844f211d12b3f32edd660a74d1b11aa",
+    "scripts/dev.mjs": "f105dc4f2b1bea17d3ed7b16f9ac91f093ef48fa127c99f7f4222de34c7b6ff2",
+    "scripts/import-documents.ts": "0680031336d549a1938196f4a46321fc026cc2125f276148e81aa380cbf867b0",
+    "scripts/record.ts": "372144bcba81d0cfb79e8d9b1491819d79b32b9e6d109ef846090174d4c0c934",
+    "scripts/scan-public.ts": "d202ccfbbb54f47989dc54c0fabfe0f0d053d736836fb1c269fe48c73b633d7f",
+    "scripts/test-ssr.ts": "9a551ab1f131cd38d947eff541fdbd78eea631570506a4c0cb0ab3e571a47823",
+    "src/components/Dashboard.tsx": "577a49b9f48af10f3c4023af072409d51734caa8ace7b92abd934e09de3b50d9",
+    "src/core/api.ts": "4c0a337fab6f6ce739afe0e6649786208c5cfe34d0097229344f7c225580abbc",
+    "src/core/database.ts": "831e3563bd90ffabcadf78bad6c471797e00a8a86fa6ce732036b09f524fa984",
+    "src/core/model.ts": "aca64f03ea697098f9a2a972f5fb3cc017e05fdc594cfb515ffef0cdce299484",
+    "src/core/openapi.ts": "1ca8515b4bd93d6fcc6af2f091d1bdec45495afd4627cd17f69215ea2fea2f6f",
+    "src/core/store.ts": "786b61108a5eb1f45eb0295b283d21038c35cc57577fb221479cfc9722ae582b",
+    "src/router.tsx": "d7c36ee0baf9a2ea8a0c4b66c1a2c442c84e26a6401eca08a03463c494ba1717",
+    "src/routes/__root.tsx": "9d659645b0478f1f2b4788f9be601bc62f44c65ea854d3dc6d8268064e6aac51",
+    "src/routes/index.tsx": "e5416a6185a788b6b52d15201778e4b5de68987e981de10bfc35c748d5d69506",
+    "src/server/sqlite.ts": "771185917056e1914b4834eeaf405d2ffbfe6d0e1fb5972eff7b4292b053c665",
+    "src/server.ts": "55c992a335b062a3392200387a69be531a254743c387af57f95102f21ddc74db",
+    "src/styles.css": "eadc93d58d8ea4f7d9d78031c40644ccfa7799fb9a1018af1f4e1ce54596ad03",
+    "tests/core.test.ts": "bd22ec4ecab49074006a80a5b457a6d90ae2806a60cea2015155bbd36f34e4fc",
+    "tsconfig.json": "a5bdb42f76a99b369c353a3e0d6184f81c1189f97a0995395661bb8cfdcd7a33",
+    "vite.config.ts": "facf62eceec70cefdecea484d366fbe81a366a3e610214a2dfbd2bd53ab51acb"
+  },
+  "pending": [
+    "Instalação independente e lockfile",
+    "Navegador e HTTP real",
+    "Runtime workerd e D1 real",
+    "Conta/zona/recursos TopLeo",
+    "Acesso/identidade por integração e revisão pública",
+    "Backup/restore e publicação autorizada"
+  ]
+}

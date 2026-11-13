@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-13T03:08:48.352Z",
+  "immutable": true,
+  "atomicRejected": true,
+  "rollbackCount": 0,
+  "database": "8bcd27ee-8cf2-475d-a9d5-7f3fd16f2213",
+  "scope": "Remote D1 API: migration, append-only trigger and atomic batch; not remote Worker validation"
+}
