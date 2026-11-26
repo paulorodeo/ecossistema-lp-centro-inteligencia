@@ -1,5 +1,6 @@
 import type { Database,Query,Row } from './database.ts';
-import { evidenceSchema,validateEvent,requiredKinds,assertPublicText,dimensions,modules,project,decisions,risks } from './model.ts';
+import { evidenceSchema,validateEvent,requiredKinds,assertPublicText,dimensions } from './model.ts';
+import {editorialModules,project,decisions,risks} from './project-catalog.ts';
 import type { EventInput,EvidenceInput,Audience } from './model.ts';
 
 export class DomainError extends Error {status:number;constructor(status:number,message:string){super(message);this.status=status;}}
@@ -54,7 +55,7 @@ export class Store {
    return {id:String(e.id),moduleId:String(e.module_id),dimension:String(e.dimension),state:String(e.state),summary:String(e.summary),occurredAt:String(e.occurred_at),recordedAt:String(e.recorded_at),verifiedAt:verified?String(proof.map(p=>p.verified_at).sort().at(-1)):null,verification:verified?'verificado':'nao_verificado',publicationApproval:e.approved_at?'aprovado':'pendente',evidenceIds:proof.map(p=>String(p.id)),supersedes:e.supersedes?String(e.supersedes):null,...(audience==='development'?{actor:String(e.actor),source:String(e.source),visibility:String(e.visibility)}:{source:'Registro de projeto com evidência'})};
   });
   const corrected=new Set(events.flatMap(e=>e.supersedes?[e.supersedes]:[]));
-  const moduleStates=modules.map(m=>({...m,states:Object.fromEntries(dimensions.map(dim=>{
+  const moduleStates=editorialModules.map(m=>({...m,states:Object.fromEntries(dimensions.map(dim=>{
    const e=events.find(e=>e.moduleId===m.id&&e.dimension===dim&&!corrected.has(e.id)&&e.verification==='verificado'&&e.publicationApproval==='aprovado');
    return [dim,e?{state:e.state,eventId:e.id,verifiedAt:e.verifiedAt,evidenceIds:e.evidenceIds}:{state:'nao_verificado',eventId:null,verifiedAt:null,evidenceIds:[]}];
   }))}));
@@ -62,6 +63,13 @@ export class Store {
   const referenced=new Set(events.flatMap(e=>e.evidenceIds));
   const evidence=proofVisible.filter(p=>audience==='development'||referenced.has(String(p.id))&&(p.visibility==='public'||audience==='client'&&p.visibility==='client')).map(p=>({id:String(p.id),title:String(p.title),kind:String(p.kind),moduleId:String(p.module_id),dimension:String(p.dimension),sha256:String(p.sha256),verifiedAt:String(p.verified_at),verification:'verificado',...(audience==='development'?{locator:String(p.locator),verifiedBy:String(p.verified_by)}:{source:'Artefato com hash conferido'})}));
   return {schemaVersion:'1.0.0',generatedAt:now(),lastVerifiedAt:events.filter(e=>e.verifiedAt).map(e=>e.verifiedAt!).sort().at(-1)??null,audience,project,modules:moduleStates,events,evidence,decisions,risks};
+ }
+ async pendingApprovals(){
+  const rows=await this.db.all('SELECT e.* FROM events e LEFT JOIN approvals a ON a.event_id=e.id WHERE a.event_id IS NULL ORDER BY e.occurred_at DESC,e.sequence DESC LIMIT 100');
+  return Promise.all(rows.map(async event=>{
+   const proof=await this.db.all('SELECT p.id,p.title,p.kind,p.sha256,p.verified_at,p.module_id,p.dimension FROM evidence p JOIN event_evidence l ON l.evidence_id=p.id WHERE l.event_id=?',[event.id]);
+   return {id:String(event.id),moduleId:String(event.module_id),dimension:String(event.dimension),state:String(event.state),summary:String(event.summary),occurredAt:String(event.occurred_at),visibility:String(event.visibility),canApprove:this.verified(event,proof),evidence:proof.map(p=>({id:String(p.id),title:String(p.title),kind:String(p.kind),sha256:String(p.sha256),verifiedAt:String(p.verified_at)}))};
+  }));
  }
  async history(){return this.db.all('SELECT id,occurred_at AS occurredAt,actor,action,subject_id AS subjectId,details FROM audit ORDER BY sequence DESC LIMIT 200');}
 }

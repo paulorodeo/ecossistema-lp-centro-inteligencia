@@ -14,20 +14,6 @@ const modulesBase = [
  ['bule','BULE e agentes','Evolução condicionada a escopo, direitos e evidências.','A definir','Manter em discovery e backlog próprio.'],
 ] as const;
 export const modules = modulesBase.map(([id,title,description,owner,nextStep])=>({id,title,description,owner,nextStep}));
-export const project = {id:'ecossistema-lp',name:'Ecossistema Luciano Pires',schemaVersion:'1.0.0',summary:'Uma visão verificável do projeto: o que foi decidido, o que tem evidência e o que ainda precisa ser confirmado.',plannedUrl:'https://ecosistema-lp.topleo.app',publication:'nao_verificado'};
-export const decisions = [
- {id:'dec-frontend',title:'TanStack Start + React + TypeScript em Workers',state:'aprovada_para_planejamento',source:'ADR-001 §01; ADR-002 §01',verifiedAt:'2026-11-12',scope:'Arquitetura; não autoriza implantação.'},
- {id:'dec-persistencia',title:'Docker Compose e Coolify para serviços persistentes',state:'aprovada_para_planejamento',source:'ADR-001 §03; ADR-002 §04',verifiedAt:'2026-11-12',scope:'Arquitetura; capacidade pendente.'},
- {id:'dec-login',title:'Login básico na primeira publicação',state:'pendente',source:'Anexo Operacional V1 — Identidade',verifiedAt:null,scope:'Depende das jornadas privadas aprovadas.'},
- {id:'dec-recuperacao',title:'Metas de recuperação e destino de backup',state:'pendente',source:'ADR-002 §07; lacuna L6',verifiedAt:null,scope:'Definir responsáveis, retenção e RPO/RTO.'},
- {id:'dec-centro-cloud',title:'D1 e proteção de acesso para este centro',state:'proposta',source:'Auditoria e plano do Centro de Inteligência',verifiedAt:null,scope:'Homologar antes de criar recursos ou publicar.'},
-];
-export const risks = [
- {id:'risk-evidence',priority:'P0',title:'Promover estado sem evidência',blocks:'Publicação de afirmações de sucesso',nextStep:'Verificação independente e aprovação de projeção.'},
- {id:'risk-access',priority:'P0',title:'Exposição de informações restritas',blocks:'Publicação do painel e API restrita',nextStep:'Homologar autenticação e sanitização.'},
- {id:'risk-recovery',priority:'P0',title:'Recuperação ainda não homologada',blocks:'Uso de produção com dados críticos',nextStep:'Ensaiar backup e restauração.'},
- {id:'risk-integration',priority:'P1',title:'Ambiente externo não homologado',blocks:'Integração e publicação externa',nextStep:'Confirmar conta, recursos e repositório.'},
-];
 export const idSchema=z.string().regex(/^[a-z0-9][a-z0-9._-]{0,95}$/);
 const safeText=z.string().min(1).max(500).refine(s=>!/[\u0000-\u0008]/.test(s),'Caracteres inválidos');
 const timestamp=z.string().datetime({offset:true});
