@@ -1,0 +1,17 @@
+{
+  "bloco": 16,
+  "primeiro": "yt-7162wNLq-FI",
+  "ultimo": "yt-F7NpIECrAc0",
+  "proximo": "yt-F7pxmzqA4gA",
+  "processados": 500,
+  "classificados_semanticamente_verificados": 0,
+  "temas_candidatos": 0,
+  "catalogados_por_natureza": 0,
+  "tema_principal_candidato": 0,
+  "sem_evidencia_suficiente": 500,
+  "ambiguidades": 500,
+  "erros": 0,
+  "propostas_de_termos": 0,
+  "fingerprint": "4fa0a61fcdbd9863bd6291f138ea39f7fab0a9724a16041f48045eae17356267",
+  "sha256_jsonl": "2bff848793e0a3bf54a43b0bce33eb51bbc3755006218887d7fc1416979d510a"
+}

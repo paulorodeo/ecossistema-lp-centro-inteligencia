@@ -1,0 +1,206 @@
+{
+  "tipos": [
+    "area_do_conhecimento",
+    "macrocategoria",
+    "tema",
+    "subtema",
+    "conceito",
+    "conceito_autoral_candidato",
+    "metodologia_candidata",
+    "pessoa",
+    "autor",
+    "convidado",
+    "organizacao",
+    "empresa",
+    "instituicao",
+    "marca",
+    "programa",
+    "serie",
+    "obra",
+    "livro",
+    "palestra",
+    "curso",
+    "evento",
+    "lugar",
+    "referencia_temporal",
+    "referencia_cultural",
+    "referencia_musical",
+    "expressao_editorial",
+    "termo_ambiguo",
+    "tipo_ainda_nao_identificado"
+  ],
+  "tipificacoes_piloto": [
+    {
+      "tag_id": 50,
+      "tipo": "tema",
+      "termo_id": "tema-001",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 1304,
+      "tipo": "tema",
+      "termo_id": "tema-002",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 4063,
+      "tipo": "conceito",
+      "termo_id": "tema-003",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 182,
+      "tipo": "tema",
+      "termo_id": "tema-004",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 90,
+      "tipo": "tema",
+      "termo_id": "tema-005",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 4878,
+      "tipo": "conceito",
+      "termo_id": "tema-006",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 706,
+      "tipo": "tema",
+      "termo_id": "tema-007",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 40,
+      "tipo": "tema",
+      "termo_id": "tema-008",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 38,
+      "tipo": "tema",
+      "termo_id": "tema-009",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 42,
+      "tipo": "tema",
+      "termo_id": "tema-010",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 1886,
+      "tipo": "tema",
+      "termo_id": "tema-011",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 184,
+      "tipo": "conceito",
+      "termo_id": "tema-012",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 1023,
+      "tipo": "subtema",
+      "termo_id": "tema-013",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 93,
+      "tipo": "tema",
+      "termo_id": "tema-014",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 715,
+      "tipo": "tema",
+      "termo_id": "tema-015",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 3145,
+      "tipo": "tema",
+      "termo_id": "tema-016",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 2116,
+      "tipo": "tema",
+      "termo_id": "tema-017",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 123,
+      "tipo": "tema",
+      "termo_id": "tema-018",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 29,
+      "tipo": "tema",
+      "termo_id": "tema-019",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 3799,
+      "tipo": "subtema",
+      "termo_id": "tema-020",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 6011,
+      "tipo": "conceito_autoral_candidato",
+      "termo_id": "conceito-001",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 104,
+      "tipo": "conceito_autoral_candidato",
+      "termo_id": "conceito-002",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 5050,
+      "tipo": "metodologia_candidata",
+      "termo_id": "metodo-001",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 245,
+      "tipo": "lugar",
+      "termo_id": "lugar-001",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 317,
+      "tipo": "termo_ambiguo",
+      "termo_id": "termo-ambiguo-001",
+      "estado": "candidato"
+    },
+    {
+      "tag_id": 1248,
+      "tipo": "pessoa",
+      "estado": "candidato",
+      "motivo": "Rótulo original; papel ou identidade ainda por confirmar."
+    },
+    {
+      "tag_id": 147,
+      "tipo": "pessoa",
+      "estado": "candidato",
+      "motivo": "Rótulo original; papel ou identidade ainda por confirmar."
+    },
+    {
+      "tag_id": 4950,
+      "tipo": "programa",
+      "estado": "candidato",
+      "motivo": "Rótulo original; papel ou identidade ainda por confirmar."
+    }
+  ],
+  "demais_tags": {
+    "estado": "tipo_ainda_nao_identificado",
+    "total": 6448
+  }
+}

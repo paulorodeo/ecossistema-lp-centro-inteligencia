@@ -1,0 +1,900 @@
+{
+  "pares": [
+    {
+      "necessidade_id": "nec-011",
+      "conteudo_id": "cbp-000005",
+      "manifestacoes_com_sinal": [
+        "cbp-000005"
+      ],
+      "mediadores_candidatos": [
+        "metodo-001"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "restrito_e_limitado_a_vitrine",
+      "condicao_acesso": "integral_restrito_ou_nao_verificado"
+    },
+    {
+      "necessidade_id": "nec-015",
+      "conteudo_id": "cbp-000021",
+      "manifestacoes_com_sinal": [
+        "cbp-000021"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-1897"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "restrito_e_limitado_a_vitrine",
+      "condicao_acesso": "integral_restrito_ou_nao_verificado"
+    },
+    {
+      "necessidade_id": "nec-007",
+      "conteudo_id": "palestra-planejamento-antifragil-2",
+      "manifestacoes_com_sinal": [
+        "palestra-planejamento-antifragil-2"
+      ],
+      "mediadores_candidatos": [
+        "tema-003"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "rss-cb-0117407e-b018-4c6b-8037-b38400e04e17",
+      "manifestacoes_com_sinal": [
+        "rss-cb-0117407e-b018-4c6b-8037-b38400e04e17",
+        "rss-lc-0117407e-b018-4c6b-8037-b38400e04e17"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "divergencia_editorial",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "rss-cb-127594c4-781c-451f-a127-b2dd012ab27c",
+      "manifestacoes_com_sinal": [
+        "rss-cb-127594c4-781c-451f-a127-b2dd012ab27c",
+        "rss-lc-127594c4-781c-451f-a127-b2dd012ab27c",
+        "wp-cb-92022"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "rss-cb-3137e6cc-bd10-4d26-9b6e-ae7b0132a4c8",
+      "manifestacoes_com_sinal": [
+        "rss-cb-3137e6cc-bd10-4d26-9b6e-ae7b0132a4c8",
+        "rss-cl-3137e6cc-bd10-4d26-9b6e-ae7b0132a4c8"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-005",
+      "conteudo_id": "rss-cb-396bec9c-0ae1-4a36-9945-b3930149e316",
+      "manifestacoes_com_sinal": [
+        "rss-cb-396bec9c-0ae1-4a36-9945-b3930149e316",
+        "rss-lc-396bec9c-0ae1-4a36-9945-b3930149e316",
+        "wp-cb-92911"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-16"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "rss-cb-79e18a8c-a2e5-4c80-b1c0-b45c00d7f7cf",
+      "manifestacoes_com_sinal": [
+        "rss-cb-79e18a8c-a2e5-4c80-b1c0-b45c00d7f7cf",
+        "rss-cz-79e18a8c-a2e5-4c80-b1c0-b45c00d7f7cf",
+        "wp-cb-94807"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-005",
+      "conteudo_id": "rss-cb-836eb351-0dc7-4d28-950d-b48900e8194c",
+      "manifestacoes_com_sinal": [
+        "rss-cb-836eb351-0dc7-4d28-950d-b48900e8194c",
+        "rss-lc-836eb351-0dc7-4d28-950d-b48900e8194c",
+        "wp-cb-95003"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-16"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "rss-cb-9166d6ca-c2c1-407b-a0fe-b49000cdc368",
+      "manifestacoes_com_sinal": [
+        "rss-cb-9166d6ca-c2c1-407b-a0fe-b49000cdc368",
+        "rss-lc-9166d6ca-c2c1-407b-a0fe-b49000cdc368",
+        "wp-cb-95026"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "rss-cb-97fe7b96-f0f2-4e74-b9d3-b45901012b51",
+      "manifestacoes_com_sinal": [
+        "rss-cb-97fe7b96-f0f2-4e74-b9d3-b45901012b51"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-016",
+      "conteudo_id": "rss-cb-9a8d99d7-6b06-488f-86e7-b2470157af90",
+      "manifestacoes_com_sinal": [
+        "rss-cb-9a8d99d7-6b06-488f-86e7-b2470157af90",
+        "rss-cl-9a8d99d7-6b06-488f-86e7-b2470157af90"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-1253"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-001",
+      "conteudo_id": "rss-cb-9ed7d4b6-367a-40b8-941a-b38e016c4b48",
+      "manifestacoes_com_sinal": [
+        "rss-cb-9ed7d4b6-367a-40b8-941a-b38e016c4b48",
+        "rss-cz-9ed7d4b6-367a-40b8-941a-b38e016c4b48",
+        "wp-cb-92875"
+      ],
+      "mediadores_candidatos": [
+        "conceito-001"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-003",
+      "conteudo_id": "rss-cb-b522b47a-0d1c-4ab8-8381-b26100ed076d",
+      "manifestacoes_com_sinal": [
+        "rss-cb-b522b47a-0d1c-4ab8-8381-b26100ed076d",
+        "rss-cz-b522b47a-0d1c-4ab8-8381-b26100ed076d"
+      ],
+      "mediadores_candidatos": [
+        "tema-007"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "divergencia_editorial",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-005",
+      "conteudo_id": "rss-cb-bd5eb226-4d90-4c21-981c-b2cf0122b1ef",
+      "manifestacoes_com_sinal": [
+        "rss-cb-bd5eb226-4d90-4c21-981c-b2cf0122b1ef",
+        "rss-lc-bd5eb226-4d90-4c21-981c-b2cf0122b1ef",
+        "wp-cb-91964"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-16"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "rss-cb-bd5eb226-4d90-4c21-981c-b2cf0122b1ef",
+      "manifestacoes_com_sinal": [
+        "rss-cb-bd5eb226-4d90-4c21-981c-b2cf0122b1ef",
+        "rss-lc-bd5eb226-4d90-4c21-981c-b2cf0122b1ef",
+        "wp-cb-91964"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "rss-cb-d8d1a778-960a-4fe2-9932-b3b000cad82e",
+      "manifestacoes_com_sinal": [
+        "rss-cb-d8d1a778-960a-4fe2-9932-b3b000cad82e",
+        "rss-lc-d8d1a778-960a-4fe2-9932-b3b000cad82e",
+        "wp-cb-93038"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-005",
+      "conteudo_id": "rss-cb-f1192c70-be7f-412f-b864-b2d800fbdb1e",
+      "manifestacoes_com_sinal": [
+        "rss-cb-f1192c70-be7f-412f-b864-b2d800fbdb1e",
+        "rss-cz-f1192c70-be7f-412f-b864-b2d800fbdb1e",
+        "wp-cb-92000"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-16",
+        "termo-wp-856"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-007",
+      "conteudo_id": "rss-cb-f1192c70-be7f-412f-b864-b2d800fbdb1e",
+      "manifestacoes_com_sinal": [
+        "rss-cb-f1192c70-be7f-412f-b864-b2d800fbdb1e",
+        "rss-cz-f1192c70-be7f-412f-b864-b2d800fbdb1e",
+        "wp-cb-92000"
+      ],
+      "mediadores_candidatos": [
+        "tema-003"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "rss-cb-http://lucianopires.podbean.com/mf/feed/89hq6p/Cafezinho_293_-_Democracia_da_porta_pra_fora_6657s.mp3",
+      "manifestacoes_com_sinal": [
+        "rss-cb-http://lucianopires.podbean.com/mf/feed/89hq6p/Cafezinho_293_-_Democracia_da_porta_pra_fora_6657s.mp3",
+        "rss-cz-http://lucianopires.podbean.com/mf/feed/89hq6p/Cafezinho_293_-_Democracia_da_porta_pra_fora_6657s.mp3",
+        "wp-cb-77971"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-004",
+      "conteudo_id": "rss-cb-http://lucianopires.podbean.com/mf/feed/9jkqqh/278-iniciativa-e-acabativa.mp3",
+      "manifestacoes_com_sinal": [
+        "rss-cb-http://lucianopires.podbean.com/mf/feed/9jkqqh/278-iniciativa-e-acabativa.mp3",
+        "wp-cb-22312"
+      ],
+      "mediadores_candidatos": [
+        "tema-019",
+        "termo-wp-402"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-007",
+      "conteudo_id": "rss-cb-http://lucianopires.podbean.com/mf/feed/ar75gi/Cafezinho_273_-_Produtividade_Antifr_gil.mp3",
+      "manifestacoes_com_sinal": [
+        "rss-cb-http://lucianopires.podbean.com/mf/feed/ar75gi/Cafezinho_273_-_Produtividade_Antifr_gil.mp3",
+        "rss-cz-http://lucianopires.podbean.com/mf/feed/ar75gi/Cafezinho_273_-_Produtividade_Antifr_gil.mp3",
+        "wp-cb-77204"
+      ],
+      "mediadores_candidatos": [
+        "tema-003"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "rss-cb-http://lucianopires.podbean.com/mf/feed/ihsu2m/Cafe_Brasil_264_-_Democracia_e_censura.mp3",
+      "manifestacoes_com_sinal": [
+        "rss-cb-http://lucianopires.podbean.com/mf/feed/ihsu2m/Cafe_Brasil_264_-_Democracia_e_censura.mp3",
+        "wp-cb-22328"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "rss-cb-http://lucianopires.podbean.com/mf/feed/jtyv95/Cafe_Brasil_620_-_Democracia_tolerancia_e_censura.m4a",
+      "manifestacoes_com_sinal": [
+        "rss-cb-http://lucianopires.podbean.com/mf/feed/jtyv95/Cafe_Brasil_620_-_Democracia_tolerancia_e_censura.m4a",
+        "wp-cb-59903"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-005",
+      "conteudo_id": "rss-cb-http://lucianopires.podbean.com/mf/feed/ugqxpz/492-qual-e-seu-proposito.mp3",
+      "manifestacoes_com_sinal": [
+        "rss-cb-http://lucianopires.podbean.com/mf/feed/ugqxpz/492-qual-e-seu-proposito.mp3",
+        "wp-cb-26500"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-16"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "rss-cb-http://lucianopires.podbean.com/mf/feed/whkz4t/Cafe_Brasil_659_-_Empreendedorismo_no_palco.m4a",
+      "manifestacoes_com_sinal": [
+        "rss-cb-http://lucianopires.podbean.com/mf/feed/whkz4t/Cafe_Brasil_659_-_Empreendedorismo_no_palco.m4a",
+        "wp-cb-68984"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-005",
+      "conteudo_id": "rss-cb-http://lucianopires.podbean.com/mf/feed/yxssqe/494-o-bom-proposito.mp3",
+      "manifestacoes_com_sinal": [
+        "rss-cb-http://lucianopires.podbean.com/mf/feed/yxssqe/494-o-bom-proposito.mp3",
+        "wp-cb-26643"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-16"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-004",
+      "conteudo_id": "wp-cb-17865",
+      "manifestacoes_com_sinal": [
+        "wp-cb-17865"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-402"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-004",
+      "conteudo_id": "wp-cb-22807",
+      "manifestacoes_com_sinal": [
+        "wp-cb-22807"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-402"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "wp-cb-24131",
+      "manifestacoes_com_sinal": [
+        "wp-cb-24131"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "wp-cb-26137",
+      "manifestacoes_com_sinal": [
+        "wp-cb-26137"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "wp-cb-27067",
+      "manifestacoes_com_sinal": [
+        "wp-cb-27067"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "wp-cb-36207",
+      "manifestacoes_com_sinal": [
+        "wp-cb-36207"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "wp-cb-37871",
+      "manifestacoes_com_sinal": [
+        "wp-cb-37871"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "wp-cb-39642",
+      "manifestacoes_com_sinal": [
+        "wp-cb-39642"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "wp-cb-41040",
+      "manifestacoes_com_sinal": [
+        "wp-cb-41040"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "wp-cb-49776",
+      "manifestacoes_com_sinal": [
+        "wp-cb-49776"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "wp-cb-60195",
+      "manifestacoes_com_sinal": [
+        "wp-cb-60195"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "wp-cb-63338",
+      "manifestacoes_com_sinal": [
+        "wp-cb-63338"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "wp-cb-71117",
+      "manifestacoes_com_sinal": [
+        "wp-cb-71117"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-005",
+      "conteudo_id": "wp-cb-76985",
+      "manifestacoes_com_sinal": [
+        "wp-cb-76985"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-16"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-010",
+      "conteudo_id": "wp-cb-77208",
+      "manifestacoes_com_sinal": [
+        "wp-cb-77208"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-816"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-005",
+      "conteudo_id": "wp-cb-77533",
+      "manifestacoes_com_sinal": [
+        "wp-cb-77533"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-16"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-011",
+      "conteudo_id": "wp-cb-81486",
+      "manifestacoes_com_sinal": [
+        "wp-cb-81486"
+      ],
+      "mediadores_candidatos": [
+        "metodo-001",
+        "tema-002"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "wp-cb-81554",
+      "manifestacoes_com_sinal": [
+        "wp-cb-81554"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-007",
+      "conteudo_id": "wp-cb-83259",
+      "manifestacoes_com_sinal": [
+        "wp-cb-83259"
+      ],
+      "mediadores_candidatos": [
+        "tema-003"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-016",
+      "conteudo_id": "wp-cb-83436",
+      "manifestacoes_com_sinal": [
+        "wp-cb-83436"
+      ],
+      "mediadores_candidatos": [
+        "tema-010"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "divergencia_editorial",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-007",
+      "conteudo_id": "wp-cb-83777",
+      "manifestacoes_com_sinal": [
+        "wp-cb-83777"
+      ],
+      "mediadores_candidatos": [
+        "tema-003"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-011",
+      "conteudo_id": "wp-cb-83777",
+      "manifestacoes_com_sinal": [
+        "wp-cb-83777"
+      ],
+      "mediadores_candidatos": [
+        "metodo-001",
+        "tema-002"
+      ],
+      "prioridade": "tema_principal_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-017",
+      "conteudo_id": "wp-cb-84700",
+      "manifestacoes_com_sinal": [
+        "wp-cb-84700"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-2075"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-014",
+      "conteudo_id": "wp-cb-88123",
+      "manifestacoes_com_sinal": [
+        "wp-cb-88123"
+      ],
+      "mediadores_candidatos": [
+        "termo-wp-1581"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-007",
+      "conteudo_id": "wp-cb-88468",
+      "manifestacoes_com_sinal": [
+        "wp-cb-88468"
+      ],
+      "mediadores_candidatos": [
+        "tema-003"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "wp-cb-88639",
+      "manifestacoes_com_sinal": [
+        "wp-cb-88639"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-006",
+      "conteudo_id": "wp-cb-92830",
+      "manifestacoes_com_sinal": [
+        "wp-cb-92830"
+      ],
+      "mediadores_candidatos": [
+        "tema-009"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "divergencia_editorial",
+      "condicao_acesso": "fonte_inventariada"
+    },
+    {
+      "necessidade_id": "nec-001",
+      "conteudo_id": "wp-cb-93171",
+      "manifestacoes_com_sinal": [
+        "wp-cb-93171"
+      ],
+      "mediadores_candidatos": [
+        "tema-001"
+      ],
+      "prioridade": "tema_candidato",
+      "motivo": "mediador_controlado_e_pista_no_titulo",
+      "estado": "triagem_sem_validacao",
+      "motivo_revisao": "aguarda_leitura_contextual",
+      "condicao_acesso": "fonte_inventariada"
+    }
+  ],
+  "decisoes": [
+    {
+      "item": "Quero agir com mais responsabilidade",
+      "estado": "proposta_em_revisao",
+      "motivo": "Os títulos tratam responsabilidade em contextos diferentes. Verificar os recortes e a possível sobreposição com critérios éticos.",
+      "registros_candidatos": [
+        "wp-cb-60244",
+        "wp-cb-92128"
+      ]
+    },
+    {
+      "item": "wp-cb-83436",
+      "estado": "pendente",
+      "motivo": "Divergência editorial herdada. A associação no índice aguarda validação."
+    },
+    {
+      "item": "nec-015 e nec-011",
+      "estado": "distincao_editorial_candidata",
+      "motivo": "Adaptação a uma mudança já em curso e planejamento para cenários futuros são recortes distintos."
+    },
+    {
+      "item": "palestra-temponomia-como-entender-e-usar-melhor-o-seu-tempo e wp-cb-88123",
+      "estado": "correspondencia_em_revisao",
+      "motivo": "Títulos próximos em formatos distintos. A fonte da palestra representa o assunto neste índice enquanto a equivalência é revisada."
+    },
+    {
+      "item": "LíderCast 433",
+      "estado": "divergencia_preservada",
+      "fonte": "Matriz de conflitos - Lote 003.json"
+    }
+  ]
+}

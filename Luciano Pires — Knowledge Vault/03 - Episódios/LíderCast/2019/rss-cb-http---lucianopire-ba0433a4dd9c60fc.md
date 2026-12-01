@@ -1,0 +1,55 @@
+---
+# LOTE 009: inicio propriedades
+id: "rss-cb-http://lucianopires.podbean.com/mf/feed/umf27c/LiderCast_151_Irineu_Toledo.m4a"
+titulo_original: "LíderCast 151 – Irineu Toledo"
+titulo_exibicao: "LíderCast 151 – Irineu Toledo"
+aliases: ["LíderCast 151 – Irineu Toledo"]
+natureza_editorial: "episodio_podcast"
+programas_ids: ["programa-rss-cb", "programa-rss-lc"]
+serie_ou_colecao: null
+publicado_em: "2019-05-02"
+autor: null
+url_original: "https://omny.fm/shows/lidercast-cafebrasil/lidercast-151-irineu-toledo"
+manifestacoes_ids: ["rss-cb-http://lucianopires.podbean.com/mf/feed/umf27c/LiderCast_151_Irineu_Toledo.m4a", "rss-lc-http://lucianopires.podbean.com/mf/feed/umf27c/LiderCast_151_Irineu_Toledo.m4a", "wp-cb-70610"]
+areas_candidatas_ids: []
+macrocategorias_candidatas_ids: []
+tema_principal_candidato_id: null
+temas_secundarios_candidatos_ids: []
+evidencia_niveis: ["E0", "E1", "E2", "E3"]
+estado_classificacao: "sem_evidencia_suficiente"
+curadoria: "pendente"
+acesso: "fonte_no_recorte"
+reutilizacao: "nao_confirmada"
+proveniencia: "Fontes públicas/RSS programas - Lote 002.json"
+data_coleta: "2026-11-30"
+versao_ficha: "V2-L009"
+# LOTE 009: fim propriedades
+---
+<!-- LOTE 009: ficha -->
+
+# LíderCast 151 – Irineu Toledo
+
+<!-- LOTE 009: inicio gerado -->
+## Ficha do inventário
+
+`rss-cb-http://lucianopires.podbean.com/mf/feed/umf27c/LiderCast_151_Irineu_Toledo.m4a` · episodio podcast · [Abrir fonte original](<https://omny.fm/shows/lidercast-cafebrasil/lidercast-151-irineu-toledo>)
+
+- **Publicação:** 2019-05-02
+- **Autor documentado:** Não informado no inventário
+- **Classificação:** sem_evidencia_suficiente · curadoria pendente
+- **Evidência:** E0, E1, E2, E3
+- **Acesso:** fonte no recorte · reutilização nao confirmada
+- **Proveniência:** `Fontes públicas/RSS programas - Lote 002.json` · coleta 2026-11-30
+- **Programas:** [[02 - Programas/Canal Café Brasil|Canal Café Brasil]], [[02 - Programas/LíderCast|LíderCast]]
+- **Pessoas, participações e entidades:** [[10 - Pessoas/Ocorrências/I/participacao-lc-cb747de6e1565832b4b26f7e|Irineu Toledo]]
+
+### Manifestações de origem
+
+- [LíderCast 151 – Irineu Toledo](<https://omny.fm/shows/lidercast-cafebrasil/lidercast-151-irineu-toledo>) · `rss-cb-http://lucianopires.podbean.com/mf/feed/umf27c/LiderCast_151_Irineu_Toledo.m4a` · GUID `http://lucianopires.podbean.com/mf/feed/umf27c/LiderCast_151_Irineu_Toledo.m4a` · Thu, 02 May 2019 00:02:00 +0000
+- [LíderCast 151 – Irineu Toledo](<https://omny.fm/shows/lidercast-cafebrasil/lidercast-151-irineu-toledo>) · `rss-lc-http://lucianopires.podbean.com/mf/feed/umf27c/LiderCast_151_Irineu_Toledo.m4a` · GUID `http://lucianopires.podbean.com/mf/feed/umf27c/LiderCast_151_Irineu_Toledo.m4a` · Thu, 02 May 2019 00:02:00 +0000
+- [LíderCast 151 – Irineu Toledo](<https://portal.lucianopires.com.br/lidercast-151-irineu-toledo/>) · `wp-cb-70610` · 2019-05-02T00:02:26
+  - Categorias: [[09 - Temas e Subtemas/Categorias e assuntos originais - 001#categories-31-3b87132eeda655a4|Lidercast]], [[09 - Temas e Subtemas/Categorias e assuntos originais - 001#categories-2499-20d3c5ecafd56351|Resumos]]
+  - Tags: audiência (`1430`), irineu toledo (`3986`), radialista (`3987`), rádio (`1206`), voz (`3988`)
+<!-- LOTE 009: fim gerado -->
+
+## Anotações pessoais

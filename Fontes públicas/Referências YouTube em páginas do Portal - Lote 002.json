@@ -1,0 +1,76 @@
+{
+  "fonte": "https://portal.lucianopires.com.br/wp-json/wp/v2/pages",
+  "total_fonte": 12,
+  "publicacoes_lidas": 12,
+  "paginas_lidas": [
+    1
+  ],
+  "paginas_faltantes": [],
+  "falhas": {},
+  "referencias": [
+    {
+      "destino_id": "yt-qH3_824W3xA",
+      "youtube_video_id": "qH3_824W3xA",
+      "url_destino": "https://www.youtube.com/watch?v=qH3_824W3xA",
+      "superficie": "watch",
+      "origem_id": "wp-cb-pagina-90597",
+      "url_fonte": "https://portal.lucianopires.com.br/historia-do-programa/",
+      "tipo": "referencia",
+      "natureza": "explicita",
+      "status": "verificado",
+      "metodo": "URL no corpo publicado",
+      "confianca": "alta",
+      "evidencias": [
+        "https://portal.lucianopires.com.br/historia-do-programa/"
+      ]
+    },
+    {
+      "destino_id": "yt-RLtOyIQG_lo",
+      "youtube_video_id": "RLtOyIQG_lo",
+      "url_destino": "https://www.youtube.com/watch?v=RLtOyIQG_lo",
+      "superficie": "embed",
+      "origem_id": "wp-cb-pagina-90597",
+      "url_fonte": "https://portal.lucianopires.com.br/historia-do-programa/",
+      "tipo": "referencia",
+      "natureza": "explicita",
+      "status": "verificado",
+      "metodo": "URL no corpo publicado",
+      "confianca": "alta",
+      "evidencias": [
+        "https://portal.lucianopires.com.br/historia-do-programa/"
+      ]
+    },
+    {
+      "destino_id": "yt-GqJCkrhtYHE",
+      "youtube_video_id": "GqJCkrhtYHE",
+      "url_destino": "https://www.youtube.com/watch?v=GqJCkrhtYHE",
+      "superficie": "watch",
+      "origem_id": "wp-cb-pagina-90597",
+      "url_fonte": "https://portal.lucianopires.com.br/historia-do-programa/",
+      "tipo": "referencia",
+      "natureza": "explicita",
+      "status": "verificado",
+      "metodo": "URL no corpo publicado",
+      "confianca": "alta",
+      "evidencias": [
+        "https://portal.lucianopires.com.br/historia-do-programa/"
+      ]
+    },
+    {
+      "destino_id": "yt--ziCHK5cTu8",
+      "youtube_video_id": "-ziCHK5cTu8",
+      "url_destino": "https://www.youtube.com/watch?v=-ziCHK5cTu8",
+      "superficie": "embed",
+      "origem_id": "wp-cb-pagina-90620",
+      "url_fonte": "https://portal.lucianopires.com.br/a-formula-da-inovacao/",
+      "tipo": "referencia",
+      "natureza": "explicita",
+      "status": "verificado",
+      "metodo": "URL no corpo publicado",
+      "confianca": "alta",
+      "evidencias": [
+        "https://portal.lucianopires.com.br/a-formula-da-inovacao/"
+      ]
+    }
+  ]
+}

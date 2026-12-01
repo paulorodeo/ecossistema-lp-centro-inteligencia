@@ -1,0 +1,1507 @@
+{
+  "confirmadas": [
+    {
+      "id": "programa-rss-lc",
+      "tipo": "programa",
+      "nome": "Lidercast Café Brasil",
+      "estado": "confirmado_na_fonte",
+      "fonte": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/96b1993c-7047-47e4-a6db-b40101365c75/e1cf8bf6-ae5b-4ccc-9499-b40101365c7e/podcast.rss"
+    },
+    {
+      "id": "programa-rss-cb",
+      "tipo": "programa",
+      "nome": "Canal Café Brasil",
+      "estado": "confirmado_na_fonte",
+      "fonte": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/d4cef5c8-cee0-4ac8-a2e5-b4010135e689/676eef67-39ad-4721-a8d2-b4010135e69d/podcast.rss"
+    },
+    {
+      "id": "programa-rss-cz",
+      "tipo": "programa",
+      "nome": "Cafezinho",
+      "estado": "confirmado_na_fonte",
+      "fonte": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/65fc11a8-fe14-41ff-95da-b401013597b8/1d2138df-440b-4846-b037-b401013597c3/podcast.rss"
+    },
+    {
+      "id": "programa-rss-cl",
+      "tipo": "programa",
+      "nome": "Café com Leite",
+      "estado": "confirmado_na_fonte",
+      "fonte": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/4bb8524e-9d5a-4c66-98a9-b4010134d6c9/7cd088e0-d2c7-483e-a1b5-b4010134d6d5/podcast.rss"
+    },
+    {
+      "id": "programa-rss-cm",
+      "tipo": "programa",
+      "nome": "Café Brasil Musical",
+      "estado": "confirmado_na_fonte",
+      "fonte": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/d4cef5c8-cee0-4ac8-a2e5-b4010135e689/51cae7d3-fa3c-4192-ba93-b405015927be/podcast.rss"
+    },
+    {
+      "id": "pessoa-luciano-pires",
+      "tipo": "pessoa",
+      "nome": "Luciano Pires",
+      "estado": "confirmado_na_fonte",
+      "papeis_documentados": [
+        "apresentador",
+        "autor"
+      ],
+      "fonte": "https://lucianopires.com.br/quem-e-esse-cara/"
+    },
+    {
+      "id": "org-cafe-brasil-editorial",
+      "tipo": "organizacao",
+      "nome": "Café Brasil Editorial Ltda",
+      "estado": "confirmado_na_fonte",
+      "fonte": "https://podcasts.apple.com/br/podcast/lidercast-caf%C3%A9-brasil/id1007913628"
+    },
+    {
+      "id": "palestra-vender-para-o-cerebro-2-0-o-que-a-neurociencia-revela-sobre-o-consumidor-moderno",
+      "tipo": "palestra",
+      "nome": "Vender para o Cérebro 2.0 – A neurociência do consumidor",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-mallory-everest-sonho-e-tragedia",
+      "tipo": "palestra",
+      "nome": "Rumo ao Topo – O fator humano na era da IA",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-temponomia-como-entender-e-usar-melhor-o-seu-tempo",
+      "tipo": "palestra",
+      "nome": "Echronomia – use melhor o seu tempo",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-assedio-moral-no-trabalho",
+      "tipo": "palestra",
+      "nome": "Assédio no Trabalho: eu disse NÃO!",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-merdades-e-ventiras",
+      "tipo": "palestra",
+      "nome": "Inteligência acima da mídia",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-planejamento-antifragil-2",
+      "tipo": "palestra",
+      "nome": "Planejamento Antifrágil",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-produtividade-antifragil",
+      "tipo": "palestra",
+      "nome": "Produtividade Antifrágil",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-quanto-voce-vale",
+      "tipo": "palestra",
+      "nome": "Quanto você vale? Uma visão sobre meritocracia",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-acontabilidade-360",
+      "tipo": "palestra",
+      "nome": "Acontabilidade 360",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-formula-inovacao",
+      "tipo": "palestra",
+      "nome": "A Fórmula da Inovação",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-a-formula-da-inovacao",
+      "tipo": "palestra",
+      "nome": "Comunicação em Tempos de Cólera",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-gente-nutritiva-vendedor-nutritivo",
+      "tipo": "palestra",
+      "nome": "Gente Nutritiva/Vendedor Nutritivo",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-geracao-t",
+      "tipo": "palestra",
+      "nome": "Geração T",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-lideranca-servico-publico",
+      "tipo": "palestra",
+      "nome": "Liderança e Transformação no Serviço Público",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-lideranca-em-tempos-velozes-e-furiosos",
+      "tipo": "palestra",
+      "nome": "Liderança em tempos velozes e furiosos",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-lideranca-nutritiva",
+      "tipo": "palestra",
+      "nome": "Liderança Nutritiva",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-o-meu-everest",
+      "tipo": "palestra",
+      "nome": "O Meu Everest – Como sair do sonho para a execução",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "palestra-tudo-bem-se-me-convem",
+      "tipo": "palestra",
+      "nome": "Tudo bem, se me convém – Moral e Ética na prática",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/palestras/"
+    },
+    {
+      "id": "obra-diario-lider",
+      "tipo": "obra",
+      "nome": "Diário de um líder",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/quem-e-esse-cara/escritor/"
+    },
+    {
+      "id": "obra-meu-everest",
+      "tipo": "obra",
+      "nome": "Meu Everest",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://lucianopires.com.br/publicacoes/"
+    },
+    {
+      "id": "cbp-000002",
+      "tipo": "curso",
+      "nome": "Curso BRAINROT - O que está acontecendo com nosso cérebro?",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://www.cafebrasilpremium.com.br/app"
+    },
+    {
+      "id": "cbp-000016",
+      "tipo": "curso",
+      "nome": "Curso - Escreva e Publique seu Livro",
+      "estado": "confirmado_na_listagem",
+      "fonte": "https://www.cafebrasilpremium.com.br/app"
+    }
+  ],
+  "candidatas": [
+    {
+      "id": "ent-candidata-81d4d2fbbdbfb19a1c6ac0f6",
+      "tipo_candidato": "conceito",
+      "chave_comparacao": "antifragilidade",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Antifragilidade",
+          "registro_id": "tema-003",
+          "fonte": "Dicionário.json",
+          "metodo": "termo candidato da taxonomia piloto; autoria pendente"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-0d95a3acf942153a4e0c4a1d",
+      "tipo_candidato": "conceito",
+      "chave_comparacao": "atencao",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Atenção",
+          "registro_id": "tema-006",
+          "fonte": "Dicionário.json",
+          "metodo": "termo candidato da taxonomia piloto; autoria pendente"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-642caec813587903cbc8a755",
+      "tipo_candidato": "conceito",
+      "chave_comparacao": "comunicacao",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Comunicação",
+          "registro_id": "tema-005",
+          "fonte": "Dicionário.json",
+          "metodo": "termo candidato da taxonomia piloto; autoria pendente"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-bcdf65e952eb3f5cdd6306dd",
+      "tipo_candidato": "conceito",
+      "chave_comparacao": "distracao digital",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Distração digital",
+          "registro_id": "subtema-001",
+          "fonte": "Dicionário.json",
+          "metodo": "termo candidato da taxonomia piloto; autoria pendente"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-ecbba3af95f9238e3efdec20",
+      "tipo_candidato": "conceito",
+      "chave_comparacao": "etica",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Ética",
+          "registro_id": "tema-004",
+          "fonte": "Dicionário.json",
+          "metodo": "termo candidato da taxonomia piloto; autoria pendente"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-ab477ddb8f7a14e4361ec5c4",
+      "tipo_candidato": "conceito",
+      "chave_comparacao": "lideranca",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Liderança",
+          "registro_id": "tema-001",
+          "fonte": "Dicionário.json",
+          "metodo": "termo candidato da taxonomia piloto; autoria pendente"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-0c121a132894b262d9282586",
+      "tipo_candidato": "conceito",
+      "chave_comparacao": "pensamento critico",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Pensamento Crítico",
+          "registro_id": "tema-007",
+          "fonte": "Dicionário.json",
+          "metodo": "termo candidato da taxonomia piloto; autoria pendente"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-fea110c421971f76da69634b",
+      "tipo_candidato": "conceito",
+      "chave_comparacao": "planejamento",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Planejamento",
+          "registro_id": "tema-002",
+          "fonte": "Dicionário.json",
+          "metodo": "termo candidato da taxonomia piloto; autoria pendente"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-caaa27e7b989e9b2e328d2ec",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "a autoconfianca pela imagem",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "A autoconfiança pela imagem",
+          "registro_id": "rss-lc-f33c1080-2cc4-4c95-a651-b2d60101c136",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-368-a-autoconfian-a-pela-imagem-adriana-oliveira",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-d841e07c4f688103ae52da4f",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "alberto yoshida",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Alberto Yoshida",
+          "registro_id": "rss-lc-e207371d-1fad-41e2-8002-b33e014edffe",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-381-alberto-yoshida-excel-ncia-em-distribui-o-no-agro",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-fe5addd72938bf2ca40c34f2",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "alon lavi",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Alon Lavi",
+          "registro_id": "rss-lc-39c64c9f-162d-441b-8674-b3b700d29085",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-208-alon-lavi-revisitado",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-dcbfcff554995dfcc9d2de76",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "amauri gouveia",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Amauri Gouveia",
+          "registro_id": "rss-lc-cd7a808a-b3f2-4bf5-81a0-b2eb01277cf6",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-370-amauri-gouveia-o-saber-pr-tico-faz-a-diferen-a",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-9a0ac72248d6232775282c60",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "anaclaudia zani ramos",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Anaclaudia Zani Ramos",
+          "registro_id": "rss-lc-f14ac78d-dfd3-4636-8737-b3de00b5a8c5",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-400-anaclaudia-zani-ramos-a-v-ia-da-porsche",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-ffb2876bc1ec42445fa0828a",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "angelina bejgrowicz",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Angelina Bejgrowicz",
+          "registro_id": "rss-lc-2ba57d21-0637-403d-be62-b48100e2bf34",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-419-angelina-bejgrowicz-intelig-ncia-cultural",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-5babff293f4489bdfffd32d8",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "antonio beiram",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Antonio Beiram",
+          "registro_id": "rss-lc-127594c4-781c-451f-a127-b2dd012ab27c",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-368-antonio-beiram-empreendedorismo-resiliente",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-37f242e60d2d82dc50af8d23",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "antonio da luz",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Antonio da Luz",
+          "registro_id": "rss-lc-fc778d0b-e836-4de5-bef5-b4c000d20635",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-429-antonio-da-luz-economia-do-agroneg-cio",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-eda568482d7a6c51018f2b6b",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "antonio henrique",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Antonio Henrique",
+          "registro_id": "rss-lc-0ebabe01-ddfc-42e9-9991-b4ba00cc0b27",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-427-especial-andav-antonio-henrique-distribui-o-e-expans-o-do-agro",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-3885f0f4074d98b5ffe53252",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "arri coser",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Arri Coser",
+          "registro_id": "rss-lc-eb061d7f-4896-48a6-ab73-b49700234e8d",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-422-arri-coser-a-arte-do-churrasco",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-c886b54fd5370635fda63179",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "artur grymbaun",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Artur Grymbaun",
+          "registro_id": "rss-lc-0117407e-b018-4c6b-8037-b38400e04e17",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-391-artur-grymbaun-o-botic-rio-a-beleza-do-empreendedorismo",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-f1c415e3859ed8c4010cb823",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "bruno musa",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Bruno Musa",
+          "registro_id": "rss-lc-b44b0542-2af4-4d40-8e09-b46600d54628",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-415-bruno-musa-repensando-o-brasil",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-f59e9377c9afecefdda70793",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "bruno portnoi",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Bruno Portnoi",
+          "registro_id": "rss-lc-0e143663-98c6-4376-ada1-b3a800d221ba",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-396-bruno-portnoi-inova-o-sem-parar",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-1b582052bb2ff378bd237912",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "caio tulio costa",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Caio Tulio Costa",
+          "registro_id": "rss-lc-a5109fbe-71a0-4533-a711-b50601450c86",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-438-caio-tulio-costa",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-d308680b4b56cbd875e254dc",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "carla norcia",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Carla Nórcia",
+          "registro_id": "rss-lc-8edfc171-b904-411f-ae05-b4a500145eb8",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-424-carla-n-rcia-mulheres-com-a-amma",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-63b501dd9de324e5c8f5fbfa",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "christian gurtner",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Christian Gurtner",
+          "registro_id": "rss-lc-19f84351-8ed5-4b86-af1e-b40c016238e9",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-181-christian-gurtner-revisitado",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-ac10f0bdb5e00a7bfa984277",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "claudio ribeiro de jesus",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Cláudio Ribeiro de Jesus",
+          "registro_id": "rss-lc-63a3d089-4d92-4d7c-8166-b37e0164b4eb",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-390-claudio-ribeiro-curiosidade-construindo-carreira",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-ed1773c7ca5b6bebe95f9cf5",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "diogo patoilo",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Diogo Patoilo",
+          "registro_id": "rss-lc-9d194cad-cd0d-44a2-ac01-b4030155df76",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-405-diogo-patoilo-a-magia-das-feiras-de-rua",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-db464906c7b3abd450b73ee1",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "edrey momo",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Edrey Momo",
+          "registro_id": "rss-lc-4c24fd88-1d75-45f6-b4ce-b264014d89cf",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-033-edrey-momo-revisitado",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-506e5ef7413feec2bbd6b8af",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "edson lopes",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Edson Lopes",
+          "registro_id": "rss-lc-847bc1c4-b256-4fe9-936a-b3230163e416",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-377-edison-lopes-disruptivo-no-transporte-de-passageiros",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-31c812128ec92562a4174dd9",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "edu camargo",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Edu Camargo",
+          "registro_id": "rss-lc-9166d6ca-c2c1-407b-a0fe-b49000cdc368",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-421-edu-camargo-pronto-para-empreender",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-b04f58b2ddedeafa67bc5419",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "epitacio junior",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Epitácio Júnior",
+          "registro_id": "rss-lc-547d16fb-0fd6-4abe-a040-b37800e6f663",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-389-epit-cio-j-nior-anjos-corredores",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-5054d6d61f80bfbdc03d4610",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "ewertton gonzaga",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Ewertton Gonzaga",
+          "registro_id": "rss-lc-c3cdb9fe-f48d-4a34-9ab0-b30e01724b44",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-374-ewertton-gonzaga-economia-comportamental",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-c96ac8888a923c42d9eac2f2",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "fabio ota",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Fábio Ota",
+          "registro_id": "rss-lc-ac8ea689-0be6-4307-9c61-b31c00e5a9e2",
+          "fonte": "https://omny.fm/shows/cafe-brasil/ldercast-376-f-bio-ota-curando-com-games",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-b8b72da746d6bd341b96a39c",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "flavia oliveira",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Flavia Oliveira",
+          "registro_id": "rss-lc-7ffe02d9-c235-4ddf-a0bf-b3f300ee9c2e",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-403-flavia-oliveira-medicina-do-estilo-de-vida",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-5e38775cff8501f4a8c40cf5",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "fredy machado",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Fredy Machado",
+          "registro_id": "rss-lc-15e1019e-8109-4fbd-9ce5-b46c00bfc4cd",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-416-fredy-machado-vida-pessoal-x-profissional",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-a19bf23600e66c424065ff3f",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "gleiber morato",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Gleiber Morato",
+          "registro_id": "rss-lc-c1d3aedf-72ef-4d1f-97bd-b45d015db90a",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-414-gleiber-morato-performance-sob-press-o",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-65c8e6b347713972ffa65182",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "gustavo maia",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Gustavo Maia",
+          "registro_id": "rss-lc-b79c134d-9599-456e-9e42-b3fd00ce7ecc",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-404-gustavo-maia-conectando-cidad-os-com-o-governo",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-9039711407c2b3f81264ec50",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "henrique prata",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Henrique Prata",
+          "registro_id": "rss-lc-b82be817-1d4a-480b-ba46-b3bc0142abac",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-173-henrique-prata-revisitado",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-5b7beff87d890aa7df3dd435",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "ingo ploger",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Ingo Plöger",
+          "registro_id": "rss-lc-ce596cbb-21d8-46a2-8b1d-b4ad011624c0",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-425-ingo-pl-ger-escolhas-e-o-futuro-no-agro",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-819ad0750cbfcf709832239c",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "jesse guimaraes",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Jessé Guimarães",
+          "registro_id": "rss-lc-b4faceab-69e6-4e29-950a-b4fd0162cf2c",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-437-jess-guimar-es-ia-para-efici-ncia",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-a823c958c92bfb3b73f93f42",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "jose luiz tejon megido",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "José Luiz Tejon Megido",
+          "registro_id": "rss-lc-8aa6c538-acb1-48a5-af99-b4b201447866",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-426-jos-luiz-tejon-megido-o-brasil-que-produz",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-9fb1682594b5a4c7e74b4ee9",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "joy britts",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Joy Britts",
+          "registro_id": "rss-lc-04c428ae-93e1-437d-a837-b4ea00d16487",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-434-joy-britts-ci-ncia-comportamental",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-aac1692c988b43c5bcf1c627",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "juliana brito",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Juliana Brito",
+          "registro_id": "rss-lc-a78519da-2a19-4216-9550-b2e200ff527a",
+          "fonte": "https://omny.fm/shows/cafe-brasil/lidercast-369-juliana-brito-empreendedorismo-no-mundo-gamer",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-47dc6ad8a2edf0bffbe352b9",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "juliano costa",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Juliano Costa",
+          "registro_id": "rss-lc-65bab8ba-7ecf-4b00-87a9-b3e40109527f",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-401-juliano-costa-educa-o-a-solu-o",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-d66f42c588ce0ee3e1fa8e8b",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "karina kapazi",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Karina Kapazi",
+          "registro_id": "rss-lc-e523bccb-6a8d-4fee-becc-b49d01662f44",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-423-karina-kapazi-carreira-na-empresa-familiar",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-6d305bc7e1cf839c326a82ef",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "leandro bueno",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Leandro Bueno",
+          "registro_id": "rss-lc-c5166375-4c0f-44a8-bae6-ae22015626e6",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-223-leandro-bueno-o-contador",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-15a6b01c38b97aef83707716",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "leandro narloch",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Leandro Narloch",
+          "registro_id": "rss-lc-fc551288-d16f-4bd8-8566-b38d00488b74",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-392-leandro-narloch-contra-a-unanimidade-burra",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-83984475d43409215a14b262",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "lilian aliprandini",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Lilian Aliprandini",
+          "registro_id": "rss-lc-a47b5f78-dc53-44e9-9fc3-b32900ec3fee",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-378-lilian-aliprandini-investir-usando-a-lei-do-bem",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-dd8ec049e6e935237328ea96",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "lilian carvalho",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Lilian Carvalho",
+          "registro_id": "rss-lc-3e6dff74-1337-4f4a-8b95-b30100e87e82",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-372-lilian-carvalho-comunica-o-e-gera-es",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-ce31daea236e487f3f2ecebb",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "lucas souto ribeiro",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Lucas Souto Ribeiro",
+          "registro_id": "rss-lc-fa1e7f7f-7b46-4226-8cd0-b30501762574",
+          "fonte": "https://omny.fm/shows/cafe-brasil/lidercast-373-lucas-souto-ribeiro",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-fa223d4c68f34042ed4fe1e8",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "luis gonzalez",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Luis Gonzalez",
+          "registro_id": "rss-lc-c7c6143d-bfbc-4af3-8114-b43500d1454c",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-410-luiz-gonzalez-o-plano-para-sa-de-e-bem-estar",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-23ff231bc688125b29d850a3",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "luis pedro ferreira",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Luis Pedro Ferreira",
+          "registro_id": "rss-lc-c4ef4f00-9ef5-40f4-a43d-b50e00b70ab8",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-439-luis-pedro-ferreira-a-ia-e-n-s",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-a27e9dda35b2a1a9d1820292",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "marcelo camargo",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Marcelo Camargo",
+          "registro_id": "rss-lc-7c8ad16e-b006-464d-b4c0-b4f8014dd70f",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-436-marcelo-camargo-marketing-e-transforma-o-digital",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-0aee03363fc315d444feb9e6",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "marcelo neri",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Marcelo Neri",
+          "registro_id": "rss-lc-81ed9525-da8e-476f-bbba-b41a012c99fe",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-406-marcelo-neri-lideran-a-e-filosofia",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-231afa0f0a1a7f6a4b629cb7",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "marcelo pimenta",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Marcelo Pimenta",
+          "registro_id": "rss-lc-6ebd48e3-7af4-4106-9592-b4c000d94e23",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-430-especial-andav-marcelo-pimenta-risco-cr-dito-e-mudan-as-no-campo",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-0a9db5d8bd2f207bc537c423",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "marcelo schmid",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Marcelo Schmid",
+          "registro_id": "rss-lc-062d6a35-7c44-41e7-a418-b47500d7e78c",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-417-marcelo-schmid-floresta-em-p-vale-mais",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-1a5891e4353093184548d662",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "marcelo simonato",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Marcelo Simonato",
+          "registro_id": "rss-lc-396bec9c-0ae1-4a36-9945-b3930149e316",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-393-marcelo-simonato-lideran-a-com-prop-sito",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-6cc5bff08311107878168648",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "mauricio de cunto",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Mauricio de Cunto",
+          "registro_id": "rss-lc-9ac7728b-7db9-4f5c-95b6-b31501522bd1",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-375-mauricio-de-cunto-detetive-do-udio-voz-e-fala",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-a8fda55d92ea0bd319cd0c24",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "mercio gomes",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Mércio Gomes",
+          "registro_id": "rss-lc-284271e6-8ed8-4f06-9b48-b33200cadeab",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-379-m-rcio-gomes-a-revolu-o-do-pov-o",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-caa41746f2c8198255597ef5",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "nuno vancetto",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Nuno Vancetto",
+          "registro_id": "rss-lc-e6bd4392-d544-4bb1-b069-b45800bf86e2",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-413-nuno-vancetto-neuropsicologia-combatendo-as-telas",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-2fd753126b80446161c13e63",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "paula esteves",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Paula Esteves",
+          "registro_id": "rss-lc-4b46c866-562d-4ba4-bab5-b426015fa12c",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-408-paula-esteves-cia-de-talentos",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-3c006c7513d6060313b86735",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "paula schmitt",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Paula Schmitt",
+          "registro_id": "rss-lc-c6f7d70b-7cfa-49b0-b5f8-b44b00d4929a",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-261-paula-schmitt-revisitado",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-a6f2941e87ebfdec84ddbd84",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "rafael barbosa",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Rafael Barbosa",
+          "registro_id": "rss-lc-ab069c2a-f8c2-4c7e-9ad3-b47900c73a80",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-418-rafael-barbosa-coragem-de-empreender",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-d973ac140544b475768decb6",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "rafael soares",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Rafael Soares",
+          "registro_id": "rss-lc-a1711c7d-a34d-43f8-8345-b39b00e72c21",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-394-rafael-soares-empreendedor-serial",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-e5f489aee4eabfb9e3b5e953",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "rafaela provensi",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Rafaela Provensi",
+          "registro_id": "rss-lc-504e6592-9f0d-443e-80b1-b3d800d050fe",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-399-rafaela-provensi-lideran-a-para-resolver-problemas",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-1fd1730dac3ca6f971614104",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "reginaldo ferreira",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Reginaldo Ferreira",
+          "registro_id": "rss-lc-d8d1a778-960a-4fe2-9932-b3b000cad82e",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-397-reginaldo-ferreira-empreendedorismo-raiz",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-46a3107019fa69ce03cb50d5",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "renata rivetti",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Renata Rivetti",
+          "registro_id": "rss-lc-6f259d24-d758-4140-b43c-b3ee013bb6c5",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-402-renata-rivetti-a-ci-ncia-da-felicidade",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-4b0241779a3b39ad4c731bc5",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "renato buranello",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Renato Buranello",
+          "registro_id": "rss-lc-7d815e50-520e-461a-9709-b4db01006b34",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-432-especial-andav-renato-buranello-caminhos-para-financiar-o-agro",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-78a56c2f8510b64442588c99",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "renato politi",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Renato Politi",
+          "registro_id": "rss-lc-93b05f58-7b3d-4c60-9db4-b3d301325883",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-398-renato-politi-a-ci-ncia-dos-patroc-nios",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-82e2676f228edb462b4e3911",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "ricardo bonacin",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Ricardo Bonacin",
+          "registro_id": "rss-lc-c1366bfc-4676-43ed-9ae7-b4d40145df44",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-431-especial-andav-ricardo-bonacin-como-sobreviver-e-crescer-no-agro",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-08ca682ede6c37cec5679501",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "ricardo voltan",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Ricardo Voltan",
+          "registro_id": "rss-lc-9410fb49-3b2e-4c18-b889-b4f100ee533b",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-435-ricardo-voltan-organiza-o-estrutura-o-e-decis-o",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-2f4d2599954780339dd3a137",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "roberto caruso",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Roberto Caruso",
+          "registro_id": "rss-lc-836eb351-0dc7-4d28-950d-b48900e8194c",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-420-roberto-caruso-humor-com-prop-sito",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-0e6948174b8b4ed9807e0b02",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "samer agi",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Samer Agi",
+          "registro_id": "rss-lc-8813fcae-1a2f-47e0-9e4b-b42000d9e4aa",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-407-samer-agi-a-arte-da-orat-ria",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-0125fe8d7a485f9257e1acec",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "sidney del gaudio",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Sidney Del Gaudio",
+          "registro_id": "rss-lc-7ad6ba5b-c1c0-4dc8-8a64-b2f10121380d",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-371-sidney-del-gaudio-intraempreendedorismo-com-coragem",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-7129ca1282caea94817f3d25",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "soraya zanin",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Soraya Zanin",
+          "registro_id": "rss-lc-8f92b353-7ddd-43bf-9cd9-b4c000ca4546",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-428-soraya-zanin-a-ind-stria-automobil-stica-e-o-agro",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-c7f6bd390397d741f572b7cd",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "thiago azevedo",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Thiago Azevedo",
+          "registro_id": "rss-lc-be0712bd-aa36-421b-99c3-b3a000ec7db5",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-395-thiago-azevedo",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-5a6b06a75982b54ddeb5fa5b",
+      "tipo_candidato": "convidado",
+      "chave_comparacao": "waldir franzini",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Waldir Franzini",
+          "registro_id": "rss-lc-8b12149b-3d47-4be8-859e-b43c00cdbcc5",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-411-waldir-franzini-academia-do-agro",
+          "metodo": "posição após número e série em título do LíderCast"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-4c51fde4fc71f697889c6d49",
+      "tipo_candidato": "evento",
+      "chave_comparacao": "especial andav",
+      "estado": "candidato",
+      "homonimia": "nao_resolvida",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-c1366bfc-4676-43ed-9ae7-b4d40145df44",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-431-especial-andav-ricardo-bonacin-como-sobreviver-e-crescer-no-agro",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-6ebd48e3-7af4-4106-9592-b4c000d94e23",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-430-especial-andav-marcelo-pimenta-risco-cr-dito-e-mudan-as-no-campo",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-fc778d0b-e836-4de5-bef5-b4c000d20635",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-429-antonio-da-luz-economia-do-agroneg-cio",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-8f92b353-7ddd-43bf-9cd9-b4c000ca4546",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-428-soraya-zanin-a-ind-stria-automobil-stica-e-o-agro",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-0ebabe01-ddfc-42e9-9991-b4ba00cc0b27",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-427-especial-andav-antonio-henrique-distribui-o-e-expans-o-do-agro",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-d56b69f2-40f4-419e-9604-b35300e4541c",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-384-especial-andav-s-rgio-vale",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-fdf3a928-7b1a-4468-88c4-b34d010cf294",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-383-especial-andav-tatiene-tieme",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-8f677b06-35f4-4251-9ef6-b226010d1784",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-346-vivian-lima",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-16d4c057-81fb-4037-938c-b21f0156b80b",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-345-ricardo-nicodemos",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-a10990c3-e7c6-4e6b-9dad-b21900fb4763",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-344-dado-schneider",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-98fd6550-3d07-4c41-aa7d-b21300daa21c",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-343-especial-andav-paulo-tiburcio",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-d94ec1fe-1f2a-4112-a3db-b20b00d67e52",
+          "fonte": "https://omny.fm/shows/cafe-brasil/lidercast-342-gustavo-spadotti",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-356da31f-d7d5-41ae-a36a-b2040136d6e8",
+          "fonte": "https://omny.fm/shows/cafe-brasil/lidercast-341-samanta-pineda",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-9dcf5b36-2b4e-4841-b832-b1fd01629ab9",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-340-marcos-fava-neves",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-3fa51f4e-a8b4-4500-b118-b1f5013703b2",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-339-caio-carvalho",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-af956377-90f9-4357-9559-b1ef00dd3813",
+          "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-338-especial-andav-sueme-mori",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-66447cf8-1740-4864-bf8f-b1e7013fccc4",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-337-especial-andav-carlos-cogo",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-2e835198-4965-42f4-a437-b1e100e93450",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-336-roberto-rodrigues",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-714c393e-b665-46af-b42b-b1da015b90b1",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-335-especial-andav-aldo-rebelo",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-0af27692-cb22-42b9-814e-b4e30124067a",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-433-especial-andav-lilian-lima-os-desafios-do-marketing-no-agro",
+          "metodo": "rótulo editorial explícito no título"
+        },
+        {
+          "rotulo_original": "Especial Andav",
+          "registro_id": "rss-lc-7d815e50-520e-461a-9709-b4db01006b34",
+          "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-432-especial-andav-renato-buranello-caminhos-para-financiar-o-agro",
+          "metodo": "rótulo editorial explícito no título"
+        }
+      ]
+    },
+    {
+      "id": "ent-candidata-6e41e6d29ecb7b66ace040ae",
+      "tipo_candidato": "referencia_musical",
+      "chave_comparacao": "marvio ciribelli",
+      "estado": "candidato",
+      "homonimia": "nao_avaliada",
+      "ocorrencias": [
+        {
+          "rotulo_original": "Marvio Ciribelli",
+          "registro_id": "yt-canal:UCm8_XHZkaBjq6dApi5uxp6g",
+          "fonte": "https://www.youtube.com/channel/UCm8_XHZkaBjq6dApi5uxp6g",
+          "metodo": "nome após o título Febre de Blues na listagem indexada"
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "As chaves agrupam ocorrências para revisão, sem desambiguar pessoas.",
+    "Papéis de citado, artista e convidado, bem como subtipo de organização, exigem evidência explícita. Nenhuma biografia foi gerada."
+  ]
+}

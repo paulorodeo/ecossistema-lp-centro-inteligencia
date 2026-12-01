@@ -1,0 +1,86 @@
+{
+  "processamento": {
+    "processados": 11192,
+    "classificados_semanticamente_verificados": 0,
+    "temas_candidatos": 2792,
+    "tema_principal_candidato": 320,
+    "sem_evidencia_suficiente": 8303,
+    "catalogados_por_natureza": 97,
+    "ambiguidades": 5775,
+    "erros": 0
+  },
+  "unidades_por_natureza": {
+    "entidade": {
+      "unidades": 85,
+      "catalogado_em_sua_natureza": 85,
+      "principal_candidato": 0
+    },
+    "episodio_podcast": {
+      "unidades": 2440,
+      "sem_evidencia_suficiente": 923,
+      "principal_candidato": 134,
+      "candidata": 1517
+    },
+    "ficha_premium": {
+      "unidades": 34,
+      "sem_evidencia_suficiente": 26,
+      "principal_candidato": 0,
+      "candidata": 8
+    },
+    "formulacao_intelectual": {
+      "unidades": 12,
+      "catalogado_em_sua_natureza": 12,
+      "principal_candidato": 0
+    },
+    "obra_bibliografica": {
+      "unidades": 10,
+      "candidata": 2,
+      "principal_candidato": 1,
+      "sem_evidencia_suficiente": 8
+    },
+    "palestra": {
+      "unidades": 18,
+      "candidata": 16,
+      "principal_candidato": 5,
+      "sem_evidencia_suficiente": 2
+    },
+    "publicacao_wordpress": {
+      "unidades": 4336,
+      "sem_evidencia_suficiente": 3090,
+      "principal_candidato": 180,
+      "candidata": 1246
+    },
+    "referencia_audiovisual": {
+      "unidades": 4257,
+      "sem_evidencia_suficiente": 4254,
+      "principal_candidato": 0,
+      "candidata": 3
+    }
+  },
+  "manifestacoes_por_fonte": {
+    "ficha_premium": 34,
+    "formulacao_intelectual": 12,
+    "entidade": 85,
+    "obra_bibliografica": 10,
+    "palestra": 18,
+    "episodio_podcast": 3885,
+    "publicacao_wordpress": 6430,
+    "referencia_audiovisual": 4257
+  },
+  "distribuicao_evidencia_por_nivel_nao_exclusivo": {
+    "E0": 11180,
+    "E1": 6937,
+    "E2": 6840,
+    "E3": 6772,
+    "E4": 5
+  },
+  "grafo": {
+    "nos": 8025,
+    "arestas": 10205,
+    "novas_arestas": 8747,
+    "novas_temas": 5208
+  },
+  "pendencias": 9704,
+  "equivalencias_historicas_preservadas": true,
+  "classificacao_humana": "não iniciada neste lote; cobertura não é estimativa de acurácia"
+}

@@ -1,0 +1,4736 @@
+{
+  "versao": "1.1-operacional-l006",
+  "preserva_131_ids": true,
+  "definicoes_individualizadas_neste_lote": 43,
+  "termos": [
+    {
+      "id": "tema-001",
+      "preferencial": "Liderança",
+      "tipo": "tema",
+      "definicao_candidata": "Processo de exercer influência, orientar ação e mobilizar pessoas ou coletivos em torno de uma direção, em contextos formais ou informais, com ou sem cargo de gestão.",
+      "aliases": [
+        "ato de liderar"
+      ],
+      "ids_tags_originais": [
+        50
+      ],
+      "superiores": [
+        "macro-001"
+      ],
+      "subordinados": [
+        "conceito-001"
+      ],
+      "associados": [
+        "tema-009"
+      ],
+      "frequencia_observada": 243,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/lideranca/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 50,
+          "rotulo_original": "liderança",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-002",
+      "preferencial": "Planejamento",
+      "tipo": "tema",
+      "definicao_candidata": "Definição de objetivos, caminhos e recursos.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1304
+      ],
+      "superiores": [
+        "macro-001"
+      ],
+      "subordinados": [
+        "metodo-001"
+      ],
+      "associados": [],
+      "frequencia_observada": 53,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/planejamento/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1304,
+          "rotulo_original": "planejamento",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-003",
+      "preferencial": "Antifragilidade",
+      "tipo": "conceito",
+      "definicao_candidata": "Propriedade de beneficiar-se da variabilidade, de choques ou de estressores. Distinguir de resistir, recuperar-se e usar a palavra em um título comercial.",
+      "aliases": [
+        "antifrágil"
+      ],
+      "ids_tags_originais": [
+        4063
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [
+        "metodo-001"
+      ],
+      "frequencia_observada": 7,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/antifragil/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 4063,
+          "rotulo_original": "antifrágil",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "estado_atribuicao": "referencia_de_terceiro_documentada",
+      "fonte_atribuicao": "Registro de conceitos e formulações - Lote 006.json"
+    },
+    {
+      "id": "tema-004",
+      "preferencial": "Ética",
+      "tipo": "tema",
+      "definicao_candidata": "Exame dos princípios de conduta.",
+      "aliases": [],
+      "ids_tags_originais": [
+        182
+      ],
+      "superiores": [
+        "macro-003"
+      ],
+      "subordinados": [],
+      "associados": [
+        "tema-012"
+      ],
+      "frequencia_observada": 72,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/etica/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 182,
+          "rotulo_original": "ética",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "estado_atribuicao": "valor_discutido_sem_atribuicao_exclusiva",
+      "fonte_atribuicao": "Registro de conceitos e formulações - Lote 006.json"
+    },
+    {
+      "id": "tema-005",
+      "preferencial": "Comunicação",
+      "tipo": "tema",
+      "definicao_candidata": "Produção e circulação de mensagens.",
+      "aliases": [],
+      "ids_tags_originais": [
+        90
+      ],
+      "superiores": [
+        "macro-midias"
+      ],
+      "subordinados": [
+        "tema-013"
+      ],
+      "associados": [
+        "tema-020",
+        "tema-018"
+      ],
+      "frequencia_observada": 99,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/comunicacao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 90,
+          "rotulo_original": "comunicação",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-006",
+      "preferencial": "Atenção",
+      "tipo": "conceito",
+      "definicao_candidata": "Processos de seleção, sustentação e flexibilidade do foco. Pertence ao domínio de comportamento e cognição, com aplicações em mídia, trabalho e aprendizagem.",
+      "aliases": [],
+      "ids_tags_originais": [
+        4878
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [
+        "subtema-001"
+      ],
+      "associados": [
+        "tema-014"
+      ],
+      "frequencia_observada": 1,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/atencao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 4878,
+          "rotulo_original": "atenção",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-007",
+      "preferencial": "Pensamento Crítico",
+      "tipo": "tema",
+      "definicao_candidata": "Avaliação de argumentos e evidências.",
+      "aliases": [],
+      "ids_tags_originais": [
+        706
+      ],
+      "superiores": [
+        "macro-003"
+      ],
+      "subordinados": [],
+      "associados": [
+        "tema-016"
+      ],
+      "frequencia_observada": 6,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/pensamento-critico/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 706,
+          "rotulo_original": "pensamento crítico",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "subtema-001",
+      "preferencial": "Distração digital",
+      "tipo": "subtema",
+      "definicao_candidata": "Desvio de atenção em ambientes digitais.",
+      "aliases": [],
+      "ids_tags_originais": [],
+      "superiores": [
+        "tema-006"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": null,
+      "fontes": [],
+      "evidencias": [],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "baixa"
+    },
+    {
+      "id": "tema-008",
+      "preferencial": "Política",
+      "tipo": "tema",
+      "definicao_candidata": "Instituições e práticas ligadas ao poder público.",
+      "aliases": [],
+      "ids_tags_originais": [
+        40
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [
+        "lugar-001",
+        "termo-ambiguo-001"
+      ],
+      "frequencia_observada": 376,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/politica/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 40,
+          "rotulo_original": "política",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-009",
+      "preferencial": "Empreendedorismo",
+      "tipo": "tema",
+      "definicao_candidata": "Criação e desenvolvimento de negócios ou iniciativas.",
+      "aliases": [],
+      "ids_tags_originais": [
+        38
+      ],
+      "superiores": [
+        "macro-006"
+      ],
+      "subordinados": [],
+      "associados": [
+        "tema-001"
+      ],
+      "frequencia_observada": 245,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/empreendedorismo/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 38,
+          "rotulo_original": "empreendedorismo",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-010",
+      "preferencial": "Educação",
+      "tipo": "tema",
+      "definicao_candidata": "Práticas de ensino, aprendizagem e formação.",
+      "aliases": [],
+      "ids_tags_originais": [
+        42
+      ],
+      "superiores": [
+        "macro-005"
+      ],
+      "subordinados": [
+        "tema-020"
+      ],
+      "associados": [],
+      "frequencia_observada": 147,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/educacao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 42,
+          "rotulo_original": "educação",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-011",
+      "preferencial": "Inovação",
+      "tipo": "tema",
+      "definicao_candidata": "Desenvolvimento e aplicação de mudanças em práticas ou produtos.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1886
+      ],
+      "superiores": [
+        "macro-007"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 39,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/inovacao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1886,
+          "rotulo_original": "inovação",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-012",
+      "preferencial": "Moral",
+      "tipo": "conceito",
+      "definicao_candidata": "Costumes, valores e normas de conduta.",
+      "aliases": [],
+      "ids_tags_originais": [
+        184
+      ],
+      "superiores": [
+        "macro-003"
+      ],
+      "subordinados": [],
+      "associados": [
+        "tema-004"
+      ],
+      "frequencia_observada": 65,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/moral/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 184,
+          "rotulo_original": "Moral",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-013",
+      "preferencial": "Imprensa",
+      "tipo": "subtema",
+      "definicao_candidata": "Atividade e instituições de produção jornalística.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1023
+      ],
+      "superiores": [
+        "tema-005"
+      ],
+      "subordinados": [],
+      "associados": [
+        "tema-014"
+      ],
+      "frequencia_observada": 61,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/imprensa/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1023,
+          "rotulo_original": "imprensa",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-014",
+      "preferencial": "Mídia",
+      "tipo": "tema",
+      "definicao_candidata": "Meios de circulação de conteúdo.",
+      "aliases": [],
+      "ids_tags_originais": [
+        93
+      ],
+      "superiores": [
+        "macro-midias"
+      ],
+      "subordinados": [],
+      "associados": [
+        "tema-013",
+        "tema-006"
+      ],
+      "frequencia_observada": 64,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/midia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 93,
+          "rotulo_original": "mídia",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-015",
+      "preferencial": "Agronegócio",
+      "tipo": "tema",
+      "definicao_candidata": "Cadeias produtivas e mercados do setor agropecuário.",
+      "aliases": [],
+      "ids_tags_originais": [
+        715
+      ],
+      "superiores": [
+        "macro-006"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 54,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/agronegocio/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 715,
+          "rotulo_original": "agronegócio",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-016",
+      "preferencial": "Tomada de decisão",
+      "tipo": "tema",
+      "definicao_candidata": "Comparar alternativas e escolher como agir.",
+      "aliases": [],
+      "ids_tags_originais": [
+        3145
+      ],
+      "superiores": [
+        "macro-001",
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [
+        "tema-007"
+      ],
+      "frequencia_observada": 13,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/tomada-de-decisao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 3145,
+          "rotulo_original": "tomada de decisão",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "nota_hierarquia": "Processo cognitivo com aplicação explícita a gestão; proposta de navegação em dois domínios."
+    },
+    {
+      "id": "tema-017",
+      "preferencial": "Inteligência artificial",
+      "tipo": "tema",
+      "definicao_candidata": "Técnicas computacionais de inferência, previsão ou geração.",
+      "aliases": [],
+      "ids_tags_originais": [
+        2116
+      ],
+      "superiores": [
+        "macro-007"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 18,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/inteligencia-artificial/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 2116,
+          "rotulo_original": "inteligência artificial",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-018",
+      "preferencial": "Música",
+      "tipo": "tema",
+      "definicao_candidata": "Práticas, repertórios e produção musical.",
+      "aliases": [],
+      "ids_tags_originais": [
+        123
+      ],
+      "superiores": [
+        "macro-cultura"
+      ],
+      "subordinados": [],
+      "associados": [
+        "tema-005"
+      ],
+      "frequencia_observada": 64,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/musica/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 123,
+          "rotulo_original": "música",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-019",
+      "preferencial": "Produtividade",
+      "tipo": "tema",
+      "definicao_candidata": "Organização de tempo e recursos para produzir resultados.",
+      "aliases": [],
+      "ids_tags_originais": [
+        29
+      ],
+      "superiores": [
+        "macro-001"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 50,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/produtividade/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 29,
+          "rotulo_original": "produtividade",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "tema-020",
+      "preferencial": "Educação Clássica",
+      "tipo": "subtema",
+      "definicao_candidata": "Tradições pedagógicas que incluem o Trivium.",
+      "aliases": [],
+      "ids_tags_originais": [
+        3799
+      ],
+      "superiores": [
+        "tema-010"
+      ],
+      "subordinados": [],
+      "associados": [
+        "tema-005"
+      ],
+      "frequencia_observada": 34,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/educacao-classica/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 3799,
+          "rotulo_original": "Educação Clássica",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "conceito-001",
+      "preferencial": "Liderança Nutritiva",
+      "tipo": "conceito_autoral_candidato",
+      "definicao_candidata": "Formulação editorial sobre liderança que desenvolve pessoas.",
+      "aliases": [],
+      "ids_tags_originais": [
+        6011
+      ],
+      "superiores": [
+        "tema-001"
+      ],
+      "subordinados": [],
+      "associados": [
+        "conceito-002"
+      ],
+      "frequencia_observada": 5,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/lideranca-nutritiva/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 6011,
+          "rotulo_original": "liderança nutritiva",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "autoria": "pendente_de_verificacao_documental",
+      "estado_atribuicao": "criacao_declarada_em_fonte_precedencia_nao_comprovada",
+      "fonte_atribuicao": "Registro de conceitos e formulações - Lote 006.json"
+    },
+    {
+      "id": "conceito-002",
+      "preferencial": "Gente Nutritiva",
+      "tipo": "conceito_autoral_candidato",
+      "definicao_candidata": "Expressão usada pelo autor para caracterizar modos de convivência e presença interpessoal que constituem contribuição positiva aos outros. Escopo e precedência ainda em revisão.",
+      "aliases": [],
+      "ids_tags_originais": [
+        104
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [
+        "conceito-001"
+      ],
+      "frequencia_observada": 3,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/gente-nutritiva/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 104,
+          "rotulo_original": "gente nutritiva",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "autoria": "pendente_de_verificacao_documental",
+      "estado_atribuicao": "uso_documentado_autoria_exclusiva_pendente",
+      "fonte_atribuicao": "Registro de conceitos e formulações - Lote 006.json"
+    },
+    {
+      "id": "metodo-001",
+      "preferencial": "Planejamento Antifrágil",
+      "tipo": "metodologia_candidata",
+      "definicao_candidata": "Planejamento sob incerteza, conforme apresentação da palestra.",
+      "aliases": [],
+      "ids_tags_originais": [
+        5050
+      ],
+      "superiores": [
+        "tema-002"
+      ],
+      "subordinados": [],
+      "associados": [
+        "tema-003"
+      ],
+      "frequencia_observada": 2,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/planejamento-antifragil/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 5050,
+          "rotulo_original": "planejamento antifrágil",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "autoria": "pendente_de_verificacao_documental",
+      "estado_atribuicao": "metodologia_aplicada_adaptacao_candidata",
+      "fonte_atribuicao": "Registro de conceitos e formulações - Lote 006.json"
+    },
+    {
+      "id": "lugar-001",
+      "preferencial": "Brasil",
+      "tipo": "lugar",
+      "definicao_candidata": "País. A tag pode representar apenas o contexto geográfico.",
+      "aliases": [],
+      "ids_tags_originais": [
+        245
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [
+        "tema-008"
+      ],
+      "frequencia_observada": 190,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/brasil/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 245,
+          "rotulo_original": "Brasil",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-ambiguo-001",
+      "preferencial": "Políticos",
+      "tipo": "termo_ambiguo",
+      "definicao_candidata": "Rótulo que pode indicar agentes, classe profissional ou uso retórico.",
+      "aliases": [],
+      "ids_tags_originais": [
+        317
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [
+        "tema-008"
+      ],
+      "frequencia_observada": 86,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/politicos/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 317,
+          "rotulo_original": "políticos",
+          "metodo": "vínculos observados no inventário histórico"
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-1275",
+      "preferencial": "gestão",
+      "tipo": "tema",
+      "definicao_candidata": "Coordenação de recursos, processos e responsabilidades para alcançar objetivos.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1275
+      ],
+      "superiores": [
+        "macro-001"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 71,
+      "frequencia_wp_fora_reserva": 70,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/gestao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1275,
+          "post_ids_fora_reserva": [
+            "wp-cb-25647",
+            "wp-cb-25792",
+            "wp-cb-27189"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «gestão». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Discussões sobre gestão de equipes, organizações ou processos.",
+      "criterios_exclusao": "Generalizar para toda liderança ou influência informal.",
+      "termos_proximos_nao_sinonimos": [
+        "liderança"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-25647",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-737",
+      "preferencial": "trabalho",
+      "tipo": "tema",
+      "definicao_candidata": "Atividades laborais e a organização de suas condições.",
+      "aliases": [],
+      "ids_tags_originais": [
+        737
+      ],
+      "superiores": [
+        "macro-001"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 73,
+      "frequencia_wp_fora_reserva": 72,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/trabalho/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 737,
+          "post_ids_fora_reserva": [
+            "wp-cb-23911",
+            "wp-cb-24251",
+            "wp-cb-25375"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «trabalho». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Debates sobre exigências, vínculos ou ambiente de trabalho.",
+      "criterios_exclusao": "Mencionar uma profissão sem desenvolver relações de trabalho.",
+      "termos_proximos_nao_sinonimos": [
+        "emprego"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-23911",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-856",
+      "preferencial": "carreira",
+      "tipo": "tema",
+      "definicao_candidata": "Trajetória profissional e transições ao longo do trabalho.",
+      "aliases": [],
+      "ids_tags_originais": [
+        856
+      ],
+      "superiores": [
+        "macro-001"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 51,
+      "frequencia_wp_fora_reserva": 50,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/carreira/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 856,
+          "post_ids_fora_reserva": [
+            "wp-cb-24282",
+            "wp-cb-24752",
+            "wp-cb-24869"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «carreira». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Entradas, progressão, mudança de área ou reposicionamento profissional.",
+      "criterios_exclusao": "Apenas citar o cargo atual de uma pessoa.",
+      "termos_proximos_nao_sinonimos": [
+        "trabalho"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-24282",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-851",
+      "preferencial": "desenvolvimento",
+      "tipo": "termo_ambiguo",
+      "definicao_candidata": "Rótulo editorial histórico «desenvolvimento». Usar quando a fonte sustentar a classificação como termo ambiguo.",
+      "aliases": [],
+      "ids_tags_originais": [
+        851
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 17,
+      "frequencia_wp_fora_reserva": 17,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/desenvolvimento/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 851,
+          "post_ids_fora_reserva": [
+            "wp-cb-24251",
+            "wp-cb-25641",
+            "wp-cb-26064"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-1209",
+      "preferencial": "emprego",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «emprego». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1209
+      ],
+      "superiores": [
+        "macro-001"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 13,
+      "frequencia_wp_fora_reserva": 13,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/emprego/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1209,
+          "post_ids_fora_reserva": [
+            "wp-cb-25520",
+            "wp-cb-26143",
+            "wp-cb-26491"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-1897",
+      "preferencial": "mudança",
+      "tipo": "tema",
+      "definicao_candidata": "Alteração relevante em práticas, situações ou estruturas ao longo do tempo.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1897
+      ],
+      "superiores": [
+        "macro-001"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 37,
+      "frequencia_wp_fora_reserva": 36,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/mudanca/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1897,
+          "post_ids_fora_reserva": [
+            "wp-cb-27051",
+            "wp-cb-27200",
+            "wp-cb-27220"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «mudança». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "A fonte descreve o que mudou, por quê ou com quais efeitos.",
+      "criterios_exclusao": "Ocorrência verbal sem discussão da transição.",
+      "termos_proximos_nao_sinonimos": [
+        "inovação"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-27051",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-301",
+      "preferencial": "fazer acontecer",
+      "tipo": "expressao_editorial",
+      "definicao_candidata": "Expressão editorial sobre converter intenção ou projeto em execução.",
+      "aliases": [],
+      "ids_tags_originais": [
+        301
+      ],
+      "superiores": [
+        "macro-001"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 26,
+      "frequencia_wp_fora_reserva": 26,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/fazer-acontecer/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 301,
+          "post_ids_fora_reserva": [
+            "wp-cb-22286",
+            "wp-cb-22312",
+            "wp-cb-22636"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «fazer acontecer». Usar quando a fonte sustentar a classificação como expressao editorial.",
+      "criterios_inclusao": "O texto desenvolve passagem da ideia à realização.",
+      "criterios_exclusao": "Atribuir ao autor a criação da expressão sem documentação.",
+      "termos_proximos_nao_sinonimos": [
+        "acabativa"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-22286",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-402",
+      "preferencial": "acabativa",
+      "tipo": "conceito_de_terceiro",
+      "definicao_candidata": "Capacidade de dar acabamento e continuidade prática às iniciativas, no sentido discutido no acervo.",
+      "aliases": [],
+      "ids_tags_originais": [
+        402
+      ],
+      "superiores": [
+        "macro-001"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 12,
+      "frequencia_wp_fora_reserva": 12,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/acabativa/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 402,
+          "post_ids_fora_reserva": [
+            "wp-cb-22312",
+            "wp-cb-23863",
+            "wp-cb-24642"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «acabativa». Usar quando a fonte sustentar a classificação como conceito de terceiro.",
+      "criterios_inclusao": "Há definição ou aplicação do termo acabativa; conservar o crédito ao texto de Stephen Kanitz.",
+      "criterios_exclusao": "Apresentar a palavra como criação de Luciano ou como sinônimo exato de iniciativa.",
+      "termos_proximos_nao_sinonimos": [
+        "iniciativa"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-22312",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ],
+      "estado_atribuicao": "atribuicao_a_terceiro_documentada",
+      "fonte_atribuicao": "Registro de conceitos e formulações - Lote 006.json"
+    },
+    {
+      "id": "termo-wp-308",
+      "preferencial": "comportamento",
+      "tipo": "tema",
+      "definicao_candidata": "Ações e padrões de conduta de pessoas ou grupos.",
+      "aliases": [],
+      "ids_tags_originais": [
+        308
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 79,
+      "frequencia_wp_fora_reserva": 79,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/comportamento/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 308,
+          "post_ids_fora_reserva": [
+            "wp-cb-17845",
+            "wp-cb-23836",
+            "wp-cb-24642"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «comportamento». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Explicação de decisões, hábitos ou respostas observáveis.",
+      "criterios_exclusao": "Apenas traços atribuídos sem análise de conduta.",
+      "termos_proximos_nao_sinonimos": [
+        "atitude"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-17845",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-974",
+      "preferencial": "atitude",
+      "tipo": "tema",
+      "definicao_candidata": "Disposição que orienta como a pessoa avalia uma situação ou age.",
+      "aliases": [],
+      "ids_tags_originais": [
+        974
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 75,
+      "frequencia_wp_fora_reserva": 75,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/atitude/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 974,
+          "post_ids_fora_reserva": [
+            "wp-cb-24642",
+            "wp-cb-24851",
+            "wp-cb-25300"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «atitude». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Tomada de posição, disposição de agir ou iniciativa discutida.",
+      "criterios_exclusao": "Confundir atitude com todo comportamento observável.",
+      "termos_proximos_nao_sinonimos": [
+        "comportamento"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-24642",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-152",
+      "preferencial": "escolha",
+      "tipo": "conceito",
+      "definicao_candidata": "Seleção entre alternativas distinguíveis.",
+      "aliases": [],
+      "ids_tags_originais": [
+        152
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 57,
+      "frequencia_wp_fora_reserva": 57,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/escolha/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 152,
+          "post_ids_fora_reserva": [
+            "wp-cb-17822",
+            "wp-cb-22328",
+            "wp-cb-22456"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «escolha». Usar quando a fonte sustentar a classificação como conceito.",
+      "criterios_inclusao": "Discussão de opções, critérios e consequências de escolher.",
+      "criterios_exclusao": "Mera ação sem alternativas identificadas.",
+      "termos_proximos_nao_sinonimos": [
+        "tomada de decisão"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-17822",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-2079",
+      "preferencial": "superação",
+      "tipo": "tema",
+      "definicao_candidata": "Enfrentamento de barreiras ou recuperação em relação a um desafio.",
+      "aliases": [],
+      "ids_tags_originais": [
+        2079
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 28,
+      "frequencia_wp_fora_reserva": 27,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/superacao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 2079,
+          "post_ids_fora_reserva": [
+            "wp-cb-30856",
+            "wp-cb-39928",
+            "wp-cb-44574"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «superação». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "A fonte distingue o desafio e o processo de superá-lo.",
+      "criterios_exclusao": "Inferir resiliência ou antifragilidade apenas por haver adversidade.",
+      "termos_proximos_nao_sinonimos": [
+        "resiliência"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-30856",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-805",
+      "preferencial": "resiliência",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «resiliência». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        805
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 25,
+      "frequencia_wp_fora_reserva": 25,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/resiliencia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 805,
+          "post_ids_fora_reserva": [
+            "wp-cb-24080",
+            "wp-cb-25838",
+            "wp-cb-25858"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-437",
+      "preferencial": "motivação",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «motivação». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        437
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 22,
+      "frequencia_wp_fora_reserva": 22,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/motivacao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 437,
+          "post_ids_fora_reserva": [
+            "wp-cb-22817",
+            "wp-cb-26194",
+            "wp-cb-26318"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-25",
+      "preferencial": "medo",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «medo». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        25
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 21,
+      "frequencia_wp_fora_reserva": 21,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/medo/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 25,
+          "post_ids_fora_reserva": [
+            "wp-cb-22817",
+            "wp-cb-25116",
+            "wp-cb-26003"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-2177",
+      "preferencial": "empatia",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «empatia». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        2177
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 20,
+      "frequencia_wp_fora_reserva": 19,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/empatia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 2177,
+          "post_ids_fora_reserva": [
+            "wp-cb-35037",
+            "wp-cb-58317",
+            "wp-cb-59313"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-16",
+      "preferencial": "Propósito",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «Propósito». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        16
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 20,
+      "frequencia_wp_fora_reserva": 19,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/proposito/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 16,
+          "post_ids_fora_reserva": [
+            "wp-cb-25380",
+            "wp-cb-25858",
+            "wp-cb-26500"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-2075",
+      "preferencial": "maturidade",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «maturidade». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        2075
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 16,
+      "frequencia_wp_fora_reserva": 16,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/maturidade/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 2075,
+          "post_ids_fora_reserva": [
+            "wp-cb-30125",
+            "wp-cb-36592",
+            "wp-cb-59880"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-1581",
+      "preferencial": "tempo",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «tempo». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1581
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 16,
+      "frequencia_wp_fora_reserva": 16,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/tempo/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1581,
+          "post_ids_fora_reserva": [
+            "wp-cb-26267",
+            "wp-cb-26454",
+            "wp-cb-35551"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-947",
+      "preferencial": "psicologia",
+      "tipo": "disciplina",
+      "definicao_candidata": "Rótulo editorial histórico «psicologia». Usar quando a fonte sustentar a classificação como disciplina.",
+      "aliases": [],
+      "ids_tags_originais": [
+        947
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 16,
+      "frequencia_wp_fora_reserva": 16,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/psicologia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 947,
+          "post_ids_fora_reserva": [
+            "wp-cb-24514",
+            "wp-cb-24987",
+            "wp-cb-25957"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-2794",
+      "preferencial": "inteligência",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «inteligência». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        2794
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 15,
+      "frequencia_wp_fora_reserva": 15,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/inteligencia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 2794,
+          "post_ids_fora_reserva": [
+            "wp-cb-51397",
+            "wp-cb-59065",
+            "wp-cb-80188"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-852",
+      "preferencial": "otimismo",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «otimismo». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        852
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 15,
+      "frequencia_wp_fora_reserva": 15,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/otimismo/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 852,
+          "post_ids_fora_reserva": [
+            "wp-cb-24251",
+            "wp-cb-24851",
+            "wp-cb-27247"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-722",
+      "preferencial": "coragem",
+      "tipo": "valor_discutido",
+      "definicao_candidata": "Rótulo editorial histórico «coragem». Usar quando a fonte sustentar a classificação como valor discutido.",
+      "aliases": [],
+      "ids_tags_originais": [
+        722
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 15,
+      "frequencia_wp_fora_reserva": 15,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/coragem/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 722,
+          "post_ids_fora_reserva": [
+            "wp-cb-23908",
+            "wp-cb-34514",
+            "wp-cb-34894"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-671",
+      "preferencial": "amizade",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «amizade». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        671
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 14,
+      "frequencia_wp_fora_reserva": 14,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/amizade/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 671,
+          "post_ids_fora_reserva": [
+            "wp-cb-23896",
+            "wp-cb-24177",
+            "wp-cb-24464"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-1253",
+      "preferencial": "familia",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «familia». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1253
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 14,
+      "frequencia_wp_fora_reserva": 14,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/familia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1253,
+          "post_ids_fora_reserva": [
+            "wp-cb-25747",
+            "wp-cb-26171",
+            "wp-cb-27357"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-498",
+      "preferencial": "morte",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «morte». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        498
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 14,
+      "frequencia_wp_fora_reserva": 13,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/morte/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 498,
+          "post_ids_fora_reserva": [
+            "wp-cb-22761",
+            "wp-cb-22772",
+            "wp-cb-23857"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-637",
+      "preferencial": "caráter",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «caráter». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        637
+      ],
+      "superiores": [
+        "macro-comportamento"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 18,
+      "frequencia_wp_fora_reserva": 18,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/carater/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 637,
+          "post_ids_fora_reserva": [
+            "wp-cb-23836",
+            "wp-cb-29164",
+            "wp-cb-30020"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-259",
+      "preferencial": "filosofia",
+      "tipo": "tema",
+      "definicao_candidata": "Investigação de fundamentos, conceitos e argumentos sobre conhecimento, ação ou realidade.",
+      "aliases": [],
+      "ids_tags_originais": [
+        259
+      ],
+      "superiores": [
+        "macro-003"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 36,
+      "frequencia_wp_fora_reserva": 36,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/filosofia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 259,
+          "post_ids_fora_reserva": [
+            "wp-cb-22608",
+            "wp-cb-23911",
+            "wp-cb-25232"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «filosofia». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "O conteúdo trabalha perguntas, conceitos ou autores filosóficos.",
+      "criterios_exclusao": "Uso coloquial de filosofia como lema organizacional.",
+      "termos_proximos_nao_sinonimos": [
+        "pensamento crítico"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-22608",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-185",
+      "preferencial": "valores",
+      "tipo": "valor_discutido",
+      "definicao_candidata": "Princípios ou prioridades que orientam julgamentos e condutas.",
+      "aliases": [],
+      "ids_tags_originais": [
+        185
+      ],
+      "superiores": [
+        "macro-003"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 26,
+      "frequencia_wp_fora_reserva": 26,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/valores/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 185,
+          "post_ids_fora_reserva": [
+            "wp-cb-22544",
+            "wp-cb-23860",
+            "wp-cb-23866"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «valores». Usar quando a fonte sustentar a classificação como valor discutido.",
+      "criterios_inclusao": "Valores discutidos como critérios de ação.",
+      "criterios_exclusao": "Valores numéricos ou monetários.",
+      "termos_proximos_nao_sinonimos": [
+        "ética"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-22544",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-1576",
+      "preferencial": "julgamento",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «julgamento». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1576
+      ],
+      "superiores": [
+        "macro-003"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 21,
+      "frequencia_wp_fora_reserva": 21,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/julgamento/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1576,
+          "post_ids_fora_reserva": [
+            "wp-cb-26253",
+            "wp-cb-34580",
+            "wp-cb-36579"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-720",
+      "preferencial": "verdade",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «verdade». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        720
+      ],
+      "superiores": [
+        "macro-003"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 21,
+      "frequencia_wp_fora_reserva": 21,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/verdade/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 720,
+          "post_ids_fora_reserva": [
+            "wp-cb-23875",
+            "wp-cb-42319",
+            "wp-cb-45979"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-2432",
+      "preferencial": "mentira",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «mentira». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        2432
+      ],
+      "superiores": [
+        "macro-003"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 19,
+      "frequencia_wp_fora_reserva": 19,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/mentira/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 2432,
+          "post_ids_fora_reserva": [
+            "wp-cb-42319",
+            "wp-cb-45979",
+            "wp-cb-59381"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-651",
+      "preferencial": "honestidade",
+      "tipo": "valor_discutido",
+      "definicao_candidata": "Rótulo editorial histórico «honestidade». Usar quando a fonte sustentar a classificação como valor discutido.",
+      "aliases": [],
+      "ids_tags_originais": [
+        651
+      ],
+      "superiores": [
+        "macro-003"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 14,
+      "frequencia_wp_fora_reserva": 14,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/honestidade/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 651,
+          "post_ids_fora_reserva": [
+            "wp-cb-23871",
+            "wp-cb-54447",
+            "wp-cb-59196"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-132",
+      "preferencial": "ignorância",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «ignorância». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        132
+      ],
+      "superiores": [
+        "macro-003"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 16,
+      "frequencia_wp_fora_reserva": 16,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/ignorancia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 132,
+          "post_ids_fora_reserva": [
+            "wp-cb-22442",
+            "wp-cb-23914",
+            "wp-cb-25856"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-776",
+      "preferencial": "respeito",
+      "tipo": "valor_discutido",
+      "definicao_candidata": "Rótulo editorial histórico «respeito». Usar quando a fonte sustentar a classificação como valor discutido.",
+      "aliases": [],
+      "ids_tags_originais": [
+        776
+      ],
+      "superiores": [
+        "macro-003"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 13,
+      "frequencia_wp_fora_reserva": 13,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/respeito/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 776,
+          "post_ids_fora_reserva": [
+            "wp-cb-23991",
+            "wp-cb-24192",
+            "wp-cb-35037"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-115",
+      "preferencial": "Rubem Alves",
+      "tipo": "pessoa",
+      "definicao_candidata": "Rótulo editorial histórico «Rubem Alves». Usar quando a fonte sustentar a classificação como pessoa.",
+      "aliases": [],
+      "ids_tags_originais": [
+        115
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 24,
+      "frequencia_wp_fora_reserva": 24,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/rubem-alves/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 115,
+          "post_ids_fora_reserva": [
+            "wp-cb-22204",
+            "wp-cb-22286",
+            "wp-cb-22394"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-655",
+      "preferencial": "eleições",
+      "tipo": "tema",
+      "definicao_candidata": "Escolha de representantes ou decisões públicas por votação formal.",
+      "aliases": [],
+      "ids_tags_originais": [
+        655
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 73,
+      "frequencia_wp_fora_reserva": 73,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/eleicoes/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 655,
+          "post_ids_fora_reserva": [
+            "wp-cb-23848",
+            "wp-cb-23854",
+            "wp-cb-23888"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «eleições». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Disputa, organização ou implicações de eleições.",
+      "criterios_exclusao": "Escolhas privadas ou uso metafórico de voto.",
+      "termos_proximos_nao_sinonimos": [
+        "voto"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-23848",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-650",
+      "preferencial": "corrupção",
+      "tipo": "tema",
+      "definicao_candidata": "Uso indevido de poder ou posição para obter vantagem imprópria.",
+      "aliases": [],
+      "ids_tags_originais": [
+        650
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 70,
+      "frequencia_wp_fora_reserva": 70,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/corrupcao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 650,
+          "post_ids_fora_reserva": [
+            "wp-cb-23871",
+            "wp-cb-23949",
+            "wp-cb-24148"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «corrupção». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Investigação, exemplos ou mecanismos específicos de corrupção.",
+      "criterios_exclusao": "Acusações vagas, incompetência ou mera discordância.",
+      "termos_proximos_nao_sinonimos": [
+        "fraude"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-23871",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-227",
+      "preferencial": "liberdade",
+      "tipo": "conceito",
+      "definicao_candidata": "Condição de poder agir, escolher ou expressar-se dentro de limites discutidos.",
+      "aliases": [],
+      "ids_tags_originais": [
+        227
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 68,
+      "frequencia_wp_fora_reserva": 68,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/liberdade-2/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 227,
+          "post_ids_fora_reserva": [
+            "wp-cb-17822",
+            "wp-cb-22328",
+            "wp-cb-22819"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «liberdade». Usar quando a fonte sustentar a classificação como conceito.",
+      "criterios_inclusao": "A liberdade é examinada como princípio, direito ou condição prática.",
+      "criterios_exclusao": "Empregar livre como descrição de preço, agenda ou formato.",
+      "termos_proximos_nao_sinonimos": [
+        "autonomia"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-17822",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-118",
+      "preferencial": "censura",
+      "tipo": "tema",
+      "definicao_candidata": "Restrição, supressão ou condicionamento da circulação de expressão.",
+      "aliases": [],
+      "ids_tags_originais": [
+        118
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 50,
+      "frequencia_wp_fora_reserva": 49,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/censura/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 118,
+          "post_ids_fora_reserva": [
+            "wp-cb-22328",
+            "wp-cb-22422",
+            "wp-cb-22823"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «censura». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "A fonte discute quem restringe, o que é restringido e como.",
+      "criterios_exclusao": "Qualquer crítica, moderação ou edição descrita sem contexto.",
+      "termos_proximos_nao_sinonimos": [
+        "liberdade de expressão"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-22328",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-178",
+      "preferencial": "ideologia",
+      "tipo": "conceito",
+      "definicao_candidata": "Conjunto de ideias e valores que organiza interpretações da sociedade e da política.",
+      "aliases": [],
+      "ids_tags_originais": [
+        178
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 47,
+      "frequencia_wp_fora_reserva": 46,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/ideologia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 178,
+          "post_ids_fora_reserva": [
+            "wp-cb-18324",
+            "wp-cb-22616",
+            "wp-cb-23945"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «ideologia». Usar quando a fonte sustentar a classificação como conceito.",
+      "criterios_inclusao": "Análise de visões de mundo e seus efeitos.",
+      "criterios_exclusao": "Rótulo pejorativo sem conteúdo conceitual.",
+      "termos_proximos_nao_sinonimos": [
+        "opinião"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-18324",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-654",
+      "preferencial": "cidadania",
+      "tipo": "tema",
+      "definicao_candidata": "Direitos, deveres e formas de participação na vida pública.",
+      "aliases": [],
+      "ids_tags_originais": [
+        654
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 44,
+      "frequencia_wp_fora_reserva": 44,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/cidadania/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 654,
+          "post_ids_fora_reserva": [
+            "wp-cb-23888",
+            "wp-cb-23891",
+            "wp-cb-23957"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «cidadania». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Debates sobre exercício de direitos ou participação cívica.",
+      "criterios_exclusao": "Usar a tag para qualquer referência ao país ou à política.",
+      "termos_proximos_nao_sinonimos": [
+        "democracia"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-23888",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-816",
+      "preferencial": "democracia",
+      "tipo": "conceito",
+      "definicao_candidata": "Organização do poder político por participação pública e instituições representativas.",
+      "aliases": [],
+      "ids_tags_originais": [
+        816
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 28,
+      "frequencia_wp_fora_reserva": 28,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/democracia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 816,
+          "post_ids_fora_reserva": [
+            "wp-cb-24131",
+            "wp-cb-24995",
+            "wp-cb-26327"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «democracia». Usar quando a fonte sustentar a classificação como conceito.",
+      "criterios_inclusao": "Discussão de regras, práticas ou limites democráticos.",
+      "criterios_exclusao": "Usar toda menção eleitoral como prova de discussão de democracia.",
+      "termos_proximos_nao_sinonimos": [
+        "eleições"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-24131",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-13",
+      "preferencial": "impeachment",
+      "tipo": "evento_ou_processo",
+      "definicao_candidata": "Processo formal de responsabilização que pode levar à perda de cargo político.",
+      "aliases": [],
+      "ids_tags_originais": [
+        13
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 27,
+      "frequencia_wp_fora_reserva": 27,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/impeachment/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 13,
+          "post_ids_fora_reserva": [
+            "wp-cb-24780",
+            "wp-cb-24995",
+            "wp-cb-26087"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «impeachment». Usar quando a fonte sustentar a classificação como evento ou processo.",
+      "criterios_inclusao": "O procedimento ou um episódio identificado é assunto do conteúdo.",
+      "criterios_exclusao": "Chamar qualquer destituição ou crítica institucional de impeachment.",
+      "termos_proximos_nao_sinonimos": [
+        "responsabilização"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-24780",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-101",
+      "preferencial": "justiça",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «justiça». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        101
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 25,
+      "frequencia_wp_fora_reserva": 25,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/justica/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 101,
+          "post_ids_fora_reserva": [
+            "wp-cb-18040",
+            "wp-cb-26867",
+            "wp-cb-26900"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-550",
+      "preferencial": "estado",
+      "tipo": "termo_ambiguo",
+      "definicao_candidata": "Rótulo editorial histórico «estado». Usar quando a fonte sustentar a classificação como termo ambiguo.",
+      "aliases": [],
+      "ids_tags_originais": [
+        550
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 22,
+      "frequencia_wp_fora_reserva": 22,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/estado/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 550,
+          "post_ids_fora_reserva": [
+            "wp-cb-23037",
+            "wp-cb-26105",
+            "wp-cb-26118"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-657",
+      "preferencial": "voto",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «voto». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        657
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 20,
+      "frequencia_wp_fora_reserva": 20,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/voto/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 657,
+          "post_ids_fora_reserva": [
+            "wp-cb-23848",
+            "wp-cb-23854",
+            "wp-cb-23888"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-667",
+      "preferencial": "manifestações",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «manifestações». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        667
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 16,
+      "frequencia_wp_fora_reserva": 16,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/manifestacoes/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 667,
+          "post_ids_fora_reserva": [
+            "wp-cb-23891",
+            "wp-cb-25036",
+            "wp-cb-25206"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-531",
+      "preferencial": "liberdade de expressão",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «liberdade de expressão». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        531
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 16,
+      "frequencia_wp_fora_reserva": 16,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/liberdade-de-expressao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 531,
+          "post_ids_fora_reserva": [
+            "wp-cb-22823",
+            "wp-cb-24634",
+            "wp-cb-76741"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-4457",
+      "preferencial": "polarização",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «polarização». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        4457
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 13,
+      "frequencia_wp_fora_reserva": 13,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/polarizacao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 4457,
+          "post_ids_fora_reserva": [
+            "wp-cb-77535",
+            "wp-cb-80685",
+            "wp-cb-80892"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-869",
+      "preferencial": "sociedade",
+      "tipo": "tema",
+      "definicao_candidata": "Organização da vida coletiva e das relações entre grupos e instituições.",
+      "aliases": [],
+      "ids_tags_originais": [
+        869
+      ],
+      "superiores": [
+        "macro-politica"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 44,
+      "frequencia_wp_fora_reserva": 44,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/sociedade/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 869,
+          "post_ids_fora_reserva": [
+            "wp-cb-24268",
+            "wp-cb-25042",
+            "wp-cb-25509"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «sociedade». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Questões de convivência, estruturas sociais ou transformações coletivas.",
+      "criterios_exclusao": "Classificar toda menção à palavra sociedade.",
+      "termos_proximos_nao_sinonimos": [
+        "cidadania"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-24268",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-177",
+      "preferencial": "esquerda",
+      "tipo": "termo_ambiguo",
+      "definicao_candidata": "Rótulo contextual para posições políticas descritas como esquerda.",
+      "aliases": [],
+      "ids_tags_originais": [
+        177
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 37,
+      "frequencia_wp_fora_reserva": 37,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/esquerda/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 177,
+          "post_ids_fora_reserva": [
+            "wp-cb-18324",
+            "wp-cb-24177",
+            "wp-cb-26478"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional.",
+      "definicao_anterior": "Rótulo editorial histórico «esquerda». Usar quando a fonte sustentar a classificação como termo ambiguo.",
+      "criterios_inclusao": "Fonte explicita o sentido político e o contexto.",
+      "criterios_exclusao": "Direção espacial ou imputar filiação a pessoas sem evidência.",
+      "termos_proximos_nao_sinonimos": [
+        "ideologia"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-18324",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-174",
+      "preferencial": "direita",
+      "tipo": "termo_ambiguo",
+      "definicao_candidata": "Rótulo contextual para posições políticas descritas como direita.",
+      "aliases": [],
+      "ids_tags_originais": [
+        174
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 34,
+      "frequencia_wp_fora_reserva": 34,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/direita/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 174,
+          "post_ids_fora_reserva": [
+            "wp-cb-18324",
+            "wp-cb-24177",
+            "wp-cb-26478"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional.",
+      "definicao_anterior": "Rótulo editorial histórico «direita». Usar quando a fonte sustentar a classificação como termo ambiguo.",
+      "criterios_inclusao": "Fonte explicita o sentido político e o contexto.",
+      "criterios_exclusao": "Direção espacial ou inferir posição de pessoas apenas por associação.",
+      "termos_proximos_nao_sinonimos": [
+        "ideologia"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-18324",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-3975",
+      "preferencial": "Trivium",
+      "tipo": "metodologia_de_terceiro",
+      "definicao_candidata": "Tradição de formação articulada em gramática, lógica e retórica.",
+      "aliases": [],
+      "ids_tags_originais": [
+        3975
+      ],
+      "superiores": [
+        "macro-005"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 27,
+      "frequencia_wp_fora_reserva": 26,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/trivium/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 3975,
+          "post_ids_fora_reserva": [
+            "wp-cb-70309",
+            "wp-cb-70742",
+            "wp-cb-71317"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «Trivium». Usar quando a fonte sustentar a classificação como metodologia de terceiro.",
+      "criterios_inclusao": "Referência explícita à tradição, a seus componentes ou à série editorial identificada.",
+      "criterios_exclusao": "Atribuir a Luciano a criação do método.",
+      "termos_proximos_nao_sinonimos": [
+        "Educação Clássica"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-70309",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-2158",
+      "preferencial": "escola",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «escola». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        2158
+      ],
+      "superiores": [
+        "macro-005"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 24,
+      "frequencia_wp_fora_reserva": 22,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/escola/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 2158,
+          "post_ids_fora_reserva": [
+            "wp-cb-34805",
+            "wp-cb-39505",
+            "wp-cb-58647"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-1075",
+      "preferencial": "leitura",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «leitura». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1075
+      ],
+      "superiores": [
+        "macro-005"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 16,
+      "frequencia_wp_fora_reserva": 16,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/leitura/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1075,
+          "post_ids_fora_reserva": [
+            "wp-cb-24898",
+            "wp-cb-51025",
+            "wp-cb-51397"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-3171",
+      "preferencial": "repertório",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «repertório». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        3171
+      ],
+      "superiores": [
+        "macro-005"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 13,
+      "frequencia_wp_fora_reserva": 13,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/repertorio/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 3171,
+          "post_ids_fora_reserva": [
+            "wp-cb-58934",
+            "wp-cb-80717",
+            "wp-cb-82625"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-270",
+      "preferencial": "crianças",
+      "tipo": "publico",
+      "definicao_candidata": "Rótulo editorial histórico «crianças». Usar quando a fonte sustentar a classificação como publico.",
+      "aliases": [],
+      "ids_tags_originais": [
+        270
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 15,
+      "frequencia_wp_fora_reserva": 15,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/criancas/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 270,
+          "post_ids_fora_reserva": [
+            "wp-cb-22613",
+            "wp-cb-82876",
+            "wp-cb-82885"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-2842",
+      "preferencial": "fitness intelectual",
+      "tipo": "expressao_editorial",
+      "definicao_candidata": "Expressão editorial empregada para caracterizar o exercício ou cultivo da capacidade de pensar.",
+      "aliases": [],
+      "ids_tags_originais": [
+        2842
+      ],
+      "superiores": [
+        "macro-005"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 2,
+      "frequencia_wp_fora_reserva": 2,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/fitness-intelectual/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 2842,
+          "post_ids_fora_reserva": [
+            "wp-cb-56483",
+            "wp-cb-83956"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «fitness intelectual». Usar quando a fonte sustentar a classificação como expressao editorial.",
+      "criterios_inclusao": "Ocorrência explícita de Fitness Intelectual e descrição de seu uso na fonte.",
+      "criterios_exclusao": "Atribuir origem, autoria exclusiva ou método formal a partir da tag.",
+      "termos_proximos_nao_sinonimos": [
+        "pensamento crítico"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-56483",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ],
+      "estado_atribuicao": "uso_editorial_indicado_autoria_pendente",
+      "fonte_atribuicao": "Registro de conceitos e formulações - Lote 006.json"
+    },
+    {
+      "id": "termo-wp-4",
+      "preferencial": "cultura",
+      "tipo": "tema",
+      "definicao_candidata": "Práticas, repertórios e sentidos partilhados por grupos ao longo do tempo.",
+      "aliases": [],
+      "ids_tags_originais": [
+        4
+      ],
+      "superiores": [
+        "macro-cultura"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 35,
+      "frequencia_wp_fora_reserva": 34,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/cultura/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 4,
+          "post_ids_fora_reserva": [
+            "wp-cb-27134",
+            "wp-cb-29422",
+            "wp-cb-53123"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «cultura». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Formas de expressão, costumes, artes ou processos culturais em foco.",
+      "criterios_exclusao": "Confundir automaticamente com identidade nacional ou clima organizacional.",
+      "termos_proximos_nao_sinonimos": [
+        "identidade"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-27134",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-817",
+      "preferencial": "Criatividade",
+      "tipo": "conceito",
+      "definicao_candidata": "Geração de ideias ou soluções que combinam novidade e pertinência.",
+      "aliases": [],
+      "ids_tags_originais": [
+        817
+      ],
+      "superiores": [
+        "macro-cultura"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 48,
+      "frequencia_wp_fora_reserva": 48,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/criatividade/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 817,
+          "post_ids_fora_reserva": [
+            "wp-cb-24148",
+            "wp-cb-25838",
+            "wp-cb-26351"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «Criatividade». Usar quando a fonte sustentar a classificação como conceito.",
+      "criterios_inclusao": "Processos criativos, repertórios ou exemplos de criação.",
+      "criterios_exclusao": "Tratar implementação de inovação como sinônimo.",
+      "termos_proximos_nao_sinonimos": [
+        "inovação"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-24148",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-1696",
+      "preferencial": "cinema",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «cinema». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1696
+      ],
+      "superiores": [
+        "macro-cultura"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 19,
+      "frequencia_wp_fora_reserva": 19,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/cinema/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1696,
+          "post_ids_fora_reserva": [
+            "wp-cb-26429",
+            "wp-cb-47831",
+            "wp-cb-59266"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-863",
+      "preferencial": "humor",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «humor». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        863
+      ],
+      "superiores": [
+        "macro-cultura"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 19,
+      "frequencia_wp_fora_reserva": 19,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/humor/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 863,
+          "post_ids_fora_reserva": [
+            "wp-cb-24292",
+            "wp-cb-24712",
+            "wp-cb-25679"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-632",
+      "preferencial": "futebol",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «futebol». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        632
+      ],
+      "superiores": [
+        "macro-cultura"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 17,
+      "frequencia_wp_fora_reserva": 17,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/futebol/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 632,
+          "post_ids_fora_reserva": [
+            "wp-cb-23104",
+            "wp-cb-51080",
+            "wp-cb-51803"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-786",
+      "preferencial": "rock",
+      "tipo": "referencia_musical",
+      "definicao_candidata": "Rótulo editorial histórico «rock». Usar quando a fonte sustentar a classificação como referencia musical.",
+      "aliases": [],
+      "ids_tags_originais": [
+        786
+      ],
+      "superiores": [
+        "macro-cultura"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 15,
+      "frequencia_wp_fora_reserva": 15,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/rock/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 786,
+          "post_ids_fora_reserva": [
+            "wp-cb-24037",
+            "wp-cb-26493",
+            "wp-cb-38112"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-18",
+      "preferencial": "Caetano Veloso",
+      "tipo": "pessoa",
+      "definicao_candidata": "Rótulo editorial histórico «Caetano Veloso». Usar quando a fonte sustentar a classificação como pessoa.",
+      "aliases": [],
+      "ids_tags_originais": [
+        18
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 15,
+      "frequencia_wp_fora_reserva": 15,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/caetano-veloso/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 18,
+          "post_ids_fora_reserva": [
+            "wp-cb-22328",
+            "wp-cb-22422",
+            "wp-cb-22444"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-195",
+      "preferencial": "Gilberto Gil.",
+      "tipo": "pessoa",
+      "definicao_candidata": "Rótulo editorial histórico «Gilberto Gil.». Usar quando a fonte sustentar a classificação como pessoa.",
+      "aliases": [],
+      "ids_tags_originais": [
+        195
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 14,
+      "frequencia_wp_fora_reserva": 14,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/gilberto-gil/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 195,
+          "post_ids_fora_reserva": [
+            "wp-cb-22557",
+            "wp-cb-22565",
+            "wp-cb-26873"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-147",
+      "preferencial": "Paulo Cesar Pinheiro",
+      "tipo": "pessoa",
+      "definicao_candidata": "Rótulo editorial histórico «Paulo Cesar Pinheiro». Usar quando a fonte sustentar a classificação como pessoa.",
+      "aliases": [],
+      "ids_tags_originais": [
+        147
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 1,
+      "frequencia_wp_fora_reserva": 1,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/paulo-cesar-pinheiro/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 147,
+          "post_ids_fora_reserva": [
+            "wp-cb-22444"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-1248",
+      "preferencial": "Tom Coelho",
+      "tipo": "pessoa",
+      "definicao_candidata": "Rótulo de pessoa que identifica Tom Coelho como possível entidade do corpus.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1248
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 85,
+      "frequencia_wp_fora_reserva": 85,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/tom-coelho/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1248,
+          "post_ids_fora_reserva": [
+            "wp-cb-25641",
+            "wp-cb-25792",
+            "wp-cb-25794"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional.",
+      "definicao_anterior": "Rótulo editorial histórico «Tom Coelho». Usar quando a fonte sustentar a classificação como pessoa.",
+      "criterios_inclusao": "Nome explícito e papel documentado na ficha ou no conteúdo.",
+      "criterios_exclusao": "Atribuir autoria pelo uso da tag.",
+      "termos_proximos_nao_sinonimos": [
+        "autor"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-25641",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-222",
+      "preferencial": "manipulação",
+      "tipo": "tema",
+      "definicao_candidata": "Influência que procura dirigir escolhas ou percepções de forma pouco transparente.",
+      "aliases": [],
+      "ids_tags_originais": [
+        222
+      ],
+      "superiores": [
+        "macro-midias"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 81,
+      "frequencia_wp_fora_reserva": 80,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/manipulacao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 222,
+          "post_ids_fora_reserva": [
+            "wp-cb-22592",
+            "wp-cb-35036",
+            "wp-cb-42319"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «manipulação». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Discussões sobre distorção, pressão ou mecanismos de persuasão encoberta.",
+      "criterios_exclusao": "Persuasão explícita ou simples interferência técnica.",
+      "termos_proximos_nao_sinonimos": [
+        "persuasão"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-22592",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-791",
+      "preferencial": "podcast",
+      "tipo": "formato",
+      "definicao_candidata": "Formato editorial de publicação seriada de episódios, geralmente em áudio.",
+      "aliases": [],
+      "ids_tags_originais": [
+        791
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 46,
+      "frequencia_wp_fora_reserva": 46,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/podcast/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 791,
+          "post_ids_fora_reserva": [
+            "wp-cb-24059",
+            "wp-cb-24192",
+            "wp-cb-43740"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional.",
+      "definicao_anterior": "Rótulo editorial histórico «podcast». Usar quando a fonte sustentar a classificação como formato.",
+      "criterios_inclusao": "Classificar a forma de publicação quando a fonte identifica episódio ou feed.",
+      "criterios_exclusao": "Inferir que podcast é o assunto de todo episódio.",
+      "termos_proximos_nao_sinonimos": [
+        "programa"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-24059",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-773",
+      "preferencial": "opinião",
+      "tipo": "conceito",
+      "definicao_candidata": "Juízo, avaliação ou posição que alguém expressa sobre tema específico.",
+      "aliases": [],
+      "ids_tags_originais": [
+        773
+      ],
+      "superiores": [
+        "macro-midias"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 34,
+      "frequencia_wp_fora_reserva": 34,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/opiniao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 773,
+          "post_ids_fora_reserva": [
+            "wp-cb-23991",
+            "wp-cb-24292",
+            "wp-cb-24360"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «opinião». Usar quando a fonte sustentar a classificação como conceito.",
+      "criterios_inclusao": "A análise distingue opinião, argumento e afirmação verificável.",
+      "criterios_exclusao": "Atribuir o que um convidado disse ao apresentador.",
+      "termos_proximos_nao_sinonimos": [
+        "fato"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-23991",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-1178",
+      "preferencial": "redes sociais",
+      "tipo": "tema",
+      "definicao_candidata": "Plataformas e interações digitais estruturadas por conexões entre usuários.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1178
+      ],
+      "superiores": [
+        "macro-midias"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 32,
+      "frequencia_wp_fora_reserva": 31,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/redes-sociais/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1178,
+          "post_ids_fora_reserva": [
+            "wp-cb-25509",
+            "wp-cb-25796",
+            "wp-cb-26147"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «redes sociais». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Discussão sobre redes, plataformas ou efeitos de interação.",
+      "criterios_exclusao": "Confundir com toda a internet.",
+      "termos_proximos_nao_sinonimos": [
+        "internet"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-25509",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-4655",
+      "preferencial": "influencers",
+      "tipo": "grupo_de_pessoas",
+      "definicao_candidata": "Pessoas identificadas por produção de conteúdo e influência pública em plataformas.",
+      "aliases": [],
+      "ids_tags_originais": [
+        4655
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 33,
+      "frequencia_wp_fora_reserva": 33,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/influencers/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 4655,
+          "post_ids_fora_reserva": [
+            "wp-cb-80831",
+            "wp-cb-80973",
+            "wp-cb-81112"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional.",
+      "definicao_anterior": "Rótulo editorial histórico «influencers». Usar quando a fonte sustentar a classificação como grupo de pessoas.",
+      "criterios_inclusao": "A função de influenciador está expressa na fonte.",
+      "criterios_exclusao": "Usar presença em redes como prova do papel.",
+      "termos_proximos_nao_sinonimos": [
+        "criador"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-80831",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-2529",
+      "preferencial": "fake news",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo de debate sobre informações enganosas apresentadas como notícia.",
+      "aliases": [],
+      "ids_tags_originais": [
+        2529
+      ],
+      "superiores": [
+        "macro-midias"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 26,
+      "frequencia_wp_fora_reserva": 25,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/fake-news/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 2529,
+          "post_ids_fora_reserva": [
+            "wp-cb-45979",
+            "wp-cb-49941",
+            "wp-cb-59759"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «fake news». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "O conteúdo examina veracidade, circulação ou uso do rótulo.",
+      "criterios_exclusao": "Assumir que toda opinião divergente é falsa.",
+      "termos_proximos_nao_sinonimos": [
+        "desinformação"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-45979",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-221",
+      "preferencial": "jornalismo",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «jornalismo». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        221
+      ],
+      "superiores": [
+        "macro-midias"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 21,
+      "frequencia_wp_fora_reserva": 21,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/jornalismo/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 221,
+          "post_ids_fora_reserva": [
+            "wp-cb-22592",
+            "wp-cb-26204",
+            "wp-cb-58999"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-1617",
+      "preferencial": "propaganda",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «propaganda». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1617
+      ],
+      "superiores": [
+        "macro-midias"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 13,
+      "frequencia_wp_fora_reserva": 13,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/propaganda/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1617,
+          "post_ids_fora_reserva": [
+            "wp-cb-26323",
+            "wp-cb-26835",
+            "wp-cb-27136"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-1204",
+      "preferencial": "conteúdo",
+      "tipo": "termo_ambiguo",
+      "definicao_candidata": "Rótulo editorial histórico «conteúdo». Usar quando a fonte sustentar a classificação como termo ambiguo.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1204
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 14,
+      "frequencia_wp_fora_reserva": 13,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/conteudo/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1204,
+          "post_ids_fora_reserva": [
+            "wp-cb-25514",
+            "wp-cb-27192",
+            "wp-cb-53125"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-4879",
+      "preferencial": "Isca Intelectual",
+      "tipo": "expressao_editorial",
+      "definicao_candidata": "Rótulo editorial histórico «Isca Intelectual». Usar quando a fonte sustentar a classificação como expressao editorial.",
+      "aliases": [],
+      "ids_tags_originais": [
+        4879
+      ],
+      "superiores": [
+        "macro-midias"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 2,
+      "frequencia_wp_fora_reserva": 2,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/isca-intelectual/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 4879,
+          "post_ids_fora_reserva": [
+            "wp-cb-82230",
+            "wp-cb-83274"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "estado_atribuicao": "serie_ou_rotulo_editorial_autoria_pendente",
+      "fonte_atribuicao": "Registro de conceitos e formulações - Lote 006.json"
+    },
+    {
+      "id": "termo-wp-3391",
+      "preferencial": "críticas nutritivas",
+      "tipo": "expressao_editorial",
+      "definicao_candidata": "Expressão usada para discutir como críticas podem oferecer contribuição a quem as recebe.",
+      "aliases": [],
+      "ids_tags_originais": [
+        3391
+      ],
+      "superiores": [
+        "macro-midias"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 1,
+      "frequencia_wp_fora_reserva": 1,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/criticas-nutritivas/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 3391,
+          "post_ids_fora_reserva": [
+            "wp-cb-59390"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «críticas nutritivas». Usar quando a fonte sustentar a classificação como expressao editorial.",
+      "criterios_inclusao": "O conteúdo utiliza o rótulo ou descreve critérios de feedback construtivo.",
+      "criterios_exclusao": "Declarar sinonímia universal ou criação exclusiva.",
+      "termos_proximos_nao_sinonimos": [
+        "feedback"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-59390",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ],
+      "estado_atribuicao": "expressao_recorrente_origem_pendente",
+      "fonte_atribuicao": "Registro de conceitos e formulações - Lote 006.json"
+    },
+    {
+      "id": "termo-wp-179",
+      "preferencial": "economia",
+      "tipo": "tema",
+      "definicao_candidata": "Produção, distribuição e consumo de recursos e bens.",
+      "aliases": [],
+      "ids_tags_originais": [
+        179
+      ],
+      "superiores": [
+        "macro-economia"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 105,
+      "frequencia_wp_fora_reserva": 104,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/economia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 179,
+          "post_ids_fora_reserva": [
+            "wp-cb-22530",
+            "wp-cb-23037",
+            "wp-cb-24101"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «economia». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Análises de mercados, atividade econômica ou distribuição de recursos.",
+      "criterios_exclusao": "Menções isoladas a preços sem análise econômica.",
+      "termos_proximos_nao_sinonimos": [
+        "finanças"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-22530",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-1294",
+      "preferencial": "inflação",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «inflação». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1294
+      ],
+      "superiores": [
+        "macro-economia"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 23,
+      "frequencia_wp_fora_reserva": 23,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/inflacao/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1294,
+          "post_ids_fora_reserva": [
+            "wp-cb-25782",
+            "wp-cb-25792",
+            "wp-cb-26186"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-1116",
+      "preferencial": "crescimento econômico",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «crescimento econômico». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1116
+      ],
+      "superiores": [
+        "macro-economia"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 22,
+      "frequencia_wp_fora_reserva": 22,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/crescimento-economico/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1116,
+          "post_ids_fora_reserva": [
+            "wp-cb-25098",
+            "wp-cb-26186",
+            "wp-cb-26250"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-1744",
+      "preferencial": "Economia brasileira",
+      "tipo": "subtema",
+      "definicao_candidata": "Rótulo editorial histórico «Economia brasileira». Usar quando a fonte sustentar a classificação como subtema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1744
+      ],
+      "superiores": [
+        "macro-economia"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 21,
+      "frequencia_wp_fora_reserva": 21,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/economia-brasileira/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1744,
+          "post_ids_fora_reserva": [
+            "wp-cb-26515",
+            "wp-cb-34393",
+            "wp-cb-53534"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-1777",
+      "preferencial": "finanças",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «finanças». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1777
+      ],
+      "superiores": [
+        "macro-economia"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 18,
+      "frequencia_wp_fora_reserva": 18,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/financas/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1777,
+          "post_ids_fora_reserva": [
+            "wp-cb-26684",
+            "wp-cb-48494",
+            "wp-cb-48909"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-880",
+      "preferencial": "dinheiro",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «dinheiro». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        880
+      ],
+      "superiores": [
+        "macro-economia"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 16,
+      "frequencia_wp_fora_reserva": 16,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/dinheiro/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 880,
+          "post_ids_fora_reserva": [
+            "wp-cb-24363",
+            "wp-cb-26043",
+            "wp-cb-51393"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-546",
+      "preferencial": "impostos",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «impostos». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        546
+      ],
+      "superiores": [
+        "macro-economia"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 13,
+      "frequencia_wp_fora_reserva": 13,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/impostos/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 546,
+          "post_ids_fora_reserva": [
+            "wp-cb-22960",
+            "wp-cb-24719",
+            "wp-cb-24889"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-879",
+      "preferencial": "capitalismo",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «capitalismo». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        879
+      ],
+      "superiores": [
+        "macro-economia"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 26,
+      "frequencia_wp_fora_reserva": 26,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/capitalismo/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 879,
+          "post_ids_fora_reserva": [
+            "wp-cb-24363",
+            "wp-cb-25647",
+            "wp-cb-25773"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-1278",
+      "preferencial": "socialismo",
+      "tipo": "conceito",
+      "definicao_candidata": "Rótulo editorial histórico «socialismo». Usar quando a fonte sustentar a classificação como conceito.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1278
+      ],
+      "superiores": [
+        "macro-economia"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 22,
+      "frequencia_wp_fora_reserva": 22,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/socialismo/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1278,
+          "post_ids_fora_reserva": [
+            "wp-cb-25647",
+            "wp-cb-26127",
+            "wp-cb-51813"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-547",
+      "preferencial": "PIB",
+      "tipo": "indicador_economico",
+      "definicao_candidata": "Rótulo editorial histórico «PIB». Usar quando a fonte sustentar a classificação como indicador economico.",
+      "aliases": [],
+      "ids_tags_originais": [
+        547
+      ],
+      "superiores": [
+        "macro-economia"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 17,
+      "frequencia_wp_fora_reserva": 17,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/pib/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 547,
+          "post_ids_fora_reserva": [
+            "wp-cb-22960",
+            "wp-cb-25792",
+            "wp-cb-27156"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-1708",
+      "preferencial": "Economia criativa",
+      "tipo": "subtema",
+      "definicao_candidata": "Rótulo editorial histórico «Economia criativa». Usar quando a fonte sustentar a classificação como subtema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1708
+      ],
+      "superiores": [
+        "macro-economia"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 15,
+      "frequencia_wp_fora_reserva": 15,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/economia-criativa/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1708,
+          "post_ids_fora_reserva": [
+            "wp-cb-26452",
+            "wp-cb-37297",
+            "wp-cb-59868"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-846",
+      "preferencial": "marketing",
+      "tipo": "tema",
+      "definicao_candidata": "Estudo e prática de entender públicos e posicionar ofertas ou mensagens.",
+      "aliases": [],
+      "ids_tags_originais": [
+        846
+      ],
+      "superiores": [
+        "macro-006"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 39,
+      "frequencia_wp_fora_reserva": 39,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/marketing/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 846,
+          "post_ids_fora_reserva": [
+            "wp-cb-24211",
+            "wp-cb-25792",
+            "wp-cb-26000"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «marketing». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Estratégias de marca, comunicação de mercado ou construção de demanda.",
+      "criterios_exclusao": "Confundir com venda direta ou promoção isolada.",
+      "termos_proximos_nao_sinonimos": [
+        "vendas"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-24211",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-1307",
+      "preferencial": "vendas",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «vendas». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1307
+      ],
+      "superiores": [
+        "macro-006"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 16,
+      "frequencia_wp_fora_reserva": 16,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/vendas/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1307,
+          "post_ids_fora_reserva": [
+            "wp-cb-25792",
+            "wp-cb-26163",
+            "wp-cb-27145"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-4550",
+      "preferencial": "agro",
+      "tipo": "termo_ambiguo",
+      "definicao_candidata": "Rótulo abreviado que pode indicar setor agropecuário, um evento ou seu ambiente editorial.",
+      "aliases": [],
+      "ids_tags_originais": [
+        4550
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 33,
+      "frequencia_wp_fora_reserva": 32,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/agro/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 4550,
+          "post_ids_fora_reserva": [
+            "wp-cb-80017",
+            "wp-cb-81281",
+            "wp-cb-81586"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional.",
+      "definicao_anterior": "Rótulo editorial histórico «agro». Usar quando a fonte sustentar a classificação como termo ambiguo.",
+      "criterios_inclusao": "Resolver o sentido no título e na descrição antes de vincular ao agronegócio.",
+      "criterios_exclusao": "Mesclar toda ocorrência de agro à tag agronegócio.",
+      "termos_proximos_nao_sinonimos": [
+        "agronegócio"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-80017",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-850",
+      "preferencial": "crise",
+      "tipo": "termo_ambiguo",
+      "definicao_candidata": "Rótulo para rupturas graves em contextos econômicos, organizacionais ou pessoais.",
+      "aliases": [],
+      "ids_tags_originais": [
+        850
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 51,
+      "frequencia_wp_fora_reserva": 51,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/crise/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 850,
+          "post_ids_fora_reserva": [
+            "wp-cb-24251",
+            "wp-cb-25098",
+            "wp-cb-25116"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional.",
+      "definicao_anterior": "Rótulo editorial histórico «crise». Usar quando a fonte sustentar a classificação como termo ambiguo.",
+      "criterios_inclusao": "Contexto permite identificar o domínio e explicar o que se rompe.",
+      "criterios_exclusao": "Uso retórico sem contexto, ou assumir automaticamente crise econômica.",
+      "termos_proximos_nao_sinonimos": [
+        "incerteza"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-24251",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-692",
+      "preferencial": "internet",
+      "tipo": "tema",
+      "definicao_candidata": "Rede e infraestrutura de comunicação e seus efeitos sociais ou tecnológicos.",
+      "aliases": [],
+      "ids_tags_originais": [
+        692
+      ],
+      "superiores": [
+        "macro-007"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 36,
+      "frequencia_wp_fora_reserva": 36,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/internet/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 692,
+          "post_ids_fora_reserva": [
+            "wp-cb-23902",
+            "wp-cb-23914",
+            "wp-cb-25234"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «internet». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Discute a rede, sua organização, acesso ou efeitos.",
+      "criterios_exclusao": "Confundir com uma rede social ou qualquer publicação online.",
+      "termos_proximos_nao_sinonimos": [
+        "redes sociais"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-23902",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-1427",
+      "preferencial": "tecnologia",
+      "tipo": "tema",
+      "definicao_candidata": "Técnicas e artefatos aplicados a finalidades práticas.",
+      "aliases": [],
+      "ids_tags_originais": [
+        1427
+      ],
+      "superiores": [
+        "macro-007"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 35,
+      "frequencia_wp_fora_reserva": 34,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/tecnologia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 1427,
+          "post_ids_fora_reserva": [
+            "wp-cb-18094",
+            "wp-cb-25975",
+            "wp-cb-26000"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "definicao_anterior": "Rótulo editorial histórico «tecnologia». Usar quando a fonte sustentar a classificação como tema.",
+      "criterios_inclusao": "Tecnologia ou transformação técnica é objeto de discussão.",
+      "criterios_exclusao": "Citar uma ferramenta sem análise de sua função.",
+      "termos_proximos_nao_sinonimos": [
+        "inovação"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-18094",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-2127",
+      "preferencial": "ciência",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «ciência». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        2127
+      ],
+      "superiores": [
+        "macro-007"
+      ],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 21,
+      "frequencia_wp_fora_reserva": 21,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/ciencia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 2127,
+          "post_ids_fora_reserva": [
+            "wp-cb-34393",
+            "wp-cb-59509",
+            "wp-cb-65380"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media"
+    },
+    {
+      "id": "termo-wp-5310",
+      "preferencial": "IA",
+      "tipo": "termo_ambiguo",
+      "definicao_candidata": "Rótulo editorial histórico «IA». Usar quando a fonte sustentar a classificação como termo ambiguo.",
+      "aliases": [],
+      "ids_tags_originais": [
+        5310
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 22,
+      "frequencia_wp_fora_reserva": 22,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/ia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 5310,
+          "post_ids_fora_reserva": [
+            "wp-cb-85323",
+            "wp-cb-86050",
+            "wp-cb-86236"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-15",
+      "preferencial": "lídercast",
+      "tipo": "programa",
+      "definicao_candidata": "Rótulo editorial histórico «lídercast». Usar quando a fonte sustentar a classificação como programa.",
+      "aliases": [],
+      "ids_tags_originais": [
+        15
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 25,
+      "frequencia_wp_fora_reserva": 24,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/lidercast-2/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 15,
+          "post_ids_fora_reserva": [
+            "wp-cb-24963",
+            "wp-cb-25230",
+            "wp-cb-26343"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-829",
+      "preferencial": "café brasil",
+      "tipo": "termo_ambiguo",
+      "definicao_candidata": "Rótulo editorial histórico «café brasil». Usar quando a fonte sustentar a classificação como termo ambiguo.",
+      "aliases": [],
+      "ids_tags_originais": [
+        829
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 23,
+      "frequencia_wp_fora_reserva": 22,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/cafe-brasil/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 829,
+          "post_ids_fora_reserva": [
+            "wp-cb-24192",
+            "wp-cb-25338",
+            "wp-cb-25514"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-4950",
+      "preferencial": "café com leite",
+      "tipo": "programa",
+      "definicao_candidata": "Rótulo editorial histórico «café com leite». Usar quando a fonte sustentar a classificação como programa.",
+      "aliases": [],
+      "ids_tags_originais": [
+        4950
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 19,
+      "frequencia_wp_fora_reserva": 19,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/cafe-com-leite/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 4950,
+          "post_ids_fora_reserva": [
+            "wp-cb-82885",
+            "wp-cb-82888",
+            "wp-cb-83123"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-4399",
+      "preferencial": "pandemia",
+      "tipo": "referencia_temporal",
+      "definicao_candidata": "Referência a um surto com disseminação ampla; o evento específico depende da fonte.",
+      "aliases": [],
+      "ids_tags_originais": [
+        4399
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 35,
+      "frequencia_wp_fora_reserva": 35,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/pandemia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 4399,
+          "post_ids_fora_reserva": [
+            "wp-cb-77089",
+            "wp-cb-77101",
+            "wp-cb-77104"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional.",
+      "definicao_anterior": "Rótulo editorial histórico «pandemia». Usar quando a fonte sustentar a classificação como referencia temporal.",
+      "criterios_inclusao": "Data e contexto apontam a pandemia discutida.",
+      "criterios_exclusao": "Assumir Covid-19 sem marcador contextual.",
+      "termos_proximos_nao_sinonimos": [
+        "Covid-19"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-77089",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-956",
+      "preferencial": "tolerância",
+      "tipo": "valor_discutido",
+      "definicao_candidata": "Disposição de admitir que outras pessoas defendam posições ou práticas diferentes.",
+      "aliases": [],
+      "ids_tags_originais": [
+        956
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 27,
+      "frequencia_wp_fora_reserva": 27,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/tolerancia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 956,
+          "post_ids_fora_reserva": [
+            "wp-cb-24520",
+            "wp-cb-26216",
+            "wp-cb-27183"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional.",
+      "definicao_anterior": "Rótulo editorial histórico «tolerância». Usar quando a fonte sustentar a classificação como valor discutido.",
+      "criterios_inclusao": "Convivência com divergências aparece como valor ou problema.",
+      "criterios_exclusao": "Confundir tolerância com aprovação ou indiferença.",
+      "termos_proximos_nao_sinonimos": [
+        "respeito"
+      ],
+      "origem_definicao": "operacional_para_o_acervo",
+      "estado_definicao": "revisada_para_piloto",
+      "exemplos_candidatos": [
+        {
+          "registro_id": "wp-cb-24520",
+          "estado": "exemplo_de_tag_editorial"
+        }
+      ]
+    },
+    {
+      "id": "termo-wp-951",
+      "preferencial": "intolerância",
+      "tipo": "tema",
+      "definicao_candidata": "Rótulo editorial histórico «intolerância». Usar quando a fonte sustentar a classificação como tema.",
+      "aliases": [],
+      "ids_tags_originais": [
+        951
+      ],
+      "superiores": [],
+      "subordinados": [],
+      "associados": [],
+      "frequencia_observada": 20,
+      "frequencia_wp_fora_reserva": 20,
+      "fontes": [
+        "https://portal.lucianopires.com.br/tags/intolerancia/"
+      ],
+      "evidencias": [
+        {
+          "tag_id": 951,
+          "post_ids_fora_reserva": [
+            "wp-cb-24520",
+            "wp-cb-31952",
+            "wp-cb-35485"
+          ]
+        }
+      ],
+      "estado_validacao": "proposta_piloto",
+      "confianca": "media",
+      "justificativa_sem_superior": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    }
+  ],
+  "campos_de_atribuicao_atualizados_sem_mudar_regras_congeladas": true
+}

@@ -1,0 +1,138 @@
+{
+  "versao": "0.2.0",
+  "tipos_entidade": [
+    "obra",
+    "secao",
+    "passagem",
+    "manifestacao",
+    "edicao",
+    "pessoa",
+    "organizacao",
+    "evento",
+    "lugar",
+    "programa",
+    "serie",
+    "colecao",
+    "curso",
+    "jornada",
+    "tema",
+    "conceito",
+    "oferta",
+    "fonte",
+    "documento"
+  ],
+  "relacoes": [
+    {
+      "id": "pertence_a",
+      "origem": "secao, passagem ou obra",
+      "destino": "obra, secao, programa ou serie"
+    },
+    {
+      "id": "escrito_por",
+      "origem": "obra, edicao ou documento",
+      "destino": "pessoa ou organizacao"
+    },
+    {
+      "id": "apresentado_por",
+      "origem": "obra ou secao",
+      "destino": "pessoa"
+    },
+    {
+      "id": "entrevista",
+      "origem": "obra, secao ou passagem",
+      "destino": "pessoa"
+    },
+    {
+      "id": "menciona",
+      "origem": "obra, secao ou passagem",
+      "destino": "entidade"
+    },
+    {
+      "id": "cita",
+      "origem": "passagem, secao ou obra",
+      "destino": "pessoa, obra ou fonte"
+    },
+    {
+      "id": "referencia",
+      "origem": "obra, secao ou passagem",
+      "destino": "obra, fonte ou conceito"
+    },
+    {
+      "id": "aborda",
+      "origem": "obra, secao ou passagem",
+      "destino": "tema ou conceito"
+    },
+    {
+      "id": "explica",
+      "origem": "obra, secao ou passagem",
+      "destino": "conceito"
+    },
+    {
+      "id": "exemplifica",
+      "origem": "obra, secao ou passagem",
+      "destino": "tema ou conceito"
+    },
+    {
+      "id": "complementa",
+      "origem": "obra, secao ou passagem",
+      "destino": "obra, secao ou passagem"
+    },
+    {
+      "id": "aprofunda",
+      "origem": "obra, secao ou passagem",
+      "destino": "tema, conceito ou unidade"
+    },
+    {
+      "id": "adapta",
+      "origem": "obra",
+      "destino": "obra"
+    },
+    {
+      "id": "deriva_de",
+      "origem": "obra, secao, passagem ou documento",
+      "destino": "unidade, documento ou fonte"
+    },
+    {
+      "id": "integra_colecao",
+      "origem": "obra ou edicao",
+      "destino": "colecao"
+    },
+    {
+      "id": "integra_curso",
+      "origem": "obra ou secao",
+      "destino": "curso"
+    },
+    {
+      "id": "integra_jornada",
+      "origem": "obra ou secao",
+      "destino": "jornada"
+    },
+    {
+      "id": "possui_edicao",
+      "origem": "obra",
+      "destino": "edicao"
+    },
+    {
+      "id": "possui_formato",
+      "origem": "obra ou edicao",
+      "destino": "manifestacao"
+    },
+    {
+      "id": "possui_oferta",
+      "origem": "obra, edicao, curso ou colecao",
+      "destino": "oferta"
+    },
+    {
+      "id": "relacionado_a",
+      "origem": "entidade",
+      "destino": "entidade"
+    }
+  ],
+  "extensao_multiplataforma": "Fontes públicas/Tipos de relação multiplataforma.json",
+  "naturezas": [
+    "explicita",
+    "inferida",
+    "sugestao_editorial"
+  ],
+  "regra": "Verificar direção, identidade e tipo das pontas. Uma relação aceita tem evidência de fonte primária e estado verificado. A menção de um termo não estabelece autoria ou equivalência."
+}

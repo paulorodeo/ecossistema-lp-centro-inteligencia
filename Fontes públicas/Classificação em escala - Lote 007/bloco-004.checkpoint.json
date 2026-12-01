@@ -1,0 +1,17 @@
+{
+  "bloco": 4,
+  "primeiro": "rss-cb-http://lucianopires.podbean.com/mf/feed/5b86jc/Cafe_Brasil_068_-_O_outro_Brasil_q_vem_ai.mp3",
+  "ultimo": "rss-cb-http://lucianopires.podbean.com/mf/feed/i5xau4/Cafe_Brasil_175_-_Do_contra.mp3",
+  "proximo": "rss-cb-http://lucianopires.podbean.com/mf/feed/i67dgm/LiderCast_162_-_Aldo_Pini.m4a",
+  "processados": 500,
+  "classificados_semanticamente_verificados": 0,
+  "temas_candidatos": 252,
+  "catalogados_por_natureza": 0,
+  "tema_principal_candidato": 30,
+  "sem_evidencia_suficiente": 248,
+  "ambiguidades": 125,
+  "erros": 0,
+  "propostas_de_termos": 0,
+  "fingerprint": "4fa0a61fcdbd9863bd6291f138ea39f7fab0a9724a16041f48045eae17356267",
+  "sha256_jsonl": "a3af61d3137d3fa294e971806476e117afd558af88a6ea463518b01ff54b2732"
+}

@@ -1,0 +1,146 @@
+{
+  "coleta": "2026-11-30",
+  "sites": [
+    {
+      "url": "https://portal.lucianopires.com.br/wp-json/",
+      "rotas_relevantes": [
+        {
+          "rota": "/wp/v2/posts",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/pages",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/media",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/categories",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/tags",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/assuntos",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://lucianopires.com.br/wp-json/",
+      "rotas_relevantes": [
+        {
+          "rota": "/wc/store/v1/products",
+          "metodos": [
+            "GET"
+          ]
+        },
+        {
+          "rota": "/wp/v2/posts",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/pages",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/media",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/product",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/categories",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/tags",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/product_brand",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/product_cat",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/product_tag",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/categorias-de-palestras",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "rota": "/wp/v2/categorias-produtividade",
+          "metodos": [
+            "GET",
+            "POST"
+          ]
+        }
+      ]
+    }
+  ],
+  "descobertas": [
+    "Portal anuncia mídia, páginas, categorias, tags e assunto editorial.",
+    "Site do autor anuncia mídia, produtos, taxonomias comerciais, categorias de palestras e produtividade. As rotas de itens de palestras e produtividade não constaram do índice REST; as palestras têm listagem HTML inventariada no Lote 002.",
+    "A Store API oferece GET de produtos como outra representação comercial."
+  ],
+  "nota": "A listagem de rotas documenta o acesso anunciado; as permissões dependem da requisição correspondente."
+}

@@ -1,0 +1,14 @@
+{
+  "estado": "testes_estruturais_aprovados",
+  "necessidades": 17,
+  "historicas": 13,
+  "facetas": 68,
+  "vinculos": 31,
+  "pares_tema": 28,
+  "pendencias": 55,
+  "nos": 8114,
+  "arestas": 10336,
+  "wikilinks_conferidos": 85,
+  "validacao_semantica_humana": "pendente",
+  "arquivos_baseline_verificados_por_sha256": 168
+}

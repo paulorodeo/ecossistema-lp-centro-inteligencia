@@ -1,0 +1,62 @@
+{
+  "fonte": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/96b1993c-7047-47e4-a6db-b40101365c75/e1cf8bf6-ae5b-4ccc-9499-b40101365c7e/podcast.rss",
+  "total_observado": 465,
+  "itens": [
+    {
+      "id": "rss-lc-c4ef4f00-9ef5-40f4-a43d-b50e00b70ab8",
+      "guid": "c4ef4f00-9ef5-40f4-a43d-b50e00b70ab8",
+      "titulo_original": "LíderCast 439 - Luis Pedro Ferreira - A IA e nós",
+      "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-439-luis-pedro-ferreira-a-ia-e-n-s",
+      "publicado_em_rss": "Thu, 26 Nov 2026 11:13:50 +0000"
+    },
+    {
+      "id": "rss-lc-a5109fbe-71a0-4533-a711-b50601450c86",
+      "guid": "a5109fbe-71a0-4533-a711-b50601450c86",
+      "titulo_original": "LíderCast 438 - Caio Tulio Costa - Jornalismo e comunicação na veia",
+      "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-438-caio-tulio-costa",
+      "publicado_em_rss": "Thu, 19 Nov 2026 03:05:00 +0000"
+    },
+    {
+      "id": "rss-lc-b4faceab-69e6-4e29-950a-b4fd0162cf2c",
+      "guid": "b4faceab-69e6-4e29-950a-b4fd0162cf2c",
+      "titulo_original": "LíderCast 437 - Jessé Guimarães - IA para eficiência",
+      "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-437-jess-guimar-es-ia-para-efici-ncia",
+      "publicado_em_rss": "Thu, 12 Nov 2026 03:05:00 +0000"
+    },
+    {
+      "id": "rss-lc-7c8ad16e-b006-464d-b4c0-b4f8014dd70f",
+      "guid": "7c8ad16e-b006-464d-b4c0-b4f8014dd70f",
+      "titulo_original": "LíderCast 436 - Marcelo Camargo - Marketing e transformação digital",
+      "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-436-marcelo-camargo-marketing-e-transforma-o-digital",
+      "publicado_em_rss": "Thu, 05 Nov 2026 03:05:00 +0000"
+    },
+    {
+      "id": "rss-lc-9410fb49-3b2e-4c18-b889-b4f100ee533b",
+      "guid": "9410fb49-3b2e-4c18-b889-b4f100ee533b",
+      "titulo_original": "LiderCast 435 - Ricardo Voltan - Organização, estruturação e decisão",
+      "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-435-ricardo-voltan-organiza-o-estrutura-o-e-decis-o",
+      "publicado_em_rss": "Thu, 29 Oct 2026 03:05:00 +0000"
+    },
+    {
+      "id": "rss-lc-04c428ae-93e1-437d-a837-b4ea00d16487",
+      "guid": "04c428ae-93e1-437d-a837-b4ea00d16487",
+      "titulo_original": "LíderCast 434 - Joy Britts - Ciência Comportamental ",
+      "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-434-joy-britts-ci-ncia-comportamental",
+      "publicado_em_rss": "Thu, 22 Oct 2026 03:05:00 +0000"
+    },
+    {
+      "id": "rss-lc-0af27692-cb22-42b9-814e-b4e30124067a",
+      "guid": "0af27692-cb22-42b9-814e-b4e30124067a",
+      "titulo_original": "LíderCast 433 - Especial Andav - Lilian Lima- Os desafios do marketing no agro",
+      "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-433-especial-andav-lilian-lima-os-desafios-do-marketing-no-agro",
+      "publicado_em_rss": "Thu, 15 Oct 2026 03:05:00 +0000"
+    },
+    {
+      "id": "rss-lc-7d815e50-520e-461a-9709-b4db01006b34",
+      "guid": "7d815e50-520e-461a-9709-b4db01006b34",
+      "titulo_original": "LíderCast 432 - Especial Andav - Renato Buranello - Caminhos para financiar o agro",
+      "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-432-especial-andav-renato-buranello-caminhos-para-financiar-o-agro",
+      "publicado_em_rss": "Thu, 08 Oct 2026 03:05:00 +0000"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "versao": "0.1.0",
+  "fonte": "Exemplos de intenções fornecidos pelo usuário nesta conversa",
+  "necessidades": [
+    {
+      "id": "nec-001",
+      "tema_exemplo": "Liderança",
+      "necessidade": "Quero liderar melhor minha equipe",
+      "tema_id_sugerido": "tema-001",
+      "contexto_sugerido": "profissional",
+      "status": "exemplo_de_intencao"
+    },
+    {
+      "id": "nec-002",
+      "tema_exemplo": "Comunicação",
+      "necessidade": "Quero aprender a comunicar minhas ideias",
+      "tema_id_sugerido": "tema-005",
+      "contexto_sugerido": null,
+      "status": "exemplo_de_intencao"
+    },
+    {
+      "id": "nec-003",
+      "tema_exemplo": "Pensamento crítico",
+      "necessidade": "Quero desenvolver meu senso crítico",
+      "tema_id_sugerido": "tema-007",
+      "contexto_sugerido": null,
+      "status": "exemplo_de_intencao"
+    },
+    {
+      "id": "nec-004",
+      "tema_exemplo": "Produtividade",
+      "necessidade": "Quero melhorar minha execução",
+      "tema_id_sugerido": null,
+      "contexto_sugerido": null,
+      "status": "exemplo_de_intencao"
+    },
+    {
+      "id": "nec-005",
+      "tema_exemplo": "Propósito",
+      "necessidade": "Quero refletir sobre minha trajetória",
+      "tema_id_sugerido": null,
+      "contexto_sugerido": "pessoal",
+      "status": "exemplo_de_intencao"
+    },
+    {
+      "id": "nec-006",
+      "tema_exemplo": "Empreendedorismo",
+      "necessidade": "Quero desenvolver meu negócio",
+      "tema_id_sugerido": null,
+      "contexto_sugerido": "empresarial",
+      "status": "exemplo_de_intencao"
+    },
+    {
+      "id": "nec-007",
+      "tema_exemplo": "Resiliência",
+      "necessidade": "Quero aprender a enfrentar adversidades",
+      "tema_id_sugerido": null,
+      "contexto_sugerido": null,
+      "status": "exemplo_de_intencao"
+    },
+    {
+      "id": "nec-008",
+      "tema_exemplo": "Tomada de decisão",
+      "necessidade": "Quero melhorar minhas escolhas",
+      "tema_id_sugerido": null,
+      "contexto_sugerido": null,
+      "status": "exemplo_de_intencao"
+    },
+    {
+      "id": "nec-009",
+      "tema_exemplo": "Educação",
+      "necessidade": "Quero ampliar meu repertório",
+      "tema_id_sugerido": null,
+      "contexto_sugerido": null,
+      "status": "exemplo_de_intencao"
+    },
+    {
+      "id": "nec-010",
+      "tema_exemplo": "Cultura e sociedade",
+      "necessidade": "Quero compreender melhor o mundo",
+      "tema_id_sugerido": null,
+      "contexto_sugerido": null,
+      "status": "exemplo_de_intencao"
+    }
+  ],
+  "vinculos_verificados": []
+}

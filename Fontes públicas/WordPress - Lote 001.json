@@ -1,0 +1,520 @@
+{
+  "fonte": "https://portal.lucianopires.com.br/wp-json/wp/v2/posts?per_page=35&_fields=id,link,title,date,modified,categories,content",
+  "categorias": [
+    {
+      "id": 10,
+      "nome": "Podcasts"
+    },
+    {
+      "id": 17,
+      "nome": "Artigos"
+    },
+    {
+      "id": 31,
+      "nome": "Lidercast"
+    },
+    {
+      "id": 36,
+      "nome": "Cafezinho"
+    },
+    {
+      "id": 4948,
+      "nome": "Café com Leite"
+    }
+  ],
+  "itens": [
+    {
+      "id": "wp-cb-95575",
+      "id_original": 95575,
+      "titulo_original": "Cafezinho 755 – Quando o dinheiro acaba",
+      "url": "https://portal.lucianopires.com.br/cafezinho-755-quando-o-dinheiro-acaba/",
+      "publicado_em_site": "2026-11-28T11:31:46",
+      "atualizado_em_site": "2026-11-28T11:34:00",
+      "categorias_originais_ids": [
+        36
+      ],
+      "youtube_referencias": [
+        "14rjKZvUbsU"
+      ]
+    },
+    {
+      "id": "wp-cb-95568",
+      "id_original": 95568,
+      "titulo_original": "Isca Intelectual – A memória compartilhada",
+      "url": "https://portal.lucianopires.com.br/isca-intelectual-a-memoria-compartilhada-2/",
+      "publicado_em_site": "2026-11-27T08:55:15",
+      "atualizado_em_site": "2026-11-27T08:55:15",
+      "categorias_originais_ids": [
+        17
+      ],
+      "youtube_referencias": [
+        "M_cMi7y5uqk"
+      ]
+    },
+    {
+      "id": "wp-cb-95562",
+      "id_original": 95562,
+      "titulo_original": "LíderCast 439 – Luis Pedro Ferreira – A IA e nós",
+      "url": "https://portal.lucianopires.com.br/lidercast-439-luis-pedro-ferreira-a-ia-e-nos/",
+      "publicado_em_site": "2026-11-26T08:38:57",
+      "atualizado_em_site": "2026-11-26T08:38:57",
+      "categorias_originais_ids": [
+        31
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95532",
+      "id_original": 95532,
+      "titulo_original": "Café Brasil Expresso 1057 – Quanto você vale?",
+      "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1057-quanto-voce-vale/",
+      "publicado_em_site": "2026-11-25T00:05:22",
+      "atualizado_em_site": "2026-11-25T17:47:22",
+      "categorias_originais_ids": [
+        10
+      ],
+      "youtube_referencias": [
+        "RuxhwP59lsA",
+        "xkQx6LajOOo",
+        "r03--hwWluU",
+        "D9SikCGpQbg",
+        "d4Qxh8FsZjk"
+      ]
+    },
+    {
+      "id": "wp-cb-95545",
+      "id_original": 95545,
+      "titulo_original": "Café Com Leite -A Lebre e a Tartaruga",
+      "url": "https://portal.lucianopires.com.br/cafe-com-leite-a-lebre-e-a-tartaruga/",
+      "publicado_em_site": "2026-11-24T00:05:03",
+      "atualizado_em_site": "2026-11-22T09:16:44",
+      "categorias_originais_ids": [
+        4948
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95536",
+      "id_original": 95536,
+      "titulo_original": "Cafezinho 754 – Manual para lidar com extremistas",
+      "url": "https://portal.lucianopires.com.br/cafezinho-754-manual-para-lidar-com-extremistas/",
+      "publicado_em_site": "2026-11-20T12:34:58",
+      "atualizado_em_site": "2026-11-20T12:34:58",
+      "categorias_originais_ids": [
+        36
+      ],
+      "youtube_referencias": [
+        "vpqmmJVy0rU"
+      ]
+    },
+    {
+      "id": "wp-cb-95525",
+      "id_original": 95525,
+      "titulo_original": "LíderCast 438 – Caio Tulio Costa – Jornalismo e comunicação na veia",
+      "url": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/",
+      "publicado_em_site": "2026-11-19T00:05:33",
+      "atualizado_em_site": "2026-11-18T17:06:30",
+      "categorias_originais_ids": [
+        31
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95515",
+      "id_original": 95515,
+      "titulo_original": "Café Brasil Expresso 1056 – Lidando com extremistas",
+      "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1056-lidando-com-extremistas/",
+      "publicado_em_site": "2026-11-18T00:01:13",
+      "atualizado_em_site": "2026-11-16T10:34:10",
+      "categorias_originais_ids": [
+        10
+      ],
+      "youtube_referencias": [
+        "RMySztEFHjE",
+        "IKcnZ0KumPI"
+      ]
+    },
+    {
+      "id": "wp-cb-95511",
+      "id_original": 95511,
+      "titulo_original": "Café Com Leite – Você nem Imagina",
+      "url": "https://portal.lucianopires.com.br/cafe-com-leite-voce-nem-imagina/",
+      "publicado_em_site": "2026-11-17T00:05:22",
+      "atualizado_em_site": "2026-11-13T09:25:44",
+      "categorias_originais_ids": [
+        4948
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95529",
+      "id_original": 95529,
+      "titulo_original": "Cafezinho 753 – Quando a Inteligência está na Ferramenta",
+      "url": "https://portal.lucianopires.com.br/cafezinho-753-quando-a-inteligencia-esta-na-ferramenta/",
+      "publicado_em_site": "2026-11-13T09:32:35",
+      "atualizado_em_site": "2026-11-19T09:38:57",
+      "categorias_originais_ids": [
+        36
+      ],
+      "youtube_referencias": [
+        "us-tRDZymM8"
+      ]
+    },
+    {
+      "id": "wp-cb-95508",
+      "id_original": 95508,
+      "titulo_original": "LíderCast 437 – Jessé Guimarães – IA para eficiência",
+      "url": "https://portal.lucianopires.com.br/lidercast-437-jesse-guimaraes-ia-para-eficiencia/",
+      "publicado_em_site": "2026-11-12T08:44:53",
+      "atualizado_em_site": "2026-11-12T08:44:53",
+      "categorias_originais_ids": [
+        31
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95492",
+      "id_original": 95492,
+      "titulo_original": "Café Brasil Expresso 1055 – A Maleta Preta",
+      "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1055-a-maleta-preta/",
+      "publicado_em_site": "2026-11-11T00:01:55",
+      "atualizado_em_site": "2026-11-11T08:21:39",
+      "categorias_originais_ids": [
+        10
+      ],
+      "youtube_referencias": [
+        "fv15F9OUAkE",
+        "KrURjuhsmvI",
+        "DKMLE9TNglE",
+        "-OSg4cB5zEc",
+        "4dG8iTuxs-s",
+        "h9tPn70Hq8Y"
+      ]
+    },
+    {
+      "id": "wp-cb-95502",
+      "id_original": 95502,
+      "titulo_original": "Café Com Leite – Ulisses E O Canto Das Sereias",
+      "url": "https://portal.lucianopires.com.br/cafe-com-leite-ulisses-e-o-canto-das-sereias/",
+      "publicado_em_site": "2026-11-10T07:34:43",
+      "atualizado_em_site": "2026-11-10T07:34:43",
+      "categorias_originais_ids": [
+        4948
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95488",
+      "id_original": 95488,
+      "titulo_original": "Cafezinho 752 – Quando acaba a paciência",
+      "url": "https://portal.lucianopires.com.br/cafezinho-752-quando-acaba-a-paciencia/",
+      "publicado_em_site": "2026-11-06T17:52:52",
+      "atualizado_em_site": "2026-11-06T17:52:52",
+      "categorias_originais_ids": [
+        36
+      ],
+      "youtube_referencias": [
+        "f9c_irFlkBE"
+      ]
+    },
+    {
+      "id": "wp-cb-95484",
+      "id_original": 95484,
+      "titulo_original": "LíderCast 436 – Marcelo Camargo – Marketing e transformação digital",
+      "url": "https://portal.lucianopires.com.br/lidercast-436-marcelo-camargo-marketing-e-transformacao-digital/",
+      "publicado_em_site": "2026-11-05T00:05:20",
+      "atualizado_em_site": "2026-11-05T17:54:29",
+      "categorias_originais_ids": [
+        31
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95452",
+      "id_original": 95452,
+      "titulo_original": "Café Brasil 1054 – A tocha de Wyatt",
+      "url": "https://portal.lucianopires.com.br/cafe-brasil-1054-a-tocha-de-wyatt/",
+      "publicado_em_site": "2026-11-04T00:01:44",
+      "atualizado_em_site": "2026-10-31T18:25:36",
+      "categorias_originais_ids": [
+        10
+      ],
+      "youtube_referencias": [
+        "YGtIweX3aoY",
+        "i_y2GIwX5ks",
+        "CFG1LKqqJXA",
+        "wxfn5yzzVBA",
+        "1yGZjYZUycQ",
+        "Cm5xuN1gBF0"
+      ]
+    },
+    {
+      "id": "wp-cb-95475",
+      "id_original": 95475,
+      "titulo_original": "Café Com Leite – Como a gente vira quem é",
+      "url": "https://portal.lucianopires.com.br/cafe-com-leite-como-a-gente-vira-quem-e/",
+      "publicado_em_site": "2026-11-03T00:05:50",
+      "atualizado_em_site": "2026-11-01T10:39:58",
+      "categorias_originais_ids": [
+        4948
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95480",
+      "id_original": 95480,
+      "titulo_original": "Cafezinho 751 – Você também grita?",
+      "url": "https://portal.lucianopires.com.br/cafezinho-751-voce-tambem-grita/",
+      "publicado_em_site": "2026-11-01T13:28:11",
+      "atualizado_em_site": "2026-11-01T13:28:11",
+      "categorias_originais_ids": [
+        36
+      ],
+      "youtube_referencias": [
+        "H4HicOiiZYE"
+      ]
+    },
+    {
+      "id": "wp-cb-95460",
+      "id_original": 95460,
+      "titulo_original": "LiderCast 435 – Ricardo Voltan – Organização, estruturação e decisão",
+      "url": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+      "publicado_em_site": "2026-10-29T09:13:55",
+      "atualizado_em_site": "2026-10-29T09:17:05",
+      "categorias_originais_ids": [
+        31
+      ],
+      "youtube_referencias": [
+        "JQd1wcIaQ8U"
+      ]
+    },
+    {
+      "id": "wp-cb-95413",
+      "id_original": 95413,
+      "titulo_original": "Café Brasil – 1053 – Os dois minutos de ódio",
+      "url": "https://portal.lucianopires.com.br/cafe-brasil-1053-os-dois-minutos-de-odio/",
+      "publicado_em_site": "2026-10-28T00:01:38",
+      "atualizado_em_site": "2026-10-28T09:12:44",
+      "categorias_originais_ids": [
+        10
+      ],
+      "youtube_referencias": [
+        "3N6lLPXl7AI",
+        "XvGmOZ5T6_Y",
+        "E-b5IAt1FiA",
+        "5o4hWwmt3q8",
+        "p46rI4nP744",
+        "VbnCdazLiNo"
+      ]
+    },
+    {
+      "id": "wp-cb-95447",
+      "id_original": 95447,
+      "titulo_original": "Café Com Leite Especial – Os estóicos e aquilo que depende de nós",
+      "url": "https://portal.lucianopires.com.br/cafe-com-leite-especial-os-estoicos-e-aquilo-que-depende-de-nos/",
+      "publicado_em_site": "2026-10-27T09:15:41",
+      "atualizado_em_site": "2026-10-27T09:34:38",
+      "categorias_originais_ids": [
+        4948
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95424",
+      "id_original": 95424,
+      "titulo_original": "Uma Trilogia Científica sobre Fractais, Cidades e Mente Humana",
+      "url": "https://portal.lucianopires.com.br/uma-trilogia-cientifica-sobre-fractais-cidades-e-mente-humana-2/",
+      "publicado_em_site": "2026-10-26T12:26:46",
+      "atualizado_em_site": "2026-10-26T12:38:42",
+      "categorias_originais_ids": [
+        2
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95408",
+      "id_original": 95408,
+      "titulo_original": "Cafezinho 750 – Tudo bem se me Convém",
+      "url": "https://portal.lucianopires.com.br/cafezinho-750-tudo-bem-se-me-convem/",
+      "publicado_em_site": "2026-10-23T17:22:12",
+      "atualizado_em_site": "2026-10-23T17:24:08",
+      "categorias_originais_ids": [
+        36
+      ],
+      "youtube_referencias": [
+        "pvix4-ibYG0"
+      ]
+    },
+    {
+      "id": "wp-cb-95401",
+      "id_original": 95401,
+      "titulo_original": "LíderCast 434 – Joy Britts – Ciência Comportamental",
+      "url": "https://portal.lucianopires.com.br/lidercast-434-joy-britts-ciencia-comportamental/",
+      "publicado_em_site": "2026-10-22T00:05:50",
+      "atualizado_em_site": "2026-10-21T11:58:38",
+      "categorias_originais_ids": [
+        31
+      ],
+      "youtube_referencias": [
+        "TMGgse5I4Uw"
+      ]
+    },
+    {
+      "id": "wp-cb-95364",
+      "id_original": 95364,
+      "titulo_original": "Café Brasil Expresso 1052 – O homem que matou o facínora",
+      "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1052-o-homem-que-matou-o-facinora/",
+      "publicado_em_site": "2026-10-21T00:01:47",
+      "atualizado_em_site": "2026-10-26T17:21:47",
+      "categorias_originais_ids": [
+        10
+      ],
+      "youtube_referencias": [
+        "xc1iYRrMBWk",
+        "56xxO9yTp-o",
+        "4EZtto6qtgs"
+      ]
+    },
+    {
+      "id": "wp-cb-95395",
+      "id_original": 95395,
+      "titulo_original": "Café Com Leite Especial – Emoções e sentimentos",
+      "url": "https://portal.lucianopires.com.br/cafe-com-leite-especial-emocoes-e-sentimentos/",
+      "publicado_em_site": "2026-10-20T00:05:39",
+      "atualizado_em_site": "2026-10-19T15:53:01",
+      "categorias_originais_ids": [
+        4948
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95383",
+      "id_original": 95383,
+      "titulo_original": "Cafezinho 749 – A liberdade que só aparece depois da disciplina",
+      "url": "https://portal.lucianopires.com.br/cafezinho-749-a-liberdade-que-so-aparece-depois-da-disciplina/",
+      "publicado_em_site": "2026-10-16T15:16:41",
+      "atualizado_em_site": "2026-10-16T15:16:52",
+      "categorias_originais_ids": [
+        36
+      ],
+      "youtube_referencias": [
+        "vFJHR1S1mgE"
+      ]
+    },
+    {
+      "id": "wp-cb-95380",
+      "id_original": 95380,
+      "titulo_original": "LíderCast 433 – Especial Andav – Vivian Lima – Os desafios do marketing no agro",
+      "url": "https://portal.lucianopires.com.br/lidercast-433-especial-andav-vivian-lima-os-desafios-do-marketing-no-agro/",
+      "publicado_em_site": "2026-10-15T00:05:24",
+      "atualizado_em_site": "2026-10-14T17:12:48",
+      "categorias_originais_ids": [
+        31
+      ],
+      "youtube_referencias": [
+        "FqHtCoGbvVI"
+      ]
+    },
+    {
+      "id": "wp-cb-95361",
+      "id_original": 95361,
+      "titulo_original": "Café Brasil Expresso 1051 – As duas liberdades",
+      "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1051-as-duas-liberdades/",
+      "publicado_em_site": "2026-10-14T00:01:34",
+      "atualizado_em_site": "2026-10-11T10:02:26",
+      "categorias_originais_ids": [
+        10
+      ],
+      "youtube_referencias": [
+        "JCYnu4OiAUg",
+        "lPQTXZ2gBac",
+        "zq780tkTZNI"
+      ]
+    },
+    {
+      "id": "wp-cb-95376",
+      "id_original": 95376,
+      "titulo_original": "Café Com Leite Especial -A Fontana de Trevi",
+      "url": "https://portal.lucianopires.com.br/cafe-com-leite-especial-a-fontana-de-trevi/",
+      "publicado_em_site": "2026-10-13T00:05:16",
+      "atualizado_em_site": "2026-10-12T11:17:46",
+      "categorias_originais_ids": [
+        4948
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95357",
+      "id_original": 95357,
+      "titulo_original": "Cafezinho 748 – Autópsia Eleitoral",
+      "url": "https://portal.lucianopires.com.br/cafezinho-748-autopsia-eleitoral/",
+      "publicado_em_site": "2026-10-09T13:08:28",
+      "atualizado_em_site": "2026-10-09T13:08:28",
+      "categorias_originais_ids": [
+        36
+      ],
+      "youtube_referencias": [
+        "sF-k4MXV8o0"
+      ]
+    },
+    {
+      "id": "wp-cb-95354",
+      "id_original": 95354,
+      "titulo_original": "LíderCast 432 – Especial Andav – Renato Buranello – Caminhos para financiar o agro",
+      "url": "https://portal.lucianopires.com.br/lidercast-432-especial-andav-renato-buranello-caminhos-para-financiar-o-agro/",
+      "publicado_em_site": "2026-10-08T09:16:24",
+      "atualizado_em_site": "2026-10-09T20:03:28",
+      "categorias_originais_ids": [
+        31
+      ],
+      "youtube_referencias": [
+        "JNPiHOEicSQ"
+      ]
+    },
+    {
+      "id": "wp-cb-95319",
+      "id_original": 95319,
+      "titulo_original": "Café Brasil Expresso 1050 – A história que você conta sobre você",
+      "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1050-a-historia-que-voce-conta-sobre-voce/",
+      "publicado_em_site": "2026-10-07T00:01:50",
+      "atualizado_em_site": "2026-10-05T15:01:47",
+      "categorias_originais_ids": [
+        10
+      ],
+      "youtube_referencias": [
+        "xyCQFLOSWGc",
+        "--cNYMUmk6o",
+        "Qkce3cZ3Ji4",
+        "FqNJoie-rZs",
+        "SuWvvlVeY3U",
+        "Z9NYDgbKsBE"
+      ]
+    },
+    {
+      "id": "wp-cb-95350",
+      "id_original": 95350,
+      "titulo_original": "Café Com Leite Especial – A Lenda de Prometeu-Revisitado",
+      "url": "https://portal.lucianopires.com.br/cafe-com-leite-especial-a-lenda-de-prometeu-revisitado/",
+      "publicado_em_site": "2026-10-06T00:05:59",
+      "atualizado_em_site": "2026-10-06T10:00:23",
+      "categorias_originais_ids": [
+        4948
+      ],
+      "youtube_referencias": []
+    },
+    {
+      "id": "wp-cb-95331",
+      "id_original": 95331,
+      "titulo_original": "Cafezinho 747 – A história que contamos antes de votar",
+      "url": "https://portal.lucianopires.com.br/cafezinho-747-a-historia-que-contamos-antes-de-votar/",
+      "publicado_em_site": "2026-10-02T12:09:40",
+      "atualizado_em_site": "2026-10-02T12:09:40",
+      "categorias_originais_ids": [
+        36
+      ],
+      "youtube_referencias": [
+        "S0q5J9Jjrwc"
+      ]
+    }
+  ]
+}

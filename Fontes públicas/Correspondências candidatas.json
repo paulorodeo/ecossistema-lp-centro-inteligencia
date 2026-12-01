@@ -1,0 +1,44 @@
+[
+  {
+    "origem_id": "yt-QdU-4H8GaWQ",
+    "destino_id": "cbp-000018",
+    "tipo": "compartilha_tema",
+    "natureza": "inferida",
+    "status": "pendente",
+    "metodo": "descrição indexada do vídeo e título do cartão Premium",
+    "confianca": "media",
+    "evidencias": [
+      "https://www.youtube.com/watch?v=QdU-4H8GaWQ",
+      "https://www.cafebrasilpremium.com.br/app/jornadas/jornada-gestao-da-inovacao/"
+    ],
+    "observacao": "Inovação é um possível tema comum. A jornada integral ainda precisa de consulta."
+  },
+  {
+    "origem_id": "cbp-000012",
+    "destino_id": "palestra-formula-inovacao",
+    "tipo": "referencia_obra",
+    "natureza": "inferida",
+    "status": "pendente",
+    "metodo": "título da vitrine e ficha pública de palestra",
+    "confianca": "media",
+    "evidencias": [
+      "https://lucianopires.com.br/palestras/a-formula-da-inovacao-2/?category=lideranca-e-inovacao",
+      "https://www.cafebrasilpremium.com.br/app"
+    ],
+    "observacao": "Conferir qual versão da palestra aparece no encontro."
+  },
+  {
+    "origem_id": "wp-cb-95380",
+    "destino_id": "rss-lc-0af27692-cb22-42b9-814e-b4e30124067a",
+    "tipo": "mesma_obra",
+    "natureza": "inferida",
+    "status": "revisao_necessaria",
+    "metodo": "programa, número e assunto coincidem; nome da convidada diverge",
+    "confianca": "baixa",
+    "evidencias": [
+      "https://portal.lucianopires.com.br/lidercast-433-especial-andav-vivian-lima-os-desafios-do-marketing-no-agro/",
+      "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/96b1993c-7047-47e4-a6db-b40101365c75/e1cf8bf6-ae5b-4ccc-9499-b40101365c7e/podcast.rss"
+    ],
+    "observacao": "Portal e canal indexado mostram Vivian Lima; RSS mostra Lilian Lima."
+  }
+]

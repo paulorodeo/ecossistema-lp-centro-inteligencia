@@ -1,0 +1,309 @@
+{
+  "metodo": "Amostra intencional: tags de alta (≥50), média (8–49) e rara (1–7) frequência, programas, períodos e formatos diferentes. A frequência mede uso editorial da tag.",
+  "itens": [
+    {
+      "id": "wp-cb-62371",
+      "tipo": "wordpress",
+      "titulo_original": "A escatologia no jogo político",
+      "url": "https://portal.lucianopires.com.br/a-escatologia-no-jogo-politico/",
+      "data": "2018-10-25T12:00:23",
+      "estrato": "alta",
+      "tag_id": 40,
+      "frequencia_tag": 376,
+      "categorias": [
+        2
+      ],
+      "assuntos": [],
+      "termos_candidatos": [
+        "tema-008"
+      ],
+      "evidencia": "Título e tag identificam o debate político.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "wp-cb-95515",
+      "tipo": "wordpress",
+      "titulo_original": "Café Brasil Expresso 1056 – Lidando com extremistas",
+      "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1056-lidando-com-extremistas/",
+      "data": "2026-11-18T00:01:13",
+      "estrato": "alta",
+      "tag_id": 40,
+      "frequencia_tag": 376,
+      "categorias": [
+        10
+      ],
+      "assuntos": [
+        5864,
+        5866
+      ],
+      "termos_candidatos": [
+        "tema-008",
+        "tema-007"
+      ],
+      "evidencia": "A descrição pública explora resistência a evidências contrárias em um caso de extremismo.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "wp-cb-95525",
+      "tipo": "wordpress",
+      "titulo_original": "LíderCast 438 – Caio Tulio Costa – Jornalismo e comunicação na veia",
+      "url": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/",
+      "data": "2026-11-19T00:05:33",
+      "estrato": "alta",
+      "tag_id": 90,
+      "frequencia_tag": 99,
+      "categorias": [
+        31
+      ],
+      "assuntos": [
+        5861,
+        5866
+      ],
+      "termos_candidatos": [
+        "tema-005",
+        "tema-013",
+        "tema-014"
+      ],
+      "evidencia": "Título e descrição tratam de jornalismo e identificam o convidado Caio Tulio Costa.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "wp-cb-95460",
+      "tipo": "wordpress",
+      "titulo_original": "LiderCast 435 – Ricardo Voltan – Organização, estruturação e decisão",
+      "url": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+      "data": "2026-10-29T09:13:55",
+      "estrato": "média",
+      "tag_id": 1886,
+      "frequencia_tag": 39,
+      "categorias": [
+        31
+      ],
+      "assuntos": [
+        5860,
+        5861,
+        5866
+      ],
+      "termos_candidatos": [
+        "tema-016",
+        "tema-001"
+      ],
+      "evidencia": "Título indica decisão e organização; descrição indica complexidade de crescimento empresarial.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "wp-cb-86284",
+      "tipo": "wordpress",
+      "titulo_original": "Trivium: Capítulo 7 – Utilidade ou Valor do Silogismo (parte 8)",
+      "url": "https://portal.lucianopires.com.br/trivium-capitulo-7-utilidade-ou-valor-do-silogismo-parte-8/",
+      "data": "2023-08-24T17:15:38",
+      "estrato": "média",
+      "tag_id": 3799,
+      "frequencia_tag": 34,
+      "categorias": [
+        2
+      ],
+      "assuntos": [],
+      "termos_candidatos": [
+        "tema-020"
+      ],
+      "evidencia": "Título identifica capítulo sobre silogismo e a tag indica Educação Clássica.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "wp-cb-89864",
+      "tipo": "wordpress",
+      "titulo_original": "Café Brasil 939 – Pensamento Crítico",
+      "url": "https://portal.lucianopires.com.br/cafe-brasil-939-pensamento-critico/",
+      "data": "2024-08-14T00:01:19",
+      "estrato": "rara",
+      "tag_id": 706,
+      "frequencia_tag": 6,
+      "categorias": [
+        10
+      ],
+      "assuntos": [],
+      "termos_candidatos": [
+        "tema-007",
+        "tema-016"
+      ],
+      "evidencia": "Título explicita pensamento crítico. A associação com decisão é candidata pela tag.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "wp-cb-88468",
+      "tipo": "wordpress",
+      "titulo_original": "Planejamento Antifrágil – Como acertar em cenários de grande incerteza.",
+      "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+      "data": "2023-12-07T13:41:30",
+      "estrato": "rara",
+      "tag_id": 4063,
+      "frequencia_tag": 7,
+      "categorias": [
+        5054
+      ],
+      "assuntos": [],
+      "termos_candidatos": [
+        "tema-002",
+        "tema-003",
+        "metodo-001"
+      ],
+      "evidencia": "A descrição da palestra associa planejamento à incerteza.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "wp-cb-59390",
+      "tipo": "wordpress",
+      "titulo_original": "Cafezinho 39 – Como fazer críticas nutritivas",
+      "url": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/",
+      "data": "2018-01-22T00:01:32",
+      "estrato": "rara",
+      "tag_id": 3391,
+      "frequencia_tag": 1,
+      "categorias": [
+        36
+      ],
+      "assuntos": [],
+      "termos_candidatos": [
+        "tema-005"
+      ],
+      "evidencia": "Título e descrição indicam dicas de crítica, usando a expressão críticas nutritivas.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "wp-cb-22444",
+      "tipo": "wordpress",
+      "titulo_original": "Café Brasil 058 – Quando o Morro Descer e Não for Carnaval",
+      "url": "https://portal.lucianopires.com.br/quando-o-morro-descer-e-nao-for-carnaval/",
+      "data": "2007-10-09T15:15:00",
+      "estrato": "rara",
+      "tag_id": 147,
+      "frequencia_tag": 1,
+      "categorias": [
+        10
+      ],
+      "assuntos": [],
+      "termos_candidatos": [
+        "tema-018"
+      ],
+      "evidencia": "O nome Paulo Cesar Pinheiro ocorre na tag. Sua função e o tratamento musical seguem em revisão.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "wp-cb-94871",
+      "tipo": "wordpress",
+      "titulo_original": "Isca Intelectual – Sobre preparo e oportunidade",
+      "url": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/",
+      "data": "2026-06-14T10:02:03",
+      "estrato": "rara",
+      "tag_id": 6011,
+      "frequencia_tag": 5,
+      "categorias": [
+        17
+      ],
+      "assuntos": [
+        5866
+      ],
+      "termos_candidatos": [
+        "conceito-001"
+      ],
+      "evidencia": "A tag nomeia o conceito; a descrição conta uma história de oportunidade artística. Classificação e autoria aguardam evidência textual.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "rss-lc-fc778d0b-e836-4de5-bef5-b4c000d20635",
+      "tipo": "podcast",
+      "programa_id": "programa-rss-lc",
+      "titulo_original": "LíderCast 429 - Especial Andav - Antonio da Luz - Economia do Agronegócio",
+      "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-429-antonio-da-luz-economia-do-agroneg-cio",
+      "data": "Thu, 17 Sep 2026 03:05:00 +0000",
+      "termos_candidatos": [
+        "tema-015"
+      ],
+      "evidencia": "Título identifica a economia do agronegócio.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "rss-cz-3d7ebed9-ca8e-4080-84f8-b501015b79f8",
+      "tipo": "podcast",
+      "programa_id": "programa-rss-cz",
+      "titulo_original": "Cafezinho 753 - Quando a Inteligência está na Ferramenta",
+      "url": "https://omny.fm/shows/cafezinho/cafezinho-753-quando-a-intelig-ncia-est-na-ferramenta",
+      "data": "Fri, 13 Nov 2026 21:08:19 +0000",
+      "termos_candidatos": [
+        "tema-017"
+      ],
+      "evidencia": "Possível IA a partir de título sobre inteligência em uma ferramenta; ainda por confirmar.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "rss-cl-2f436439-38ae-4f1e-b340-b4fb010fd7ea",
+      "tipo": "podcast",
+      "programa_id": "programa-rss-cl",
+      "titulo_original": "Café Com Leite - Ulisses E O Canto Das Sereias",
+      "url": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-ulisses-e-o-canto-das-sereias",
+      "data": "Tue, 10 Nov 2026 03:05:00 +0000",
+      "termos_candidatos": [],
+      "evidencia": "Ulisses é uma referência cultural no título.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "rss-cm-6a57ef56-cde6-49de-96be-b0dc00bb8725",
+      "tipo": "podcast",
+      "programa_id": "programa-rss-cm",
+      "titulo_original": "Café Brasil 905- Music and Me",
+      "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-905-music-and-me",
+      "data": "Wed, 20 Dec 2023 03:01:00 +0000",
+      "termos_candidatos": [
+        "tema-018"
+      ],
+      "evidencia": "Título e feed fornecem indício de repertório musical.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "obra-diario-lider",
+      "tipo": "livro",
+      "titulo_original": "Diário de um líder",
+      "url": "https://lucianopires.com.br/quem-e-esse-cara/escritor/",
+      "termos_candidatos": [
+        "tema-001"
+      ],
+      "evidencia": "Apresentação do livro explicita liderança.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "obra-meu-everest",
+      "tipo": "livro",
+      "titulo_original": "Meu Everest",
+      "url": "https://lucianopires.com.br/publicacoes/",
+      "termos_candidatos": [],
+      "evidencia": "Ficha refere uma experiência de trekking; tema central em revisão.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "palestra-lideranca-nutritiva",
+      "tipo": "palestra",
+      "titulo_original": "Liderança Nutritiva",
+      "url": "https://lucianopires.com.br/palestras/lideranca-nutritiva/",
+      "termos_candidatos": [
+        "tema-001",
+        "conceito-001"
+      ],
+      "evidencia": "Título e listagem oficial sustentam o termo como candidato.",
+      "estado": "provisoria"
+    },
+    {
+      "id": "palestra-planejamento-antifragil-2",
+      "tipo": "palestra",
+      "titulo_original": "Planejamento Antifrágil",
+      "url": "https://lucianopires.com.br/palestras/planejamento-antifragil-2/",
+      "termos_candidatos": [
+        "tema-002",
+        "tema-003",
+        "metodo-001"
+      ],
+      "evidencia": "Ficha do autor e descrição do Portal indicam planejamento sob incerteza.",
+      "estado": "provisoria"
+    }
+  ]
+}

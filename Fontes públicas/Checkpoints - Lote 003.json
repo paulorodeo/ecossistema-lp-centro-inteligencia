@@ -1,0 +1,61 @@
+{
+  "lote": "003",
+  "data": "2026-11-30",
+  "fontes_mestre": "../FONTES.json",
+  "wordPress": {
+    "tags_anteriores": 0,
+    "tags_adicionadas": 6476,
+    "tags_total": 6476,
+    "paginas": "65/65",
+    "posts_mapeados": 6430,
+    "categorias": 15,
+    "assuntos": 8,
+    "relacoes": {
+      "categorias": 6625,
+      "assuntos": 735,
+      "tags": 16234
+    },
+    "tags_contagem_divergente": 5193,
+    "termos_sem_ficha": 0,
+    "proxima": "Revalidar contagens discrepantes sem sobrescrever valores da fonte."
+  },
+  "audiovisual": {
+    "ids_video": 4255,
+    "referencias_preservadas": 5406,
+    "canais_verificados_via_api": 0,
+    "proxima": "Confirmar canal, disponibilidade e classificação quando a API estiver disponível."
+  },
+  "bibliografia": {
+    "obras": 10,
+    "isbn_anterior": 2,
+    "isbn_adicionados": 6,
+    "isbn_total": 8,
+    "ofertas_referenciadas": 27,
+    "proxima": "Vincular ofertas às edições somente com metadados de formato e ISBN comprovados."
+  },
+  "entidades": {
+    "confirmadas_na_fonte_ou_listagem": 29,
+    "candidatas": 78
+  },
+  "correlacoes": {
+    "revisao_por_programa_e_numero": 150,
+    "exemplo": 433,
+    "revisao_433": "O corpo da publicação do Portal contém as duas grafias. Confirmar o crédito na gravação ou com a fonte editorial.",
+    "novas_equivalencias_verificadas": 0
+  },
+  "checkpoints_preservados": [
+    "Checkpoints.json",
+    "Checkpoints - Lote 002.json"
+  ],
+  "artefatos": [
+    "WordPress - Tags originais - Lote 003.json",
+    "WordPress - Categorias e assuntos originais - Lote 003.json",
+    "WordPress - Relações post-taxonomia - Lote 003.json",
+    "WordPress - Análise de taxonomias - Lote 003.json",
+    "WordPress - Descoberta REST - Lote 003.json",
+    "Inventário audiovisual consolidado - Lote 003.json",
+    "Registro inicial de entidades - Lote 003.json",
+    "Inventário bibliográfico - Lote 003.json",
+    "Matriz de conflitos - Lote 003.json"
+  ]
+}

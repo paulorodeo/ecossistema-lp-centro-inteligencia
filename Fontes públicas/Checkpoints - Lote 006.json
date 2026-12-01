@@ -1,0 +1,47 @@
+{
+  "lote": "006",
+  "data": "2026-12-01",
+  "baseline": "Taxonomia Semântica V1.1 - Lote 005.json",
+  "estado": "entregue_com_curadoria_pendente",
+  "totais": {
+    "nos": 1475,
+    "arestas": 1458,
+    "orfaos": 249,
+    "episodios": 465,
+    "episodios_com_nomes": 430,
+    "ocorrencias": 443,
+    "papeis_rss_corroborados": 12,
+    "reserva": 47,
+    "reserva_com_rotulos": 19,
+    "reserva_sem_evidencia": 28,
+    "e4_corrigidas": 5,
+    "reavaliadas": 106,
+    "promovidas": 0,
+    "posts_auditados": 6430,
+    "ocorrencias_rss_auditadas": 3887,
+    "conceitos": 12,
+    "termos": 131,
+    "definicoes_revisadas": 43
+  },
+  "arquivos": [
+    "Knowledge Graph lógico - Lote 006.json",
+    "Registro de entidades final - Lote 006.json",
+    "Diretório LíderCast revisado - Lote 006.json",
+    "Registro de conceitos e formulações - Lote 006.json",
+    "Matriz de disponibilidade textual - Lote 006.json",
+    "Vocabulário operacional - Lote 006.json",
+    "Avaliação da reserva final - Lote 006.json",
+    "Matriz de classificação final - Lote 006.json",
+    "Verificação estruturada - Lote 006.json"
+  ],
+  "checkpoints_anteriores_preservados": [
+    "Checkpoints - Lote 005.json",
+    "Checkpoints - Lote 004.json",
+    "Checkpoints - Lote 003.json",
+    "Checkpoints - Lote 002.json",
+    "Checkpoints.json"
+  ],
+  "premium": "sessao_autenticada_pendente",
+  "youtube": "api_autorizada_pendente",
+  "proxima_operacao": "Curadoria humana da reserva e dos conflitos e calibração antes do Lote 007."
+}

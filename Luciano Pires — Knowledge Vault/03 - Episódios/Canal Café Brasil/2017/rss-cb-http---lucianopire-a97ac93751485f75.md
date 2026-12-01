@@ -1,0 +1,52 @@
+---
+# LOTE 009: inicio propriedades
+id: "rss-cb-http://lucianopires.podbean.com/mf/feed/yz2vui/Cafe_Brasil_586_-_LiderCast_7.m4a"
+titulo_original: "Café Brasil 586 – LiderCast 7"
+titulo_exibicao: "Café Brasil 586 – LiderCast 7"
+aliases: ["Café Brasil 586 – LiderCast 7"]
+natureza_editorial: "episodio_podcast"
+programas_ids: ["programa-rss-cb"]
+serie_ou_colecao: null
+publicado_em: "2017-11-07"
+autor: null
+url_original: "https://omny.fm/shows/cafe-brasil/caf-brasil-586-lidercast-7"
+manifestacoes_ids: ["rss-cb-http://lucianopires.podbean.com/mf/feed/yz2vui/Cafe_Brasil_586_-_LiderCast_7.m4a", "wp-cb-59117"]
+areas_candidatas_ids: []
+macrocategorias_candidatas_ids: []
+tema_principal_candidato_id: null
+temas_secundarios_candidatos_ids: []
+evidencia_niveis: ["E0", "E1", "E2", "E3"]
+estado_classificacao: "sem_evidencia_suficiente"
+curadoria: "pendente"
+acesso: "fonte_no_recorte"
+reutilizacao: "nao_confirmada"
+proveniencia: "Fontes públicas/RSS programas - Lote 002.json"
+data_coleta: "2026-11-30"
+versao_ficha: "V2-L009"
+# LOTE 009: fim propriedades
+---
+<!-- LOTE 009: ficha -->
+
+# Café Brasil 586 – LiderCast 7
+
+<!-- LOTE 009: inicio gerado -->
+## Ficha do inventário
+
+`rss-cb-http://lucianopires.podbean.com/mf/feed/yz2vui/Cafe_Brasil_586_-_LiderCast_7.m4a` · episodio podcast · [Abrir fonte original](<https://omny.fm/shows/cafe-brasil/caf-brasil-586-lidercast-7>)
+
+- **Publicação:** 2017-11-07
+- **Autor documentado:** Não informado no inventário
+- **Classificação:** sem_evidencia_suficiente · curadoria pendente
+- **Evidência:** E0, E1, E2, E3
+- **Acesso:** fonte no recorte · reutilização nao confirmada
+- **Proveniência:** `Fontes públicas/RSS programas - Lote 002.json` · coleta 2026-11-30
+- **Programas:** [[02 - Programas/Canal Café Brasil|Canal Café Brasil]]
+
+### Manifestações de origem
+
+- [Café Brasil 586 – LiderCast 7](<https://omny.fm/shows/cafe-brasil/caf-brasil-586-lidercast-7>) · `rss-cb-http://lucianopires.podbean.com/mf/feed/yz2vui/Cafe_Brasil_586_-_LiderCast_7.m4a` · GUID `http://lucianopires.podbean.com/mf/feed/yz2vui/Cafe_Brasil_586_-_LiderCast_7.m4a` · Tue, 07 Nov 2017 15:47:32 +0000
+- [Café Brasil 586 – LiderCast 7](<https://portal.lucianopires.com.br/586-lidercast-7/>) · `wp-cb-59117` · 2017-11-07T15:47:32
+  - Categorias: [[09 - Temas e Subtemas/Categorias e assuntos originais - 001#categories-10-99ac8cc2daf68fb4|Podcasts]]
+<!-- LOTE 009: fim gerado -->
+
+## Anotações pessoais

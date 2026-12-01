@@ -1,0 +1,276 @@
+{
+  "bases": [
+    "Registro inicial de entidades - Lote 003.json",
+    "Registro ampliado de entidades - Lote 004.json"
+  ],
+  "papel_documentado": [
+    {
+      "id": "ent-candidata-1b582052bb2ff378bd237912",
+      "nome": "Caio Tulio Costa",
+      "papel": "convidado",
+      "registro_id": "wp-cb-95525",
+      "estado": "papel_confirmado_no_registro",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/",
+      "evidencia": "Identificado nominalmente como convidado no resumo editorial."
+    },
+    {
+      "id": "ent-candidata-08ca682ede6c37cec5679501",
+      "nome": "Ricardo Voltan",
+      "papel": "convidado",
+      "registro_id": "wp-cb-95460",
+      "estado": "papel_confirmado_no_registro",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+      "evidencia": "Identificado nominalmente como convidado no resumo editorial."
+    }
+  ],
+  "fonte_participacoes": "Diretório LíderCast - Lote 006.json",
+  "registro_de_conceitos": "Registro de conceitos e formulações - Lote 006.json",
+  "adendos_anteriores": [
+    {
+      "id": "ent-candidata-1b582052bb2ff378bd237912",
+      "nome": "Caio Tulio Costa",
+      "papel": "convidado",
+      "registro_id": "wp-cb-95525",
+      "estado": "papel_confirmado_no_registro",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/",
+      "evidencia": "Identificado nominalmente como convidado no resumo editorial."
+    },
+    {
+      "id": "ent-candidata-08ca682ede6c37cec5679501",
+      "nome": "Ricardo Voltan",
+      "papel": "convidado",
+      "registro_id": "wp-cb-95460",
+      "estado": "papel_confirmado_no_registro",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+      "evidencia": "Identificado nominalmente como convidado no resumo editorial."
+    },
+    {
+      "id": "ent-org-004-01",
+      "nome": "Folha de São Paulo",
+      "tipo": "organizacao",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-95525",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "id": "ent-org-004-02",
+      "nome": "UOL",
+      "tipo": "organizacao",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-95525",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "id": "ent-org-004-03",
+      "nome": "iG",
+      "tipo": "organizacao",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-95525",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "id": "ent-org-004-04",
+      "nome": "Torabit",
+      "tipo": "organizacao",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-95525",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "id": "ent-org-004-05",
+      "nome": "ESPM",
+      "tipo": "organizacao",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-95525",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "id": "ent-pessoa-004-01",
+      "nome": "Derek Black",
+      "tipo": "pessoa",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-95515",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1056-lidando-com-extremistas/"
+    },
+    {
+      "id": "ent-pessoa-004-02",
+      "nome": "Nelson Mandela",
+      "tipo": "pessoa",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-94871",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/"
+    },
+    {
+      "id": "ent-pessoa-004-03",
+      "nome": "Stevie Wonder",
+      "tipo": "pessoa",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-94871",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/"
+    },
+    {
+      "id": "ent-pessoa-004-04",
+      "nome": "Tracy Chapman",
+      "tipo": "pessoa",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-94871",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/"
+    }
+  ],
+  "fila_de_identidade": [
+    {
+      "id": "rss-lc-0af27692-cb22-42b9-814e-b4e30124067a",
+      "motivo": "conflito_aberto"
+    },
+    {
+      "id": "rss-lc-e9e49437-3d99-4a88-b975-b42b00d8d053",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-90e57d6f-16fd-4dfe-9265-b36400cf6078",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-4d58c566-a257-4660-a797-b35a016d0a8b",
+      "motivo": "sem_segmento_nominal"
+    },
+    {
+      "id": "rss-lc-f33c1080-2cc4-4c95-a651-b2d60101c136",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-bd5eb226-4d90-4c21-981c-b2cf0122b1ef",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-8b56b2f5-ea8f-429b-9b9a-b2c900e3fb4b",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-d00c55b3-eec2-4218-a302-b2c000e5bedc",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-f5e5adae-6114-4178-915f-b2bc00279873",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-ae477428-d3e4-4832-8f0d-b2ad00da024d",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-d627eac1-ca54-408b-9592-b2a50101d86a",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-88a3cc7a-c7b6-49d1-b0bc-b2a0000c25be",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-c52c28f3-bde9-4dfb-b969-b29701318800",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-10e0f06c-5fb4-4e4e-a1d0-b290016077cb",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-db08df4a-766e-446c-9d48-b2890161c0fc",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-5b4071b2-e252-46af-80db-b28300d6f41b",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-22b5eb25-12e1-418c-8e83-b2780108c96e",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-2cc0e2fe-49fc-487d-b120-b25b0106a588",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-ca6bed4d-5a7a-40d0-90b4-b1b800cd2c2a",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-1d2b422d-457f-4614-99a1-b14e016be2f6",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-bd2e88fc-6389-4f6e-84d7-b14700b094e1",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-32febe31-a8a2-4b33-99a4-b05e01518d78",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-76c35bfd-85b9-4795-b283-af7200d5c895",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-9d156882-42c4-4e50-bc39-ae3800cf60e0",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-1e79e387-8c4b-4991-84dc-ae22017941c7",
+      "motivo": "prefixo_nao_padronizado"
+    },
+    {
+      "id": "rss-lc-9ac32457-9282-45b1-9567-ae22015b51a0",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-84dd5a8b-0946-4b67-b2c3-ae22015477f3",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-6ca2fda4-d5c7-455f-9494-ad0d00ed6fdd",
+      "motivo": "prefixo_nao_padronizado"
+    },
+    {
+      "id": "rss-lc-519c4ce8-e1ce-46a9-9694-ac5a014771cb",
+      "motivo": "prefixo_nao_padronizado"
+    },
+    {
+      "id": "rss-lc-999cd103-ded6-4bd1-b2b0-abfe01096e90",
+      "motivo": "prefixo_nao_padronizado"
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/egczjf/Comunicado_L_derCast_Live_7wje7.mp3",
+      "motivo": "prefixo_nao_padronizado"
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/8bdvti/Lidercast_temporada_12.mp3",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/edia39/LiderCast_143_Doug_Alvoro_ado.m4a",
+      "motivo": "prefixo_nao_padronizado"
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/ye9s74/LiderCast_039_-_Ronny_Clayton.mp3",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/27szkh/LiderCast_016_-_Ozires_Silva_part_1.mp3",
+      "motivo": "segmento_ambiguo"
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/8ne4qg/LiderCast_022_-_Ricardo_Tomzick.mp3",
+      "motivo": "segmento_ambiguo"
+    }
+  ],
+  "regras": "Preservar organizações, autores, papéis, obras e referências culturais/musicais anteriores. Ausência de metadados impede promover papel ou fundir pessoas."
+}

@@ -1,0 +1,465 @@
+{
+  "data_coleta": "2026-11-30",
+  "fonte_produtos": "https://lucianopires.com.br/wp-json/wp/v2/product",
+  "fonte_palestras": "https://lucianopires.com.br/palestras/",
+  "produtos": [
+    {
+      "id": "wp-lp-produto-20295",
+      "id_original": 20295,
+      "titulo_original": "Kit 25 exemplares Meu Everest",
+      "url": "https://lucianopires.com.br/produto/kit-25-exemplares-meu-everest/",
+      "classe": "oferta_composta",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-20270",
+      "id_original": 20270,
+      "titulo_original": "LíderCast Business",
+      "url": "https://lucianopires.com.br/produto/lidercast-business/",
+      "classe": "outro_produto",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-20111",
+      "id_original": 20111,
+      "titulo_original": "Mastermind MLA 5.0",
+      "url": "https://lucianopires.com.br/produto/mla-5-0-copia/",
+      "classe": "outro_produto",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-18985",
+      "id_original": 18985,
+      "titulo_original": "Merdades e Ventiras – E-book",
+      "url": "https://lucianopires.com.br/produto/merdades-e-ventiras-e-book/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-18981",
+      "id_original": 18981,
+      "titulo_original": "Merdades e Ventiras – Capa Dura",
+      "url": "https://lucianopires.com.br/produto/merdades-e-ventiras-capa-dura/",
+      "classe": "outro_produto",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-18991",
+      "id_original": 18991,
+      "titulo_original": "Curso Merdades e Ventiras",
+      "url": "https://lucianopires.com.br/produto/combo-curso-merdades-e-ventiras/",
+      "classe": "outro_produto",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-17070",
+      "id_original": 17070,
+      "titulo_original": "Camisetas e Canecas",
+      "url": "https://lucianopires.com.br/produto/camisetas-e-canecas/",
+      "classe": "outro_produto",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-11412",
+      "id_original": 11412,
+      "titulo_original": "Combo Cafezinho – Livro + E-book",
+      "url": "https://lucianopires.com.br/produto/combo-cafezinho-livro-e-book/",
+      "classe": "oferta_composta",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1244",
+      "id_original": 1244,
+      "titulo_original": "E-book Cafezinho",
+      "url": "https://lucianopires.com.br/produto/e-book-cafezinho/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1428",
+      "id_original": 1428,
+      "titulo_original": "PAI – Plano de Ação Imediata",
+      "url": "https://lucianopires.com.br/produto/pai-plano-de-acao-imediata/",
+      "classe": "outro_produto",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1218",
+      "id_original": 1218,
+      "titulo_original": "Assinatura do Café Brasil Premium",
+      "url": "https://lucianopires.com.br/produto/assinatura-do-cafe-brasil-premium/",
+      "classe": "outro_produto",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1081",
+      "id_original": 1081,
+      "titulo_original": "E-book Meu Everest",
+      "url": "https://lucianopires.com.br/produto/meu-everest-ebook/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1049",
+      "id_original": 1049,
+      "titulo_original": "Livro Brasileiros Pocotó",
+      "url": "https://lucianopires.com.br/produto/livro-brasileiros-pocoto/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1085",
+      "id_original": 1085,
+      "titulo_original": "E-book Brasileiros Pocotó",
+      "url": "https://lucianopires.com.br/produto/e-book-brasileiros-pocoto/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1055",
+      "id_original": 1055,
+      "titulo_original": "Livro Diário de um líder",
+      "url": "https://lucianopires.com.br/produto/diario-de-um-lider/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1116",
+      "id_original": 1116,
+      "titulo_original": "E-book Leadership Diaries",
+      "url": "https://lucianopires.com.br/produto/e-book-leadership-diaries/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1088",
+      "id_original": 1088,
+      "titulo_original": "E-book Diário De Um Líder",
+      "url": "https://lucianopires.com.br/produto/e-book-o-diario-de-um-lider/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1076",
+      "id_original": 1076,
+      "titulo_original": "Podbook Diário De Um Líder",
+      "url": "https://lucianopires.com.br/produto/podbook-diario-de-um-lider/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1034",
+      "id_original": 1034,
+      "titulo_original": "E-book Me Engana Que Eu Gosto",
+      "url": "https://lucianopires.com.br/produto/e-book-me-engana-que-eu-gosto/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1075",
+      "id_original": 1075,
+      "titulo_original": "Podbook Me Engana Que Eu Gosto",
+      "url": "https://lucianopires.com.br/produto/podbook-me-engana-que-eu-gosto/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1140",
+      "id_original": 1140,
+      "titulo_original": "Combo Me Engana Que Eu Gosto",
+      "url": "https://lucianopires.com.br/produto/combo-me-engana-que-eu-gosto/",
+      "classe": "oferta_composta",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1097",
+      "id_original": 1097,
+      "titulo_original": "E-book NÓIS – Qui Invertemo As Coisa",
+      "url": "https://lucianopires.com.br/produto/e-book-nois-que-invertemo-as-coisa/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1087",
+      "id_original": 1087,
+      "titulo_original": "E-book Café Brasil 10 Anos",
+      "url": "https://lucianopires.com.br/produto/e-book-cafe-brasil-10-anos/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1077",
+      "id_original": 1077,
+      "titulo_original": "Podbook Café Brasil 10 anos",
+      "url": "https://lucianopires.com.br/produto/podbook-cafe-brasil-10-anos/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1110",
+      "id_original": 1110,
+      "titulo_original": "Combo Café Brasil – 10 Anos",
+      "url": "https://lucianopires.com.br/produto/combo-cafe-brasil-10-anos/",
+      "classe": "oferta_composta",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1125",
+      "id_original": 1125,
+      "titulo_original": "Livro Reflexões sobre o Podcast",
+      "url": "https://lucianopires.com.br/produto/reflexoes-sobre-o-podcast/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": []
+    },
+    {
+      "id": "wp-lp-produto-1042",
+      "id_original": 1042,
+      "titulo_original": "CD Brasil Hinos à Paisana",
+      "url": "https://lucianopires.com.br/produto/audio-brasil-hinos-a-paisana/",
+      "classe": "outro_produto",
+      "isbn_observados": []
+    }
+  ],
+  "palestras": [
+    {
+      "id": "palestra-vender-para-o-cerebro-2-0-o-que-a-neurociencia-revela-sobre-o-consumidor-moderno",
+      "titulo_original": "Vender para o Cérebro 2.0 – A neurociência do consumidor",
+      "url": "https://lucianopires.com.br/palestras/vender-para-o-cerebro-2-0-o-que-a-neurociencia-revela-sobre-o-consumidor-moderno/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Comunicação, marketing e vendas"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/vender-para-o-cerebro-2-0-o-que-a-neurociencia-revela-sobre-o-consumidor-moderno/?category=comunicacao"
+      ]
+    },
+    {
+      "id": "palestra-mallory-everest-sonho-e-tragedia",
+      "titulo_original": "Rumo ao Topo – O fator humano na era da IA",
+      "url": "https://lucianopires.com.br/palestras/mallory-everest-sonho-e-tragedia/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Liderança e Inovação"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/mallory-everest-sonho-e-tragedia/?category=lideranca-e-inovacao"
+      ]
+    },
+    {
+      "id": "palestra-temponomia-como-entender-e-usar-melhor-o-seu-tempo",
+      "titulo_original": "Echronomia – use melhor o seu tempo",
+      "url": "https://lucianopires.com.br/palestras/temponomia-como-entender-e-usar-melhor-o-seu-tempo/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Produtividade"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/temponomia-como-entender-e-usar-melhor-o-seu-tempo/?category=produtividade"
+      ]
+    },
+    {
+      "id": "palestra-assedio-moral-no-trabalho",
+      "titulo_original": "Assédio no Trabalho: eu disse NÃO!",
+      "url": "https://lucianopires.com.br/palestras/assedio-moral-no-trabalho/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Valores e Atitudes"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/assedio-moral-no-trabalho/?category=valores-e-atitudes"
+      ]
+    },
+    {
+      "id": "palestra-merdades-e-ventiras",
+      "titulo_original": "Inteligência acima da mídia",
+      "url": "https://lucianopires.com.br/palestras/merdades-e-ventiras/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Comunicação, marketing e vendas"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/merdades-e-ventiras/?category=comunicacao"
+      ]
+    },
+    {
+      "id": "palestra-planejamento-antifragil-2",
+      "titulo_original": "Planejamento Antifrágil",
+      "url": "https://lucianopires.com.br/palestras/planejamento-antifragil-2/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Produtividade"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/planejamento-antifragil-2/?category=produtividade"
+      ]
+    },
+    {
+      "id": "palestra-produtividade-antifragil",
+      "titulo_original": "Produtividade Antifrágil",
+      "url": "https://lucianopires.com.br/palestras/produtividade-antifragil/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Produtividade"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/produtividade-antifragil/?category=produtividade"
+      ]
+    },
+    {
+      "id": "palestra-quanto-voce-vale",
+      "titulo_original": "Quanto você vale? Uma visão sobre meritocracia",
+      "url": "https://lucianopires.com.br/palestras/quanto-voce-vale/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Produtividade"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/quanto-voce-vale/?category=produtividade"
+      ]
+    },
+    {
+      "id": "palestra-acontabilidade-360",
+      "titulo_original": "Acontabilidade 360",
+      "url": "https://lucianopires.com.br/palestras/acontabilidade-360/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Liderança e Inovação"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/acontabilidade-360/?category=lideranca-e-inovacao"
+      ]
+    },
+    {
+      "id": "palestra-formula-inovacao",
+      "titulo_original": "A Fórmula da Inovação",
+      "url": "https://lucianopires.com.br/palestras/a-formula-da-inovacao-2/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Liderança e Inovação"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/a-formula-da-inovacao-2/?category=lideranca-e-inovacao"
+      ]
+    },
+    {
+      "id": "palestra-a-formula-da-inovacao",
+      "titulo_original": "Comunicação em Tempos de Cólera",
+      "url": "https://lucianopires.com.br/palestras/a-formula-da-inovacao/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Comunicação, marketing e vendas"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/a-formula-da-inovacao/?category=comunicacao"
+      ]
+    },
+    {
+      "id": "palestra-gente-nutritiva-vendedor-nutritivo",
+      "titulo_original": "Gente Nutritiva/Vendedor Nutritivo",
+      "url": "https://lucianopires.com.br/palestras/gente-nutritiva-vendedor-nutritivo/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Valores e Atitudes"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/gente-nutritiva-vendedor-nutritivo/?category=valores-e-atitudes"
+      ]
+    },
+    {
+      "id": "palestra-geracao-t",
+      "titulo_original": "Geração T",
+      "url": "https://lucianopires.com.br/palestras/geracao-t/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Liderança e Inovação",
+        "Produtividade"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/geracao-t/?category=lideranca-e-inovacao",
+        "https://lucianopires.com.br/palestras/geracao-t/?category=produtividade"
+      ]
+    },
+    {
+      "id": "palestra-lideranca-servico-publico",
+      "titulo_original": "Liderança e Transformação no Serviço Público",
+      "url": "https://lucianopires.com.br/palestras/lideranca-e-transformacao-no-servico-publico/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Liderança e Inovação"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/lideranca-e-transformacao-no-servico-publico/?category=lideranca-e-inovacao"
+      ]
+    },
+    {
+      "id": "palestra-lideranca-em-tempos-velozes-e-furiosos",
+      "titulo_original": "Liderança em tempos velozes e furiosos",
+      "url": "https://lucianopires.com.br/palestras/lideranca-em-tempos-velozes-e-furiosos/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Liderança e Inovação"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/lideranca-em-tempos-velozes-e-furiosos/?category=lideranca-e-inovacao"
+      ]
+    },
+    {
+      "id": "palestra-lideranca-nutritiva",
+      "titulo_original": "Liderança Nutritiva",
+      "url": "https://lucianopires.com.br/palestras/lideranca-nutritiva/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Liderança e Inovação"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/lideranca-nutritiva/?category=lideranca-e-inovacao"
+      ]
+    },
+    {
+      "id": "palestra-o-meu-everest",
+      "titulo_original": "O Meu Everest – Como sair do sonho para a execução",
+      "url": "https://lucianopires.com.br/palestras/o-meu-everest/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Liderança e Inovação"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/o-meu-everest/?category=lideranca-e-inovacao"
+      ]
+    },
+    {
+      "id": "palestra-tudo-bem-se-me-convem",
+      "titulo_original": "Tudo bem, se me convém – Moral e Ética na prática",
+      "url": "https://lucianopires.com.br/palestras/tudo-bem-se-me-convem/",
+      "fonte": "https://lucianopires.com.br/palestras/",
+      "categorias_originais": [
+        "Valores e Atitudes"
+      ],
+      "urls_observadas": [
+        "https://lucianopires.com.br/palestras/tudo-bem-se-me-convem/?category=valores-e-atitudes"
+      ]
+    }
+  ],
+  "registros_bibliograficos": [
+    {
+      "id": "isbn-9788587537737",
+      "isbn13": "9788587537737",
+      "titulo_referenciado": "Brasileiros Pocotó",
+      "fonte": "https://www.travessa.com.br/brasileiros-pocoto-reflexoes-sobre-a-mediocridade-que-assola-o-brasil/artigo/adc5b317-4e9d-41b3-9cd3-4c9f5345782b",
+      "ano_informado": 2004,
+      "estado": "identificador_observado_em_catalogo_livreiro",
+      "edicao_confirmada": null,
+      "nota": "Há divergência de editora e edição nas referências bibliográficas. Não vinculado automaticamente ao produto da loja."
+    },
+    {
+      "id": "isbn-9788589821018",
+      "isbn13": "9788589821018",
+      "titulo_referenciado": "Brasileiros Pocotó",
+      "fonte": "https://www.travessa.com.br/brasileiros-pocoto-reflexao-sobre-a-mediocridade-que-assola-o-brasil/artigo/a9b7e4b5-c486-4332-84c7-3ea07ff8708b",
+      "ano_informado": 2003,
+      "estado": "identificador_observado_em_catalogo_livreiro",
+      "edicao_confirmada": null,
+      "nota": "Numeração da edição aguarda consulta ao registro editorial."
+    }
+  ]
+}

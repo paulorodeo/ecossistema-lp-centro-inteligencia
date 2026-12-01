@@ -1,0 +1,346 @@
+{
+  "competencias": [
+    {
+      "id": "comp-008-001",
+      "tipo": "competencia",
+      "rotulo": "Desenvolvimento de equipe",
+      "necessidade_id": "nec-001",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-002",
+      "tipo": "competencia",
+      "rotulo": "Expressão oral",
+      "necessidade_id": "nec-002",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-003",
+      "tipo": "competencia",
+      "rotulo": "Avaliação crítica de informação",
+      "necessidade_id": "nec-003",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-004",
+      "tipo": "competencia",
+      "rotulo": "Capacidade de execução",
+      "necessidade_id": "nec-004",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-005",
+      "tipo": "competencia",
+      "rotulo": "Reflexão sobre trajetória",
+      "necessidade_id": "nec-005",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-006",
+      "tipo": "competencia",
+      "rotulo": "Análise de escolhas empresariais",
+      "necessidade_id": "nec-006",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-007",
+      "tipo": "competencia",
+      "rotulo": "Adaptação sob adversidade",
+      "necessidade_id": "nec-007",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-008",
+      "tipo": "competencia",
+      "rotulo": "Avaliação de alternativas",
+      "necessidade_id": "nec-008",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-009",
+      "tipo": "competencia",
+      "rotulo": "Construção de repertório",
+      "necessidade_id": "nec-009",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-010",
+      "tipo": "competencia",
+      "rotulo": "Leitura de questões sociais",
+      "necessidade_id": "nec-010",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-011",
+      "tipo": "competencia",
+      "rotulo": "Planejamento de cenários",
+      "necessidade_id": "nec-011",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-012",
+      "tipo": "competencia",
+      "rotulo": "Formulação de feedback",
+      "necessidade_id": "nec-012",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-013",
+      "tipo": "competencia",
+      "rotulo": "Argumentação ética",
+      "necessidade_id": "nec-013",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-014",
+      "tipo": "competencia",
+      "rotulo": "Gestão do tempo",
+      "necessidade_id": "nec-014",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-015",
+      "tipo": "competencia",
+      "rotulo": "Adaptação a mudanças",
+      "necessidade_id": "nec-015",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-016",
+      "tipo": "competencia",
+      "rotulo": "Acompanhamento da educação familiar",
+      "necessidade_id": "nec-016",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "comp-008-017",
+      "tipo": "competencia",
+      "rotulo": "Reflexão sobre a própria conduta",
+      "necessidade_id": "nec-017",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    }
+  ],
+  "contextos": [
+    {
+      "id": "ctx-008-001",
+      "tipo": "contexto",
+      "rotulo": "Liderança no trabalho",
+      "necessidade_id": "nec-001",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-002",
+      "tipo": "contexto",
+      "rotulo": "Conversas e apresentações",
+      "necessidade_id": "nec-002",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-003",
+      "tipo": "contexto",
+      "rotulo": "Leitura de mídia",
+      "necessidade_id": "nec-003",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-004",
+      "tipo": "contexto",
+      "rotulo": "Projetos pessoais ou de trabalho",
+      "necessidade_id": "nec-004",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-005",
+      "tipo": "contexto",
+      "rotulo": "Transições pessoais ou profissionais",
+      "necessidade_id": "nec-005",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-006",
+      "tipo": "contexto",
+      "rotulo": "Empreendedorismo",
+      "necessidade_id": "nec-006",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-007",
+      "tipo": "contexto",
+      "rotulo": "Adversidades pessoais ou profissionais",
+      "necessidade_id": "nec-007",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-008",
+      "tipo": "contexto",
+      "rotulo": "Decisões pessoais ou de trabalho",
+      "necessidade_id": "nec-008",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-009",
+      "tipo": "contexto",
+      "rotulo": "Leitura e aprendizagem",
+      "necessidade_id": "nec-009",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-010",
+      "tipo": "contexto",
+      "rotulo": "Vida pública e cidadania",
+      "necessidade_id": "nec-010",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-011",
+      "tipo": "contexto",
+      "rotulo": "Planejamento profissional",
+      "necessidade_id": "nec-011",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-012",
+      "tipo": "contexto",
+      "rotulo": "Feedback e convivência",
+      "necessidade_id": "nec-012",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-013",
+      "tipo": "contexto",
+      "rotulo": "Decisões pessoais ou profissionais",
+      "necessidade_id": "nec-013",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-014",
+      "tipo": "contexto",
+      "rotulo": "Gestão da rotina",
+      "necessidade_id": "nec-014",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-015",
+      "tipo": "contexto",
+      "rotulo": "Mudanças pessoais ou no trabalho",
+      "necessidade_id": "nec-015",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-016",
+      "tipo": "contexto",
+      "rotulo": "Educação em família",
+      "necessidade_id": "nec-016",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "ctx-008-017",
+      "tipo": "contexto",
+      "rotulo": "Desenvolvimento pessoal",
+      "necessidade_id": "nec-017",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "bloco": 3,
+  "primeiro": "rss-cb-b0fc020a-d47b-4003-b53a-ac5a01331ea8",
+  "ultimo": "rss-cb-http://lucianopires.podbean.com/mf/feed/5b6pc9/LiderCast_054_Rodrigo_Dantas2_m4a.mp3",
+  "proximo": "rss-cb-http://lucianopires.podbean.com/mf/feed/5b86jc/Cafe_Brasil_068_-_O_outro_Brasil_q_vem_ai.mp3",
+  "processados": 500,
+  "classificados_semanticamente_verificados": 0,
+  "temas_candidatos": 336,
+  "catalogados_por_natureza": 0,
+  "tema_principal_candidato": 22,
+  "sem_evidencia_suficiente": 164,
+  "ambiguidades": 225,
+  "erros": 0,
+  "propostas_de_termos": 0,
+  "fingerprint": "4fa0a61fcdbd9863bd6291f138ea39f7fab0a9724a16041f48045eae17356267",
+  "sha256_jsonl": "f21a0de451f3fa490104497f63e2ae9079314f3f2795feafed395e95e7a2fdf8"
+}

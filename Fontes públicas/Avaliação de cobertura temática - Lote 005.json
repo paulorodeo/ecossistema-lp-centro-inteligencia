@@ -1,0 +1,299 @@
+{
+  "estratos_de_conteudo": {
+    "total": 263,
+    "particoes": {
+      "desenvolvimento": 216,
+      "reserva": 47
+    },
+    "formatos": {
+      "wordpress": 145,
+      "podcast": 90,
+      "livro": 10,
+      "palestra": 18
+    },
+    "feeds": {
+      "lc": 18,
+      "cz": 18,
+      "cl": 18,
+      "cm": 18,
+      "cb": 18
+    },
+    "categorias_wp": [
+      2,
+      10,
+      12,
+      17,
+      26,
+      31,
+      36,
+      293,
+      1793,
+      2499,
+      4948,
+      5054
+    ],
+    "assuntos_wp": [
+      5860,
+      5861,
+      5862,
+      5863,
+      5864,
+      5865,
+      5866
+    ],
+    "datas_wp": [
+      "1970-01-01",
+      "2026-11-26"
+    ],
+    "estados_semanticos": {
+      "provisoria": 110,
+      "sem_evidencia_suficiente": 106,
+      "reservada_nao_avaliada": 47
+    },
+    "sem_tema_principal_em_desenvolvimento": 178,
+    "descricoes_publicas_consultadas": 192,
+    "falhas_descricao": {},
+    "datas_wp_sem_data_tecnica": [
+      "2006-10-31",
+      "2026-11-26"
+    ],
+    "qualidade": {
+      "nivel_evidencia": {
+        "descricao": 192,
+        "metadados_editoriais": 114,
+        "titulo": 216,
+        "texto_integral": 5
+      },
+      "registros_multitematicos": 57,
+      "tema_principal_candidato_inferido": 38,
+      "registros_ambiguos_selecionados": 33
+    }
+  },
+  "universos_testados": [
+    {
+      "universo": "Liderança, Gestão e Carreira",
+      "ids_de_cobertura": [
+        "macro-001"
+      ],
+      "termos_posicionados": 13,
+      "registros_piloto_com_sinal": 33,
+      "validacao": "candidato"
+    },
+    {
+      "universo": "Comportamento e Desenvolvimento Humano",
+      "ids_de_cobertura": [
+        "macro-comportamento"
+      ],
+      "termos_posicionados": 24,
+      "registros_piloto_com_sinal": 15,
+      "validacao": "candidato"
+    },
+    {
+      "universo": "Filosofia, Ética e Pensamento Crítico",
+      "ids_de_cobertura": [
+        "macro-003"
+      ],
+      "termos_posicionados": 11,
+      "registros_piloto_com_sinal": 10,
+      "validacao": "candidato"
+    },
+    {
+      "universo": "Política, Cidadania e Sociedade",
+      "ids_de_cobertura": [
+        "macro-politica",
+        "termo-wp-869"
+      ],
+      "termos_posicionados": 15,
+      "registros_piloto_com_sinal": 21,
+      "validacao": "candidato"
+    },
+    {
+      "universo": "Educação e Aprendizagem",
+      "ids_de_cobertura": [
+        "macro-005"
+      ],
+      "termos_posicionados": 7,
+      "registros_piloto_com_sinal": 9,
+      "validacao": "candidato"
+    },
+    {
+      "universo": "Cultura, Arte e Identidade",
+      "ids_de_cobertura": [
+        "macro-cultura"
+      ],
+      "termos_posicionados": 7,
+      "registros_piloto_com_sinal": 10,
+      "validacao": "candidato"
+    },
+    {
+      "universo": "Empreendedorismo e Economia",
+      "ids_de_cobertura": [
+        "macro-006",
+        "macro-economia"
+      ],
+      "termos_posicionados": 15,
+      "registros_piloto_com_sinal": 21,
+      "validacao": "candidato"
+    },
+    {
+      "universo": "Comunicação, Imprensa e Mídia",
+      "ids_de_cobertura": [
+        "macro-midias"
+      ],
+      "termos_posicionados": 11,
+      "registros_piloto_com_sinal": 19,
+      "validacao": "candidato"
+    },
+    {
+      "universo": "Tecnologia e Transformação",
+      "ids_de_cobertura": [
+        "macro-007"
+      ],
+      "termos_posicionados": 5,
+      "registros_piloto_com_sinal": 22,
+      "validacao": "candidato"
+    }
+  ],
+  "frequencia_e_centralidade": [
+    {
+      "rotulo": "Liderança Nutritiva",
+      "tag_id": 6011,
+      "frequencia_tag_original": 5,
+      "frequencia_lexical_titulos_fora_reserva": 1,
+      "frequencia_lexical_texto_integral": null,
+      "frequencia_semantica_no_acervo": null,
+      "centralidade_qualitativa": "Atribuição declarada e título de palestra",
+      "amostras_lexicais": [
+        "wp-cb-18312"
+      ],
+      "distribuicao_lexical": [
+        {
+          "programa": "programa_nao_identificado",
+          "ano": "2013",
+          "ocorrencias": 1
+        }
+      ]
+    },
+    {
+      "rotulo": "Gente Nutritiva",
+      "tag_id": 104,
+      "frequencia_tag_original": 3,
+      "frequencia_lexical_titulos_fora_reserva": 1,
+      "frequencia_lexical_texto_integral": null,
+      "frequencia_semantica_no_acervo": null,
+      "centralidade_qualitativa": "Expressão reiterada e título de palestra",
+      "amostras_lexicais": [
+        "wp-cb-22354"
+      ],
+      "distribuicao_lexical": [
+        {
+          "programa": "Café Brasil",
+          "ano": "2006",
+          "ocorrencias": 1
+        }
+      ]
+    },
+    {
+      "rotulo": "Planejamento Antifrágil",
+      "tag_id": 5050,
+      "frequencia_tag_original": 2,
+      "frequencia_lexical_titulos_fora_reserva": 3,
+      "frequencia_lexical_texto_integral": null,
+      "frequencia_semantica_no_acervo": null,
+      "centralidade_qualitativa": "Abordagem apresentada em palestra; elementos do método em revisão",
+      "amostras_lexicais": [
+        "wp-cb-81486",
+        "wp-cb-83777",
+        "wp-cb-88468"
+      ],
+      "distribuicao_lexical": [
+        {
+          "programa": "programa_nao_identificado",
+          "ano": "2021",
+          "ocorrencias": 1
+        },
+        {
+          "programa": "programa_nao_identificado",
+          "ano": "2022",
+          "ocorrencias": 1
+        },
+        {
+          "programa": "programa_nao_identificado",
+          "ano": "2023",
+          "ocorrencias": 1
+        }
+      ]
+    },
+    {
+      "rotulo": "Antifragilidade",
+      "tag_id": 5056,
+      "frequencia_tag_original": 3,
+      "frequencia_lexical_titulos_fora_reserva": 0,
+      "frequencia_lexical_texto_integral": null,
+      "frequencia_semantica_no_acervo": null,
+      "centralidade_qualitativa": "Ideia de terceiro comentada em episódio",
+      "amostras_lexicais": [],
+      "distribuicao_lexical": []
+    },
+    {
+      "rotulo": "Acabativa",
+      "tag_id": 402,
+      "frequencia_tag_original": 12,
+      "frequencia_lexical_titulos_fora_reserva": 5,
+      "frequencia_lexical_texto_integral": null,
+      "frequencia_semantica_no_acervo": null,
+      "centralidade_qualitativa": "O termo é usado e atribuído a Kanitz",
+      "amostras_lexicais": [
+        "wp-cb-17862",
+        "wp-cb-17865",
+        "wp-cb-22312",
+        "wp-cb-22807",
+        "wp-cb-34514"
+      ],
+      "distribuicao_lexical": [
+        {
+          "programa": "Café Brasil",
+          "ano": "2011",
+          "ocorrencias": 1
+        },
+        {
+          "programa": "programa_nao_identificado",
+          "ano": "2010",
+          "ocorrencias": 1
+        },
+        {
+          "programa": "programa_nao_identificado",
+          "ano": "2011",
+          "ocorrencias": 1
+        },
+        {
+          "programa": "programa_nao_identificado",
+          "ano": "2012",
+          "ocorrencias": 1
+        },
+        {
+          "programa": "programa_nao_identificado",
+          "ano": "2016",
+          "ocorrencias": 1
+        }
+      ]
+    },
+    {
+      "rotulo": "Fitness Intelectual",
+      "tag_id": 2842,
+      "frequencia_tag_original": 2,
+      "frequencia_lexical_titulos_fora_reserva": 0,
+      "frequencia_lexical_texto_integral": null,
+      "frequencia_semantica_no_acervo": null,
+      "centralidade_qualitativa": "Expressão candidata; centralidade não avaliada",
+      "amostras_lexicais": [],
+      "distribuicao_lexical": []
+    }
+  ],
+  "limites": [
+    "Frequência por tag, incidência lexical em títulos e importância intelectual são métricas diferentes.",
+    "Ocorrências não estimam frequência semântica. A amostra é intencional, não estatisticamente representativa.",
+    "Termos herdados e a reserva continuam sem avaliação humana neste lote. Não há estimativa de precisão ou de estabilidade longitudinal.",
+    "A representação de identidade cultural é parcial; conferir fontes adicionais antes de ampliar a hierarquia."
+  ]
+}

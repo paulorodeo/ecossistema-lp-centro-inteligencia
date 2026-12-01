@@ -1,0 +1,1247 @@
+{
+  "tipos": {
+    "aborda_necessidade": "Tema e recorte explicitamente pertinentes à intenção.",
+    "contextualiza_problema": "Situa uma dificuldade ou situação relacionada.",
+    "introduz_conceito": "Apresenta o conceito de forma introdutória.",
+    "explica_conceito": "Contém uma explicação localizada do conceito.",
+    "exemplifica_conceito": "Documenta um exemplo do conceito.",
+    "apresenta_metodologia": "Anuncia ou documenta a apresentação de uma metodologia.",
+    "propoe_reflexao": "Abre uma questão ou uma perspectiva para reflexão.",
+    "contribui_para_objetivo": "Contribuição específica ao objetivo sustentada por evidência.",
+    "pode_desenvolver_competencia": "Possível desenvolvimento de uma habilidade com evidência específica.",
+    "aplicacao_candidata": "Tipo existente do grafo, equivalente a possui_aplicacao_candidata.",
+    "referencia_obra": "Referência explícita a outra obra.",
+    "complementa_conteudo": "Complementaridade com outro conteúdo, sujeita a evidência."
+  },
+  "registros": {
+    "vinc-008-395d0af12e1daec12949-ev": {
+      "id": "vinc-008-395d0af12e1daec12949-ev",
+      "vinculo_id": "vinc-008-395d0af12e1daec12949",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "palestra-lideranca-nutritiva",
+          "valor": "Liderança Nutritiva",
+          "url": "https://lucianopires.com.br/palestras/lideranca-nutritiva/",
+          "localizador": "Título no inventário"
+        },
+        {
+          "nivel": "E2",
+          "tipo": "piloto_preservado",
+          "registro_id": "palestra-lideranca-nutritiva",
+          "valor": {
+            "url": "https://lucianopires.com.br/palestras/lideranca-nutritiva/",
+            "resumo": "Título e listagem oficial sustentam o termo como candidato."
+          },
+          "url": "https://lucianopires.com.br/palestras/lideranca-nutritiva/",
+          "artefato": "Mapa de necessidades - Lote 004.json"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "palestra-lideranca-nutritiva",
+          "url": "https://lucianopires.com.br/palestras/lideranca-nutritiva/",
+          "origem": [
+            "titulo"
+          ],
+          "tag_ids_originais": []
+        }
+      ],
+      "justificativa_editorial": "A ficha nomeia um modelo de liderança ligado ao desenvolvimento de pessoas.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-e08a3d6837934dc1d473-ev": {
+      "id": "vinc-008-e08a3d6837934dc1d473-ev",
+      "vinculo_id": "vinc-008-e08a3d6837934dc1d473",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-18312",
+          "valor": "Liderança nutritiva",
+          "url": "https://portal.lucianopires.com.br/lideranca-nutritiva/",
+          "localizador": "Título no inventário"
+        },
+        {
+          "nivel": "E4",
+          "tipo": "localizador_documental",
+          "registro_id": "wp-cb-18312",
+          "url": "https://portal.lucianopires.com.br/lideranca-nutritiva/",
+          "data": "2013-02-21",
+          "localizador": "Fim da publicação, com assinatura de Luciano Pires e anúncio do projeto.",
+          "fase": "recorte_publico",
+          "conceito_id": "conceito-001",
+          "artefato": "Registro de conceitos e formulações - Lote 006.json",
+          "parafrase_documentada": null
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "wp-cb-18312",
+          "url": "https://portal.lucianopires.com.br/lideranca-nutritiva/",
+          "origem": [
+            "titulo"
+          ],
+          "tag_ids_originais": []
+        }
+      ],
+      "justificativa_editorial": "A publicação anuncia o projeto de Liderança Nutritiva e oferece uma entrada para o modelo.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-55cee9c45aef47bbd288-ev": {
+      "id": "vinc-008-55cee9c45aef47bbd288-ev",
+      "vinculo_id": "vinc-008-55cee9c45aef47bbd288",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-94871",
+          "valor": "Isca Intelectual – Sobre preparo e oportunidade",
+          "url": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/",
+          "localizador": "Título no inventário"
+        },
+        {
+          "nivel": "E4",
+          "tipo": "localizador_documental",
+          "registro_id": "wp-cb-94871",
+          "url": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/",
+          "data": "2026-06-14",
+          "localizador": "Parágrafo que começa com Liderança Nutritiva e contém a declaração de criação.",
+          "fase": "recorte_publico",
+          "conceito_id": "conceito-001",
+          "artefato": "Registro de conceitos e formulações - Lote 006.json",
+          "parafrase_documentada": "A liderança nutritiva, nessa formulação, inspira e impulsiona outras pessoas a realizar, além de conduzi-las."
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "wp-cb-94871",
+          "url": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/",
+          "origem": [
+            "metadados_editoriais"
+          ],
+          "tag_ids_originais": [
+            6011
+          ]
+        }
+      ],
+      "justificativa_editorial": "A passagem documentada relaciona liderança a inspirar e impulsionar outras pessoas a realizar.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-1a8168c5cf84406c5363-ev": {
+      "id": "vinc-008-1a8168c5cf84406c5363-ev",
+      "vinculo_id": "vinc-008-1a8168c5cf84406c5363",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "palestra-lideranca-servico-publico",
+          "valor": "Liderança e Transformação no Serviço Público",
+          "url": "https://lucianopires.com.br/palestras/lideranca-e-transformacao-no-servico-publico/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "palestra-lideranca-servico-publico",
+          "url": "https://lucianopires.com.br/palestras/lideranca-e-transformacao-no-servico-publico/",
+          "origem": [
+            "categoria_oficial_da_palestra",
+            "titulo"
+          ],
+          "tag_ids_originais": []
+        },
+        {
+          "nivel": "E2",
+          "metodo": "interpretacao_contextual_do_agente",
+          "registro_id": "palestra-lideranca-servico-publico",
+          "url": "https://lucianopires.com.br/palestras/lideranca-e-transformacao-no-servico-publico/",
+          "justificativa": "O cartão situa a liderança no setor público. A palavra transformação não basta para inferir tecnologia."
+        }
+      ],
+      "justificativa_editorial": "A ficha situa a liderança no contexto institucional do serviço público.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-9a32a1fccd7284567554-ev": {
+      "id": "vinc-008-9a32a1fccd7284567554-ev",
+      "vinculo_id": "vinc-008-9a32a1fccd7284567554",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "palestra-a-formula-da-inovacao",
+          "valor": "Comunicação em Tempos de Cólera",
+          "url": "https://lucianopires.com.br/palestras/a-formula-da-inovacao/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E2",
+          "metodo": "interpretacao_contextual_do_agente",
+          "registro_id": "palestra-a-formula-da-inovacao",
+          "url": "https://lucianopires.com.br/palestras/a-formula-da-inovacao/",
+          "justificativa": "O título do cartão é Comunicação em Tempos de Cólera e a categoria é Comunicação, marketing e vendas. O slug é divergente."
+        }
+      ],
+      "justificativa_editorial": "A ficha situa a comunicação em um contexto de tensão e oferece uma entrada para pensar como se expressar.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-ab6f87a2d0e3ba24a895-ev": {
+      "id": "vinc-008-ab6f87a2d0e3ba24a895-ev",
+      "vinculo_id": "vinc-008-ab6f87a2d0e3ba24a895",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "rss-cb-8813fcae-1a2f-47e0-9e4b-b42000d9e4aa",
+          "valor": "LíderCast 407 - Samer Agi - A arte da oratória",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-407-samer-agi-a-arte-da-orat-ria",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            90
+          ],
+          "registro_id": "wp-cb-93473",
+          "url": "https://portal.lucianopires.com.br/lidercast-407-samer-agi-a-arte-da-oratoria/"
+        }
+      ],
+      "justificativa_editorial": "A entrevista anuncia a arte da oratória e situa a expressão de ideias no contexto da fala.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-c49b7c3d60b366854b26-ev": {
+      "id": "vinc-008-c49b7c3d60b366854b26-ev",
+      "vinculo_id": "vinc-008-c49b7c3d60b366854b26",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-89864",
+          "valor": "Café Brasil 939 – Pensamento Crítico",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-939-pensamento-critico/",
+          "localizador": "Título no inventário"
+        },
+        {
+          "nivel": "E2",
+          "tipo": "piloto_preservado",
+          "registro_id": "wp-cb-89864",
+          "valor": {
+            "url": "https://portal.lucianopires.com.br/cafe-brasil-939-pensamento-critico/",
+            "resumo": "Título explicita pensamento crítico. A associação com decisão é candidata pela tag."
+          },
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-939-pensamento-critico/",
+          "artefato": "Mapa de necessidades - Lote 004.json"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "rss-cb-3fed0a74-fea5-4f6a-8fa8-b1cb0112e82f",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-939-pensamento-cr-tico"
+        },
+        {
+          "nivel": "E3",
+          "metodo": "sinal_lexical_na_descricao",
+          "ocorrencias_limitadas": 3,
+          "registro_id": "rss-cb-3fed0a74-fea5-4f6a-8fa8-b1cb0112e82f",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-939-pensamento-cr-tico",
+          "campo": "RSS description"
+        },
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "wp-cb-89864",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-939-pensamento-critico/",
+          "origem": [
+            "descricao",
+            "metadados_editoriais",
+            "titulo"
+          ],
+          "tag_ids_originais": [
+            706
+          ]
+        }
+      ],
+      "justificativa_editorial": "O título explicita pensamento crítico e o piloto documenta o recorte de avaliação de alegações na pós-verdade.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-e20c14c9a99e70feca3d-ev": {
+      "id": "vinc-008-e20c14c9a99e70feca3d-ev",
+      "vinculo_id": "vinc-008-e20c14c9a99e70feca3d",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-17862",
+          "valor": "Acabativa: Fazer Acontecer",
+          "url": "https://portal.lucianopires.com.br/acabativa-fazer-acontecer/",
+          "localizador": "Título no inventário"
+        },
+        {
+          "nivel": "E4",
+          "tipo": "localizador_documental",
+          "registro_id": "wp-cb-17862",
+          "url": "https://portal.lucianopires.com.br/acabativa-fazer-acontecer/",
+          "data": "2010-12-23",
+          "localizador": "Trecho que credita o encontro da palavra em texto de Stephen Kanitz.",
+          "fase": "recorte_publico",
+          "conceito_id": "termo-wp-402",
+          "artefato": "Registro de conceitos e formulações - Lote 006.json",
+          "parafrase_documentada": null
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "wp-cb-17862",
+          "url": "https://portal.lucianopires.com.br/acabativa-fazer-acontecer/",
+          "origem": [
+            "titulo"
+          ],
+          "tag_ids_originais": []
+        }
+      ],
+      "justificativa_editorial": "O texto liga Acabativa ao fazer acontecer e credita Stephen Kanitz como fonte da expressão.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-2b22a178e33e15d3b076-ev": {
+      "id": "vinc-008-2b22a178e33e15d3b076-ev",
+      "vinculo_id": "vinc-008-2b22a178e33e15d3b076",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-34514",
+          "valor": "Iniciativa, hesitação e acabativa",
+          "url": "https://portal.lucianopires.com.br/iniciativa-hesitacao-e-acabativa/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "wp-cb-34514",
+          "url": "https://portal.lucianopires.com.br/iniciativa-hesitacao-e-acabativa/"
+        },
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            402
+          ],
+          "registro_id": "wp-cb-34514",
+          "url": "https://portal.lucianopires.com.br/iniciativa-hesitacao-e-acabativa/"
+        }
+      ],
+      "justificativa_editorial": "O título põe iniciativa e hesitação em relação com acabativa e oferece um eixo para refletir sobre execução.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-8284e4b47dc1b5af8908-ev": {
+      "id": "vinc-008-8284e4b47dc1b5af8908-ev",
+      "vinculo_id": "vinc-008-8284e4b47dc1b5af8908",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-92485",
+          "valor": "Transição de carreira não é evento. É processo",
+          "url": "https://portal.lucianopires.com.br/transicao-de-carreira-nao-e-evento-e-processo/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "wp-cb-92485",
+          "url": "https://portal.lucianopires.com.br/transicao-de-carreira-nao-e-evento-e-processo/"
+        },
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            856
+          ],
+          "registro_id": "wp-cb-92485",
+          "url": "https://portal.lucianopires.com.br/transicao-de-carreira-nao-e-evento-e-processo/"
+        },
+        {
+          "nivel": "E3",
+          "metodo": "sinal_lexical_na_descricao",
+          "ocorrencias_limitadas": 3,
+          "registro_id": "wp-cb-92485",
+          "url": "https://portal.lucianopires.com.br/transicao-de-carreira-nao-e-evento-e-processo/",
+          "campo": "excerpt.rendered"
+        }
+      ],
+      "justificativa_editorial": "O título propõe pensar a transição profissional como processo e situa a reflexão em uma mudança de trajetória.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-4725f27ec9f05f9c66a4-ev": {
+      "id": "vinc-008-4725f27ec9f05f9c66a4-ev",
+      "vinculo_id": "vinc-008-4725f27ec9f05f9c66a4",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-23105",
+          "valor": "O propósito",
+          "url": "https://portal.lucianopires.com.br/o-proposito/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "wp-cb-23105",
+          "url": "https://portal.lucianopires.com.br/o-proposito/"
+        }
+      ],
+      "justificativa_editorial": "A publicação oferece uma entrada para a dimensão do propósito na reflexão sobre a trajetória.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-d49eb1e5b20012df664e-ev": {
+      "id": "vinc-008-d49eb1e5b20012df664e-ev",
+      "vinculo_id": "vinc-008-d49eb1e5b20012df664e",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-25938",
+          "valor": "Mitos do Empreendedorismo",
+          "url": "https://portal.lucianopires.com.br/mitos-do-empreendedorismo/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "wp-cb-25938",
+          "url": "https://portal.lucianopires.com.br/mitos-do-empreendedorismo/"
+        },
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            38
+          ],
+          "registro_id": "wp-cb-25938",
+          "url": "https://portal.lucianopires.com.br/mitos-do-empreendedorismo/"
+        }
+      ],
+      "justificativa_editorial": "O título convida a examinar expectativas sobre empreender antes de tomar decisões de negócio.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-790dbd5aa8314b3d3ea8-ev": {
+      "id": "vinc-008-790dbd5aa8314b3d3ea8-ev",
+      "vinculo_id": "vinc-008-790dbd5aa8314b3d3ea8",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "rss-cb-a78519da-2a19-4216-9550-b2e200ff527a",
+          "valor": "LíderCast 369 - Juliana Brito - Empreendedorismo no mundo gamer",
+          "url": "https://omny.fm/shows/cafe-brasil/lidercast-369-juliana-brito-empreendedorismo-no-mundo-gamer",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "rss-cb-a78519da-2a19-4216-9550-b2e200ff527a",
+          "url": "https://omny.fm/shows/cafe-brasil/lidercast-369-juliana-brito-empreendedorismo-no-mundo-gamer"
+        },
+        {
+          "nivel": "E3",
+          "metodo": "sinal_lexical_na_descricao",
+          "ocorrencias_limitadas": 4,
+          "registro_id": "rss-cb-a78519da-2a19-4216-9550-b2e200ff527a",
+          "url": "https://omny.fm/shows/cafe-brasil/lidercast-369-juliana-brito-empreendedorismo-no-mundo-gamer",
+          "campo": "RSS description"
+        },
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "rss-lc-a78519da-2a19-4216-9550-b2e200ff527a",
+          "url": "https://omny.fm/shows/cafe-brasil/lidercast-369-juliana-brito-empreendedorismo-no-mundo-gamer"
+        },
+        {
+          "nivel": "E3",
+          "metodo": "sinal_lexical_na_descricao",
+          "ocorrencias_limitadas": 4,
+          "registro_id": "rss-lc-a78519da-2a19-4216-9550-b2e200ff527a",
+          "url": "https://omny.fm/shows/cafe-brasil/lidercast-369-juliana-brito-empreendedorismo-no-mundo-gamer",
+          "campo": "RSS description"
+        },
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "wp-cb-92053",
+          "url": "https://portal.lucianopires.com.br/lidercast-369-juliana-brito-empreendedorismo-no-mundo-gamer/"
+        },
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            38
+          ],
+          "registro_id": "wp-cb-92053",
+          "url": "https://portal.lucianopires.com.br/lidercast-369-juliana-brito-empreendedorismo-no-mundo-gamer/"
+        },
+        {
+          "nivel": "E3",
+          "metodo": "sinal_lexical_na_descricao",
+          "ocorrencias_limitadas": 2,
+          "registro_id": "wp-cb-92053",
+          "url": "https://portal.lucianopires.com.br/lidercast-369-juliana-brito-empreendedorismo-no-mundo-gamer/",
+          "campo": "excerpt.rendered"
+        }
+      ],
+      "justificativa_editorial": "A entrevista situa o empreendedorismo em um setor específico e amplia o repertório de contextos empresariais.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-a9288229e5968e1c169e-ev": {
+      "id": "vinc-008-a9288229e5968e1c169e-ev",
+      "vinculo_id": "vinc-008-a9288229e5968e1c169e",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-25585",
+          "valor": "Empreender é realmente um caminho válido?",
+          "url": "https://portal.lucianopires.com.br/empreender-e-realmente-um-caminho-valido/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            38
+          ],
+          "registro_id": "wp-cb-25585",
+          "url": "https://portal.lucianopires.com.br/empreender-e-realmente-um-caminho-valido/"
+        }
+      ],
+      "justificativa_editorial": "O título formula a pergunta sobre a validade do caminho empreendedor e delimita uma reflexão de escolha profissional.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-311a06fc33f51505ba69-ev": {
+      "id": "vinc-008-311a06fc33f51505ba69-ev",
+      "vinculo_id": "vinc-008-311a06fc33f51505ba69",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-39928",
+          "valor": "Resiliência",
+          "url": "https://portal.lucianopires.com.br/resiliencia/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "wp-cb-39928",
+          "url": "https://portal.lucianopires.com.br/resiliencia/"
+        },
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            805
+          ],
+          "registro_id": "wp-cb-39928",
+          "url": "https://portal.lucianopires.com.br/resiliencia/"
+        }
+      ],
+      "justificativa_editorial": "A publicação nomeia a resiliência e oferece um ponto de partida para investigar respostas à adversidade.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-de0522c6dda77f48d542-ev": {
+      "id": "vinc-008-de0522c6dda77f48d542-ev",
+      "vinculo_id": "vinc-008-de0522c6dda77f48d542",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-71964",
+          "valor": "Café Brasil 671 – Antifrágil",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-671-antifragil/",
+          "localizador": "Título no inventário"
+        },
+        {
+          "nivel": "E4",
+          "tipo": "localizador_documental",
+          "registro_id": "wp-cb-71964",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-671-antifragil/",
+          "data": "2019-06-26",
+          "localizador": "Trecho que identifica o livro Antifrágil e seu autor.",
+          "fase": "recorte_publico",
+          "conceito_id": "tema-003",
+          "artefato": "Registro de conceitos e formulações - Lote 006.json",
+          "parafrase_documentada": null
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "rss-cb-http://lucianopires.podbean.com/mf/feed/5dbm5j/Cafe_Brasil_671_-_Antifragil.m4a",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-671-antifr-gil"
+        },
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "wp-cb-71964",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-671-antifragil/",
+          "origem": [
+            "metadados_editoriais"
+          ],
+          "tag_ids_originais": [
+            4063
+          ]
+        }
+      ],
+      "justificativa_editorial": "O episódio documenta uma referência ao livro de Taleb e oferece um ângulo conceitual para pensar respostas à adversidade.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-cf32de5dc0efda238ed3-ev": {
+      "id": "vinc-008-cf32de5dc0efda238ed3-ev",
+      "vinculo_id": "vinc-008-cf32de5dc0efda238ed3",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-95460",
+          "valor": "LiderCast 435 – Ricardo Voltan – Organização, estruturação e decisão",
+          "url": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+          "localizador": "Título no inventário"
+        },
+        {
+          "nivel": "E2",
+          "tipo": "piloto_preservado",
+          "registro_id": "wp-cb-95460",
+          "valor": {
+            "url": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+            "resumo": "Título indica decisão e organização; descrição indica complexidade de crescimento empresarial."
+          },
+          "url": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+          "artefato": "Mapa de necessidades - Lote 004.json"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "wp-cb-95460",
+          "url": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+          "origem": [
+            "revisao_previa_lote_004"
+          ],
+          "tag_ids_originais": []
+        }
+      ],
+      "justificativa_editorial": "O título e a descrição registrados no piloto situam a decisão na organização de uma empresa em crescimento.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-7b119139db733eb364b1-ev": {
+      "id": "vinc-008-7b119139db733eb364b1-ev",
+      "vinculo_id": "vinc-008-7b119139db733eb364b1",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-86280",
+          "valor": "Leitura e repertório",
+          "url": "https://portal.lucianopires.com.br/leitura-e-repertorio/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "wp-cb-86280",
+          "url": "https://portal.lucianopires.com.br/leitura-e-repertorio/"
+        },
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            3171
+          ],
+          "registro_id": "wp-cb-86280",
+          "url": "https://portal.lucianopires.com.br/leitura-e-repertorio/"
+        }
+      ],
+      "justificativa_editorial": "O título explicita leitura como via de construção de repertório.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-8df9a97a88da7b8232a6-ev": {
+      "id": "vinc-008-8df9a97a88da7b8232a6-ev",
+      "vinculo_id": "vinc-008-8df9a97a88da7b8232a6",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-90240",
+          "valor": "Café Com Leite 88 – Democracia e República",
+          "url": "https://portal.lucianopires.com.br/cafe-com-leite-88-democracia-e-republica/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "wp-cb-90240",
+          "url": "https://portal.lucianopires.com.br/cafe-com-leite-88-democracia-e-republica/"
+        },
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            816
+          ],
+          "registro_id": "wp-cb-90240",
+          "url": "https://portal.lucianopires.com.br/cafe-com-leite-88-democracia-e-republica/"
+        }
+      ],
+      "justificativa_editorial": "O título reúne dois conceitos institucionais para explorar a organização da vida pública.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-19f1c44ebdba59479c72-ev": {
+      "id": "vinc-008-19f1c44ebdba59479c72-ev",
+      "vinculo_id": "vinc-008-19f1c44ebdba59479c72",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-83546",
+          "valor": "Café Com Leite 4 – Voto e Democracia",
+          "url": "https://portal.lucianopires.com.br/cafe-com-leite-4-voto-e-democracia/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "wp-cb-83546",
+          "url": "https://portal.lucianopires.com.br/cafe-com-leite-4-voto-e-democracia/",
+          "origem": [
+            "metadados_editoriais",
+            "titulo"
+          ],
+          "tag_ids_originais": [
+            816
+          ]
+        }
+      ],
+      "justificativa_editorial": "O título situa democracia no contexto da participação pelo voto.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-4d058c0039edfdce78bd-ev": {
+      "id": "vinc-008-4d058c0039edfdce78bd-ev",
+      "vinculo_id": "vinc-008-4d058c0039edfdce78bd",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "rss-cb-0fa31820-9cf5-4aa3-a1eb-b0a100e31733",
+          "valor": "Café Brasil 897 - A economia prateada",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-897-a-economia-prateada",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "rss-cb-0fa31820-9cf5-4aa3-a1eb-b0a100e31733",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-897-a-economia-prateada"
+        },
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "wp-cb-88182",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-897-a-economia-prateada/"
+        },
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            179
+          ],
+          "registro_id": "wp-cb-88182",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-897-a-economia-prateada/"
+        }
+      ],
+      "justificativa_editorial": "O episódio oferece um recorte identificado da economia para explorar um fenômeno social específico.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-ab3dcf01e82ea9f7e7c4-ev": {
+      "id": "vinc-008-ab3dcf01e82ea9f7e7c4-ev",
+      "vinculo_id": "vinc-008-ab3dcf01e82ea9f7e7c4",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-88468",
+          "valor": "Planejamento Antifrágil – Como acertar em cenários de grande incerteza.",
+          "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+          "localizador": "Título no inventário"
+        },
+        {
+          "nivel": "E2",
+          "tipo": "piloto_preservado",
+          "registro_id": "wp-cb-88468",
+          "valor": {
+            "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+            "resumo": "A descrição da palestra associa planejamento à incerteza."
+          },
+          "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+          "artefato": "Mapa de necessidades - Lote 004.json"
+        },
+        {
+          "nivel": "E3",
+          "tipo": "localizador_documental",
+          "registro_id": "wp-cb-88468",
+          "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+          "data": "2023-12-07",
+          "localizador": "Apresentação da abordagem para aumentar as chances de acerto na incerteza.",
+          "fase": "recorte_publico",
+          "conceito_id": "metodo-001",
+          "artefato": "Registro de conceitos e formulações - Lote 006.json",
+          "parafrase_documentada": null
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "wp-cb-88468",
+          "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+          "origem": [
+            "descricao",
+            "titulo"
+          ],
+          "tag_ids_originais": []
+        }
+      ],
+      "justificativa_editorial": "A apresentação documenta a finalidade de planejar em cenários de grande incerteza.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-995c43f3c7d0ed47c592-ev": {
+      "id": "vinc-008-995c43f3c7d0ed47c592-ev",
+      "vinculo_id": "vinc-008-995c43f3c7d0ed47c592",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "palestra-planejamento-antifragil-2",
+          "valor": "Planejamento Antifrágil",
+          "url": "https://lucianopires.com.br/palestras/planejamento-antifragil-2/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "palestra-planejamento-antifragil-2",
+          "url": "https://lucianopires.com.br/palestras/planejamento-antifragil-2/",
+          "origem": [
+            "titulo"
+          ],
+          "tag_ids_originais": []
+        }
+      ],
+      "justificativa_editorial": "A ficha anuncia uma palestra em que será apresentada a abordagem de Planejamento Antifrágil.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-e34e028a0db4b169a7e1-ev": {
+      "id": "vinc-008-e34e028a0db4b169a7e1-ev",
+      "vinculo_id": "vinc-008-e34e028a0db4b169a7e1",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-59390",
+          "valor": "Cafezinho 39 – Como fazer críticas nutritivas",
+          "url": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/",
+          "localizador": "Título no inventário"
+        },
+        {
+          "nivel": "E2",
+          "tipo": "piloto_preservado",
+          "registro_id": "wp-cb-59390",
+          "valor": {
+            "url": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/",
+            "resumo": "Título e descrição indicam dicas de crítica, usando a expressão críticas nutritivas."
+          },
+          "url": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/",
+          "artefato": "Mapa de necessidades - Lote 004.json"
+        },
+        {
+          "nivel": "E3",
+          "tipo": "localizador_documental",
+          "registro_id": "wp-cb-59390",
+          "url": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/",
+          "data": "2018-01-22",
+          "localizador": "Título e descrição do episódio que anuncia dicas para fazer críticas.",
+          "fase": "recorte_publico",
+          "conceito_id": "termo-wp-3391",
+          "artefato": "Registro de conceitos e formulações - Lote 006.json",
+          "parafrase_documentada": null
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "wp-cb-59390",
+          "url": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/",
+          "origem": [
+            "revisao_previa_lote_004"
+          ],
+          "tag_ids_originais": []
+        }
+      ],
+      "justificativa_editorial": "Título e descrição anunciam dicas sobre formular críticas que contribuam para quem as recebe.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-7f2855ea23d8a9c3e2be-ev": {
+      "id": "vinc-008-7f2855ea23d8a9c3e2be-ev",
+      "vinculo_id": "vinc-008-7f2855ea23d8a9c3e2be",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-22544",
+          "valor": "Café Brasil 118 – O Eticômetro",
+          "url": "https://portal.lucianopires.com.br/o-eticometro/",
+          "localizador": "Título no inventário"
+        },
+        {
+          "nivel": "E3",
+          "tipo": "localizador_documental",
+          "registro_id": "wp-cb-22544",
+          "url": "https://portal.lucianopires.com.br/o-eticometro/",
+          "data": "2008-12-05",
+          "localizador": "Descrição do episódio, na passagem que atribui a proposta a Alexandre Possendoro.",
+          "fase": "recorte_publico",
+          "conceito_id": "referencia-eticometro",
+          "artefato": "Registro de conceitos e formulações - Lote 006.json",
+          "parafrase_documentada": null
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "wp-cb-22544",
+          "url": "https://portal.lucianopires.com.br/o-eticometro/",
+          "origem": [
+            "metadados_editoriais"
+          ],
+          "tag_ids_originais": [
+            182
+          ]
+        }
+      ],
+      "justificativa_editorial": "A passagem documentada apresenta uma analogia para discutir critérios éticos e a credita a Alexandre Possendoro.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-9c69b2981d92044b67d9-ev": {
+      "id": "vinc-008-9c69b2981d92044b67d9-ev",
+      "vinculo_id": "vinc-008-9c69b2981d92044b67d9",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "palestra-temponomia-como-entender-e-usar-melhor-o-seu-tempo",
+          "valor": "Echronomia – use melhor o seu tempo",
+          "url": "https://lucianopires.com.br/palestras/temponomia-como-entender-e-usar-melhor-o-seu-tempo/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "histórico",
+          "metodo": "reuso_piloto_006",
+          "registro_id": "palestra-temponomia-como-entender-e-usar-melhor-o-seu-tempo",
+          "url": "https://lucianopires.com.br/palestras/temponomia-como-entender-e-usar-melhor-o-seu-tempo/",
+          "origem": [
+            "categoria_oficial_da_palestra"
+          ],
+          "tag_ids_originais": []
+        },
+        {
+          "nivel": "E2",
+          "metodo": "interpretacao_contextual_do_agente",
+          "registro_id": "palestra-temponomia-como-entender-e-usar-melhor-o-seu-tempo",
+          "url": "https://lucianopires.com.br/palestras/temponomia-como-entender-e-usar-melhor-o-seu-tempo/",
+          "justificativa": "O cartão une uso do tempo e categoria de produtividade. O termo Echronomia é proposta de revisão, não autoria comprovada."
+        }
+      ],
+      "justificativa_editorial": "O título declara o uso do próprio tempo como finalidade da palestra.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-6dfffe6fc00a24c5f34e-ev": {
+      "id": "vinc-008-6dfffe6fc00a24c5f34e-ev",
+      "vinculo_id": "vinc-008-6dfffe6fc00a24c5f34e",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-27200",
+          "valor": "Convivendo com a mudança",
+          "url": "https://portal.lucianopires.com.br/convivendo-com-a-mudanca/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            1897
+          ],
+          "registro_id": "wp-cb-27200",
+          "url": "https://portal.lucianopires.com.br/convivendo-com-a-mudanca/"
+        }
+      ],
+      "justificativa_editorial": "O título situa a reflexão na convivência com uma mudança em curso.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-cd2ccd825fef5b2237a3-ev": {
+      "id": "vinc-008-cd2ccd825fef5b2237a3-ev",
+      "vinculo_id": "vinc-008-cd2ccd825fef5b2237a3",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "rss-cb-e861a440-8361-4935-9d45-b1d2014eaf4f",
+          "valor": "Café Brasil 940 - Filhos ansiosos",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-940-filhos-ansiosos",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            42
+          ],
+          "registro_id": "wp-cb-89903",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-940-filhos-ansiosos/"
+        }
+      ],
+      "justificativa_editorial": "O episódio delimita uma situação da educação em família pelo recorte de filhos ansiosos.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-aee66619ac6363e2e587-ev": {
+      "id": "vinc-008-aee66619ac6363e2e587-ev",
+      "vinculo_id": "vinc-008-aee66619ac6363e2e587",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "rss-cb-830027ec-b123-4c3b-a340-b44d00ff3754",
+          "valor": "Café Brasil Expresso 1030 - A vulnerabilidade de nossos filhos",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-expresso-1030-a-vulnerabilidade-de-nossos-filhos",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E2",
+          "metodo": "vinculo_tag_original",
+          "tag_ids_originais": [
+            42
+          ],
+          "registro_id": "wp-cb-94737",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1030-a-vulnerabilidade-de-nossos-filhos/"
+        }
+      ],
+      "justificativa_editorial": "O episódio apresenta a vulnerabilidade dos filhos como situação para reflexão familiar.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-97c8641e06b6a3a2b9c3-ev": {
+      "id": "vinc-008-97c8641e06b6a3a2b9c3-ev",
+      "vinculo_id": "vinc-008-97c8641e06b6a3a2b9c3",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "wp-cb-27025",
+          "valor": "Não falta competência ao jovem, falta maturidade",
+          "url": "https://portal.lucianopires.com.br/nao-falta-competencia-ao-jovem-falta-maturidade/",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E1",
+          "metodo": "expressao_em_contexto_no_titulo",
+          "registro_id": "wp-cb-27025",
+          "url": "https://portal.lucianopires.com.br/nao-falta-competencia-ao-jovem-falta-maturidade/"
+        }
+      ],
+      "justificativa_editorial": "O título distingue competência e maturidade no desenvolvimento dos jovens e fundamenta um recorte de reflexão.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    },
+    "vinc-008-f560d8865034c7508fd5-ev": {
+      "id": "vinc-008-f560d8865034c7508fd5-ev",
+      "vinculo_id": "vinc-008-f560d8865034c7508fd5",
+      "fontes": [
+        {
+          "nivel": "E1",
+          "tipo": "titulo_original",
+          "registro_id": "rss-cb-7c1b11be-4b2c-41b9-a34b-af4d014d1484",
+          "valor": "Cafezinho 541 – Imaturidade e mimimi",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-541-imaturidade-e-mimimi",
+          "localizador": "Título no inventário"
+        }
+      ],
+      "mediacao_tematica_candidata_lote_007": [
+        {
+          "nivel": "E3",
+          "metodo": "sinal_lexical_na_descricao",
+          "ocorrencias_limitadas": 5,
+          "registro_id": "rss-cb-7c1b11be-4b2c-41b9-a34b-af4d014d1484",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-541-imaturidade-e-mimimi",
+          "campo": "RSS description"
+        },
+        {
+          "nivel": "E3",
+          "metodo": "sinal_lexical_na_descricao",
+          "ocorrencias_limitadas": 5,
+          "registro_id": "rss-cz-7c1b11be-4b2c-41b9-a34b-af4d014d1484",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-541-imaturidade-e-mimimi",
+          "campo": "RSS description"
+        }
+      ],
+      "justificativa_editorial": "O episódio anuncia uma discussão sobre imaturidade como recorte para refletir sobre conduta.",
+      "proveniencia": [
+        "Curadoria de aplicação - Lote 008.yaml",
+        "Matriz semântica em escala - Lote 007.jsonl"
+      ]
+    }
+  }
+}

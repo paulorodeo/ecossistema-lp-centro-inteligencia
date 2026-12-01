@@ -1,0 +1,182 @@
+{
+  "legenda": [
+    "tag_a_id",
+    "tag_b_id",
+    "posts_em_comum",
+    "ochiai"
+  ],
+  "matriz_fonte": "Matriz de coocorrência - Lote 004.json",
+  "agrupamentos": [
+    {
+      "nome": "Liderança, empreendedorismo e gestão",
+      "membros": [
+        38,
+        50,
+        1275
+      ],
+      "hipotese": "Sobreposição editorial e gestão como dimensão associada.",
+      "estado": "candidato",
+      "evidencias": [
+        [
+          38,
+          50,
+          152,
+          0.622956
+        ],
+        [
+          50,
+          1275,
+          27,
+          0.205557
+        ]
+      ]
+    },
+    {
+      "nome": "Política e contexto brasileiro",
+      "membros": [
+        40,
+        245,
+        317,
+        650,
+        655
+      ],
+      "hipotese": "Brasil funciona como lugar; políticos continua ambíguo.",
+      "estado": "candidato",
+      "evidencias": [
+        [
+          40,
+          245,
+          83,
+          0.310533
+        ],
+        [
+          40,
+          317,
+          81,
+          0.450445
+        ],
+        [
+          40,
+          650,
+          51,
+          0.31436
+        ],
+        [
+          40,
+          655,
+          40,
+          0.241437
+        ]
+      ]
+    },
+    {
+      "nome": "Ética e moral",
+      "membros": [
+        182,
+        184
+      ],
+      "hipotese": "Associação forte, com definições distintas.",
+      "estado": "candidato",
+      "evidencias": [
+        [
+          182,
+          184,
+          54,
+          0.789352
+        ]
+      ]
+    },
+    {
+      "nome": "Imprensa, mídia e manipulação",
+      "membros": [
+        93,
+        1023,
+        222
+      ],
+      "hipotese": "Manipulação depende do contexto da publicação.",
+      "estado": "candidato",
+      "evidencias": [
+        [
+          93,
+          1023,
+          39,
+          0.62418
+        ],
+        [
+          222,
+          1023,
+          22,
+          0.312979
+        ]
+      ]
+    },
+    {
+      "nome": "Agro e agronegócio",
+      "membros": [
+        715,
+        4550
+      ],
+      "hipotese": "Possível variante contextual, sem equivalência aprovada.",
+      "estado": "candidato",
+      "evidencias": [
+        [
+          715,
+          4550,
+          29,
+          0.68698
+        ]
+      ]
+    },
+    {
+      "nome": "Educação clássica e comunicação",
+      "membros": [
+        90,
+        3799
+      ],
+      "hipotese": "Possível efeito de série editorial.",
+      "estado": "candidato",
+      "evidencias": [
+        [
+          90,
+          3799,
+          22,
+          0.379198
+        ]
+      ]
+    },
+    {
+      "nome": "Liderança Nutritiva",
+      "membros": [
+        50,
+        6011
+      ],
+      "hipotese": "Candidato autoral. Autoria documental pendente.",
+      "estado": "candidato",
+      "evidencias": [
+        [
+          50,
+          6011,
+          2,
+          0.057378
+        ]
+      ]
+    },
+    {
+      "nome": "Pensamento crítico e tomada de decisão",
+      "membros": [
+        706,
+        3145
+      ],
+      "hipotese": "Um único post em comum. Evidência limitada.",
+      "estado": "candidato",
+      "evidencias": [
+        [
+          706,
+          3145,
+          1,
+          0.113228
+        ]
+      ]
+    }
+  ]
+}

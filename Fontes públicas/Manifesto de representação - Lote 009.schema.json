@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Linha do manifesto de representação do Lote 009",
+  "type": "object",
+  "required": ["id", "arquivo_de_origem", "relacoes_logicas_ids", "estado_representacao"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "arquivo_de_origem": {"type": "string", "minLength": 1},
+    "relacoes_logicas_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "estado_representacao": {
+      "enum": ["ficha_markdown", "indice_segmentado", "manifestacao_em_ficha_compartilhada",
+               "modelagem_apresentada_na_ficha_da_necessidade", "somente_estruturado"]
+    },
+    "ficha_markdown": {"type": "string", "pattern": "\\.md$"},
+    "secao": {"type": ["string", "null"]},
+    "titulo_exibicao": {"type": "string"},
+    "ficha_canonica_id": {"type": "string"},
+    "justificativa": {"type": "string"}
+  },
+  "if": {"properties": {"estado_representacao": {"const": "somente_estruturado"}}},
+  "then": {"required": ["justificativa"]},
+  "else": {"required": ["ficha_markdown", "secao", "titulo_exibicao"]}
+}

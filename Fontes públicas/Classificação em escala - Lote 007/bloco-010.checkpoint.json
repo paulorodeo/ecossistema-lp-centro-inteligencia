@@ -1,0 +1,17 @@
+{
+  "bloco": 10,
+  "primeiro": "wp-cb-21355",
+  "ultimo": "wp-cb-22804",
+  "proximo": "wp-cb-22805",
+  "processados": 500,
+  "classificados_semanticamente_verificados": 0,
+  "temas_candidatos": 9,
+  "catalogados_por_natureza": 0,
+  "tema_principal_candidato": 1,
+  "sem_evidencia_suficiente": 491,
+  "ambiguidades": 0,
+  "erros": 0,
+  "propostas_de_termos": 0,
+  "fingerprint": "4fa0a61fcdbd9863bd6291f138ea39f7fab0a9724a16041f48045eae17356267",
+  "sha256_jsonl": "34b30c2c9d1efc9ad9c40bc0165e26f8f3582adfd21df22756d1decfa84a34f9"
+}

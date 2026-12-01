@@ -1,0 +1,574 @@
+{
+  "necessidade": {
+    "nec-001": [
+      "vinc-008-395d0af12e1daec12949",
+      "vinc-008-e08a3d6837934dc1d473",
+      "vinc-008-55cee9c45aef47bbd288",
+      "vinc-008-1a8168c5cf84406c5363"
+    ],
+    "nec-002": [
+      "vinc-008-9a32a1fccd7284567554",
+      "vinc-008-ab6f87a2d0e3ba24a895"
+    ],
+    "nec-003": [
+      "vinc-008-c49b7c3d60b366854b26"
+    ],
+    "nec-004": [
+      "vinc-008-e20c14c9a99e70feca3d",
+      "vinc-008-2b22a178e33e15d3b076"
+    ],
+    "nec-005": [
+      "vinc-008-8284e4b47dc1b5af8908",
+      "vinc-008-4725f27ec9f05f9c66a4"
+    ],
+    "nec-006": [
+      "vinc-008-d49eb1e5b20012df664e",
+      "vinc-008-790dbd5aa8314b3d3ea8",
+      "vinc-008-a9288229e5968e1c169e"
+    ],
+    "nec-007": [
+      "vinc-008-311a06fc33f51505ba69",
+      "vinc-008-de0522c6dda77f48d542"
+    ],
+    "nec-008": [
+      "vinc-008-cf32de5dc0efda238ed3"
+    ],
+    "nec-009": [
+      "vinc-008-7b119139db733eb364b1"
+    ],
+    "nec-010": [
+      "vinc-008-8df9a97a88da7b8232a6",
+      "vinc-008-19f1c44ebdba59479c72",
+      "vinc-008-4d058c0039edfdce78bd"
+    ],
+    "nec-011": [
+      "vinc-008-ab3dcf01e82ea9f7e7c4",
+      "vinc-008-995c43f3c7d0ed47c592"
+    ],
+    "nec-012": [
+      "vinc-008-e34e028a0db4b169a7e1"
+    ],
+    "nec-013": [
+      "vinc-008-7f2855ea23d8a9c3e2be"
+    ],
+    "nec-014": [
+      "vinc-008-9c69b2981d92044b67d9"
+    ],
+    "nec-015": [
+      "vinc-008-6dfffe6fc00a24c5f34e"
+    ],
+    "nec-016": [
+      "vinc-008-cd2ccd825fef5b2237a3",
+      "vinc-008-aee66619ac6363e2e587"
+    ],
+    "nec-017": [
+      "vinc-008-97c8641e06b6a3a2b9c3",
+      "vinc-008-f560d8865034c7508fd5"
+    ]
+  },
+  "tema": {
+    "conceito-001": [
+      "vinc-008-395d0af12e1daec12949",
+      "vinc-008-e08a3d6837934dc1d473",
+      "vinc-008-55cee9c45aef47bbd288"
+    ],
+    "tema-001": [
+      "vinc-008-1a8168c5cf84406c5363"
+    ],
+    "tema-005": [
+      "vinc-008-9a32a1fccd7284567554",
+      "vinc-008-ab6f87a2d0e3ba24a895",
+      "vinc-008-e34e028a0db4b169a7e1"
+    ],
+    "tema-007": [
+      "vinc-008-c49b7c3d60b366854b26"
+    ],
+    "termo-wp-402": [
+      "vinc-008-e20c14c9a99e70feca3d",
+      "vinc-008-2b22a178e33e15d3b076"
+    ],
+    "termo-wp-856": [
+      "vinc-008-8284e4b47dc1b5af8908"
+    ],
+    "termo-wp-16": [
+      "vinc-008-4725f27ec9f05f9c66a4"
+    ],
+    "tema-009": [
+      "vinc-008-d49eb1e5b20012df664e",
+      "vinc-008-790dbd5aa8314b3d3ea8",
+      "vinc-008-a9288229e5968e1c169e"
+    ],
+    "termo-wp-805": [
+      "vinc-008-311a06fc33f51505ba69"
+    ],
+    "tema-003": [
+      "vinc-008-de0522c6dda77f48d542"
+    ],
+    "tema-016": [
+      "vinc-008-cf32de5dc0efda238ed3"
+    ],
+    "termo-wp-3171": [
+      "vinc-008-7b119139db733eb364b1"
+    ],
+    "termo-wp-816": [
+      "vinc-008-8df9a97a88da7b8232a6",
+      "vinc-008-19f1c44ebdba59479c72"
+    ],
+    "termo-wp-179": [
+      "vinc-008-4d058c0039edfdce78bd"
+    ],
+    "metodo-001": [
+      "vinc-008-ab3dcf01e82ea9f7e7c4",
+      "vinc-008-995c43f3c7d0ed47c592"
+    ],
+    "tema-004": [
+      "vinc-008-7f2855ea23d8a9c3e2be"
+    ],
+    "tema-019": [
+      "vinc-008-9c69b2981d92044b67d9"
+    ],
+    "termo-wp-1897": [
+      "vinc-008-6dfffe6fc00a24c5f34e"
+    ],
+    "tema-010": [
+      "vinc-008-cd2ccd825fef5b2237a3",
+      "vinc-008-aee66619ac6363e2e587"
+    ],
+    "termo-wp-2075": [
+      "vinc-008-97c8641e06b6a3a2b9c3",
+      "vinc-008-f560d8865034c7508fd5"
+    ]
+  },
+  "formato": {
+    "palestra": [
+      "vinc-008-395d0af12e1daec12949",
+      "vinc-008-1a8168c5cf84406c5363",
+      "vinc-008-9a32a1fccd7284567554",
+      "vinc-008-995c43f3c7d0ed47c592",
+      "vinc-008-9c69b2981d92044b67d9"
+    ],
+    "publicacao_wordpress": [
+      "vinc-008-e08a3d6837934dc1d473",
+      "vinc-008-55cee9c45aef47bbd288",
+      "vinc-008-e20c14c9a99e70feca3d",
+      "vinc-008-2b22a178e33e15d3b076",
+      "vinc-008-8284e4b47dc1b5af8908",
+      "vinc-008-4725f27ec9f05f9c66a4",
+      "vinc-008-d49eb1e5b20012df664e",
+      "vinc-008-a9288229e5968e1c169e",
+      "vinc-008-311a06fc33f51505ba69",
+      "vinc-008-7b119139db733eb364b1",
+      "vinc-008-8df9a97a88da7b8232a6",
+      "vinc-008-19f1c44ebdba59479c72",
+      "vinc-008-ab3dcf01e82ea9f7e7c4",
+      "vinc-008-6dfffe6fc00a24c5f34e",
+      "vinc-008-97c8641e06b6a3a2b9c3"
+    ],
+    "episodio_podcast": [
+      "vinc-008-ab6f87a2d0e3ba24a895",
+      "vinc-008-c49b7c3d60b366854b26",
+      "vinc-008-790dbd5aa8314b3d3ea8",
+      "vinc-008-de0522c6dda77f48d542",
+      "vinc-008-cf32de5dc0efda238ed3",
+      "vinc-008-4d058c0039edfdce78bd",
+      "vinc-008-e34e028a0db4b169a7e1",
+      "vinc-008-7f2855ea23d8a9c3e2be",
+      "vinc-008-cd2ccd825fef5b2237a3",
+      "vinc-008-aee66619ac6363e2e587",
+      "vinc-008-f560d8865034c7508fd5"
+    ]
+  },
+  "nivel_evidencia": {
+    "E2": [
+      "vinc-008-395d0af12e1daec12949",
+      "vinc-008-c49b7c3d60b366854b26",
+      "vinc-008-cf32de5dc0efda238ed3"
+    ],
+    "E4": [
+      "vinc-008-e08a3d6837934dc1d473",
+      "vinc-008-55cee9c45aef47bbd288",
+      "vinc-008-e20c14c9a99e70feca3d",
+      "vinc-008-de0522c6dda77f48d542"
+    ],
+    "E1": [
+      "vinc-008-1a8168c5cf84406c5363",
+      "vinc-008-9a32a1fccd7284567554",
+      "vinc-008-ab6f87a2d0e3ba24a895",
+      "vinc-008-2b22a178e33e15d3b076",
+      "vinc-008-8284e4b47dc1b5af8908",
+      "vinc-008-4725f27ec9f05f9c66a4",
+      "vinc-008-d49eb1e5b20012df664e",
+      "vinc-008-790dbd5aa8314b3d3ea8",
+      "vinc-008-a9288229e5968e1c169e",
+      "vinc-008-311a06fc33f51505ba69",
+      "vinc-008-7b119139db733eb364b1",
+      "vinc-008-8df9a97a88da7b8232a6",
+      "vinc-008-19f1c44ebdba59479c72",
+      "vinc-008-4d058c0039edfdce78bd",
+      "vinc-008-995c43f3c7d0ed47c592",
+      "vinc-008-9c69b2981d92044b67d9",
+      "vinc-008-6dfffe6fc00a24c5f34e",
+      "vinc-008-cd2ccd825fef5b2237a3",
+      "vinc-008-aee66619ac6363e2e587",
+      "vinc-008-97c8641e06b6a3a2b9c3",
+      "vinc-008-f560d8865034c7508fd5"
+    ],
+    "E3": [
+      "vinc-008-ab3dcf01e82ea9f7e7c4",
+      "vinc-008-e34e028a0db4b169a7e1",
+      "vinc-008-7f2855ea23d8a9c3e2be"
+    ]
+  },
+  "condicao_acesso": {
+    "publico_no_recorte_inventariado": [
+      "vinc-008-395d0af12e1daec12949",
+      "vinc-008-e08a3d6837934dc1d473",
+      "vinc-008-55cee9c45aef47bbd288",
+      "vinc-008-1a8168c5cf84406c5363",
+      "vinc-008-9a32a1fccd7284567554",
+      "vinc-008-ab6f87a2d0e3ba24a895",
+      "vinc-008-c49b7c3d60b366854b26",
+      "vinc-008-e20c14c9a99e70feca3d",
+      "vinc-008-2b22a178e33e15d3b076",
+      "vinc-008-8284e4b47dc1b5af8908",
+      "vinc-008-4725f27ec9f05f9c66a4",
+      "vinc-008-d49eb1e5b20012df664e",
+      "vinc-008-790dbd5aa8314b3d3ea8",
+      "vinc-008-a9288229e5968e1c169e",
+      "vinc-008-311a06fc33f51505ba69",
+      "vinc-008-de0522c6dda77f48d542",
+      "vinc-008-cf32de5dc0efda238ed3",
+      "vinc-008-7b119139db733eb364b1",
+      "vinc-008-8df9a97a88da7b8232a6",
+      "vinc-008-19f1c44ebdba59479c72",
+      "vinc-008-4d058c0039edfdce78bd",
+      "vinc-008-ab3dcf01e82ea9f7e7c4",
+      "vinc-008-995c43f3c7d0ed47c592",
+      "vinc-008-e34e028a0db4b169a7e1",
+      "vinc-008-7f2855ea23d8a9c3e2be",
+      "vinc-008-9c69b2981d92044b67d9",
+      "vinc-008-6dfffe6fc00a24c5f34e",
+      "vinc-008-cd2ccd825fef5b2237a3",
+      "vinc-008-aee66619ac6363e2e587",
+      "vinc-008-97c8641e06b6a3a2b9c3",
+      "vinc-008-f560d8865034c7508fd5"
+    ]
+  },
+  "problema": {
+    "prob-008-001": [
+      "vinc-008-395d0af12e1daec12949",
+      "vinc-008-e08a3d6837934dc1d473",
+      "vinc-008-55cee9c45aef47bbd288",
+      "vinc-008-1a8168c5cf84406c5363"
+    ],
+    "prob-008-002": [
+      "vinc-008-9a32a1fccd7284567554",
+      "vinc-008-ab6f87a2d0e3ba24a895"
+    ],
+    "prob-008-003": [
+      "vinc-008-c49b7c3d60b366854b26"
+    ],
+    "prob-008-004": [
+      "vinc-008-e20c14c9a99e70feca3d",
+      "vinc-008-2b22a178e33e15d3b076"
+    ],
+    "prob-008-005": [
+      "vinc-008-8284e4b47dc1b5af8908",
+      "vinc-008-4725f27ec9f05f9c66a4"
+    ],
+    "prob-008-006": [
+      "vinc-008-d49eb1e5b20012df664e",
+      "vinc-008-790dbd5aa8314b3d3ea8",
+      "vinc-008-a9288229e5968e1c169e"
+    ],
+    "prob-008-007": [
+      "vinc-008-311a06fc33f51505ba69",
+      "vinc-008-de0522c6dda77f48d542"
+    ],
+    "prob-008-008": [
+      "vinc-008-cf32de5dc0efda238ed3"
+    ],
+    "prob-008-009": [
+      "vinc-008-7b119139db733eb364b1"
+    ],
+    "prob-008-010": [
+      "vinc-008-8df9a97a88da7b8232a6",
+      "vinc-008-19f1c44ebdba59479c72",
+      "vinc-008-4d058c0039edfdce78bd"
+    ],
+    "prob-008-011": [
+      "vinc-008-ab3dcf01e82ea9f7e7c4",
+      "vinc-008-995c43f3c7d0ed47c592"
+    ],
+    "prob-008-012": [
+      "vinc-008-e34e028a0db4b169a7e1"
+    ],
+    "prob-008-013": [
+      "vinc-008-7f2855ea23d8a9c3e2be"
+    ],
+    "prob-008-014": [
+      "vinc-008-9c69b2981d92044b67d9"
+    ],
+    "prob-008-015": [
+      "vinc-008-6dfffe6fc00a24c5f34e"
+    ],
+    "prob-008-016": [
+      "vinc-008-cd2ccd825fef5b2237a3",
+      "vinc-008-aee66619ac6363e2e587"
+    ],
+    "prob-008-017": [
+      "vinc-008-97c8641e06b6a3a2b9c3",
+      "vinc-008-f560d8865034c7508fd5"
+    ]
+  },
+  "objetivo": {
+    "obj-008-001": [
+      "vinc-008-395d0af12e1daec12949",
+      "vinc-008-e08a3d6837934dc1d473",
+      "vinc-008-55cee9c45aef47bbd288",
+      "vinc-008-1a8168c5cf84406c5363"
+    ],
+    "obj-008-002": [
+      "vinc-008-9a32a1fccd7284567554",
+      "vinc-008-ab6f87a2d0e3ba24a895"
+    ],
+    "obj-008-003": [
+      "vinc-008-c49b7c3d60b366854b26"
+    ],
+    "obj-008-004": [
+      "vinc-008-e20c14c9a99e70feca3d",
+      "vinc-008-2b22a178e33e15d3b076"
+    ],
+    "obj-008-005": [
+      "vinc-008-8284e4b47dc1b5af8908",
+      "vinc-008-4725f27ec9f05f9c66a4"
+    ],
+    "obj-008-006": [
+      "vinc-008-d49eb1e5b20012df664e",
+      "vinc-008-790dbd5aa8314b3d3ea8",
+      "vinc-008-a9288229e5968e1c169e"
+    ],
+    "obj-008-007": [
+      "vinc-008-311a06fc33f51505ba69",
+      "vinc-008-de0522c6dda77f48d542"
+    ],
+    "obj-008-008": [
+      "vinc-008-cf32de5dc0efda238ed3"
+    ],
+    "obj-008-009": [
+      "vinc-008-7b119139db733eb364b1"
+    ],
+    "obj-008-010": [
+      "vinc-008-8df9a97a88da7b8232a6",
+      "vinc-008-19f1c44ebdba59479c72",
+      "vinc-008-4d058c0039edfdce78bd"
+    ],
+    "obj-008-011": [
+      "vinc-008-ab3dcf01e82ea9f7e7c4",
+      "vinc-008-995c43f3c7d0ed47c592"
+    ],
+    "obj-008-012": [
+      "vinc-008-e34e028a0db4b169a7e1"
+    ],
+    "obj-008-013": [
+      "vinc-008-7f2855ea23d8a9c3e2be"
+    ],
+    "obj-008-014": [
+      "vinc-008-9c69b2981d92044b67d9"
+    ],
+    "obj-008-015": [
+      "vinc-008-6dfffe6fc00a24c5f34e"
+    ],
+    "obj-008-016": [
+      "vinc-008-cd2ccd825fef5b2237a3",
+      "vinc-008-aee66619ac6363e2e587"
+    ],
+    "obj-008-017": [
+      "vinc-008-97c8641e06b6a3a2b9c3",
+      "vinc-008-f560d8865034c7508fd5"
+    ]
+  },
+  "competencia": {
+    "comp-008-001": [
+      "vinc-008-395d0af12e1daec12949",
+      "vinc-008-e08a3d6837934dc1d473",
+      "vinc-008-55cee9c45aef47bbd288",
+      "vinc-008-1a8168c5cf84406c5363"
+    ],
+    "comp-008-002": [
+      "vinc-008-9a32a1fccd7284567554",
+      "vinc-008-ab6f87a2d0e3ba24a895"
+    ],
+    "comp-008-003": [
+      "vinc-008-c49b7c3d60b366854b26"
+    ],
+    "comp-008-004": [
+      "vinc-008-e20c14c9a99e70feca3d",
+      "vinc-008-2b22a178e33e15d3b076"
+    ],
+    "comp-008-005": [
+      "vinc-008-8284e4b47dc1b5af8908",
+      "vinc-008-4725f27ec9f05f9c66a4"
+    ],
+    "comp-008-006": [
+      "vinc-008-d49eb1e5b20012df664e",
+      "vinc-008-790dbd5aa8314b3d3ea8",
+      "vinc-008-a9288229e5968e1c169e"
+    ],
+    "comp-008-007": [
+      "vinc-008-311a06fc33f51505ba69",
+      "vinc-008-de0522c6dda77f48d542"
+    ],
+    "comp-008-008": [
+      "vinc-008-cf32de5dc0efda238ed3"
+    ],
+    "comp-008-009": [
+      "vinc-008-7b119139db733eb364b1"
+    ],
+    "comp-008-010": [
+      "vinc-008-8df9a97a88da7b8232a6",
+      "vinc-008-19f1c44ebdba59479c72",
+      "vinc-008-4d058c0039edfdce78bd"
+    ],
+    "comp-008-011": [
+      "vinc-008-ab3dcf01e82ea9f7e7c4",
+      "vinc-008-995c43f3c7d0ed47c592"
+    ],
+    "comp-008-012": [
+      "vinc-008-e34e028a0db4b169a7e1"
+    ],
+    "comp-008-013": [
+      "vinc-008-7f2855ea23d8a9c3e2be"
+    ],
+    "comp-008-014": [
+      "vinc-008-9c69b2981d92044b67d9"
+    ],
+    "comp-008-015": [
+      "vinc-008-6dfffe6fc00a24c5f34e"
+    ],
+    "comp-008-016": [
+      "vinc-008-cd2ccd825fef5b2237a3",
+      "vinc-008-aee66619ac6363e2e587"
+    ],
+    "comp-008-017": [
+      "vinc-008-97c8641e06b6a3a2b9c3",
+      "vinc-008-f560d8865034c7508fd5"
+    ]
+  },
+  "contexto": {
+    "ctx-008-001": [
+      "vinc-008-395d0af12e1daec12949",
+      "vinc-008-e08a3d6837934dc1d473",
+      "vinc-008-55cee9c45aef47bbd288",
+      "vinc-008-1a8168c5cf84406c5363"
+    ],
+    "ctx-008-002": [
+      "vinc-008-9a32a1fccd7284567554",
+      "vinc-008-ab6f87a2d0e3ba24a895"
+    ],
+    "ctx-008-003": [
+      "vinc-008-c49b7c3d60b366854b26"
+    ],
+    "ctx-008-004": [
+      "vinc-008-e20c14c9a99e70feca3d",
+      "vinc-008-2b22a178e33e15d3b076"
+    ],
+    "ctx-008-005": [
+      "vinc-008-8284e4b47dc1b5af8908",
+      "vinc-008-4725f27ec9f05f9c66a4"
+    ],
+    "ctx-008-006": [
+      "vinc-008-d49eb1e5b20012df664e",
+      "vinc-008-790dbd5aa8314b3d3ea8",
+      "vinc-008-a9288229e5968e1c169e"
+    ],
+    "ctx-008-007": [
+      "vinc-008-311a06fc33f51505ba69",
+      "vinc-008-de0522c6dda77f48d542"
+    ],
+    "ctx-008-008": [
+      "vinc-008-cf32de5dc0efda238ed3"
+    ],
+    "ctx-008-009": [
+      "vinc-008-7b119139db733eb364b1"
+    ],
+    "ctx-008-010": [
+      "vinc-008-8df9a97a88da7b8232a6",
+      "vinc-008-19f1c44ebdba59479c72",
+      "vinc-008-4d058c0039edfdce78bd"
+    ],
+    "ctx-008-011": [
+      "vinc-008-ab3dcf01e82ea9f7e7c4",
+      "vinc-008-995c43f3c7d0ed47c592"
+    ],
+    "ctx-008-012": [
+      "vinc-008-e34e028a0db4b169a7e1"
+    ],
+    "ctx-008-013": [
+      "vinc-008-7f2855ea23d8a9c3e2be"
+    ],
+    "ctx-008-014": [
+      "vinc-008-9c69b2981d92044b67d9"
+    ],
+    "ctx-008-015": [
+      "vinc-008-6dfffe6fc00a24c5f34e"
+    ],
+    "ctx-008-016": [
+      "vinc-008-cd2ccd825fef5b2237a3",
+      "vinc-008-aee66619ac6363e2e587"
+    ],
+    "ctx-008-017": [
+      "vinc-008-97c8641e06b6a3a2b9c3",
+      "vinc-008-f560d8865034c7508fd5"
+    ]
+  },
+  "conceito": {
+    "conceito-001": [
+      "vinc-008-e08a3d6837934dc1d473",
+      "vinc-008-55cee9c45aef47bbd288"
+    ],
+    "termo-wp-402": [
+      "vinc-008-e20c14c9a99e70feca3d"
+    ],
+    "tema-003": [
+      "vinc-008-de0522c6dda77f48d542"
+    ],
+    "metodo-001": [
+      "vinc-008-ab3dcf01e82ea9f7e7c4"
+    ],
+    "termo-wp-3391": [
+      "vinc-008-e34e028a0db4b169a7e1"
+    ],
+    "referencia-eticometro": [
+      "vinc-008-7f2855ea23d8a9c3e2be"
+    ]
+  },
+  "programa": {
+    "programa-rss-cb": [
+      "vinc-008-ab6f87a2d0e3ba24a895",
+      "vinc-008-c49b7c3d60b366854b26",
+      "vinc-008-790dbd5aa8314b3d3ea8",
+      "vinc-008-de0522c6dda77f48d542",
+      "vinc-008-cf32de5dc0efda238ed3",
+      "vinc-008-4d058c0039edfdce78bd",
+      "vinc-008-e34e028a0db4b169a7e1",
+      "vinc-008-7f2855ea23d8a9c3e2be",
+      "vinc-008-cd2ccd825fef5b2237a3",
+      "vinc-008-aee66619ac6363e2e587",
+      "vinc-008-f560d8865034c7508fd5"
+    ],
+    "programa-rss-lc": [
+      "vinc-008-ab6f87a2d0e3ba24a895",
+      "vinc-008-790dbd5aa8314b3d3ea8",
+      "vinc-008-cf32de5dc0efda238ed3"
+    ],
+    "programa-rss-cl": [
+      "vinc-008-8df9a97a88da7b8232a6",
+      "vinc-008-19f1c44ebdba59479c72"
+    ],
+    "programa-rss-cz": [
+      "vinc-008-e34e028a0db4b169a7e1",
+      "vinc-008-f560d8865034c7508fd5"
+    ]
+  }
+}

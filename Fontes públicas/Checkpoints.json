@@ -1,0 +1,53 @@
+{
+  "data": "2026-11-30",
+  "premium": {
+    "lote": "001",
+    "estado": "aguardando_acesso_autenticado",
+    "cartoes": 32,
+    "proxima": "Cursos e demais listagens paginadas"
+  },
+  "youtube": {
+    "lote": "001",
+    "estado": "parcial",
+    "canal_id": "UCm8_XHZkaBjq6dApi5uxp6g",
+    "publicacoes_confirmadas_no_canal_por_id": 0,
+    "ids_detectados": 54,
+    "videos_com_titulo_em_indice": 3,
+    "playlists_confirmadas": 0,
+    "secoes_catalogadas": 6,
+    "shorts_confirmados": 0,
+    "lives_confirmadas": 0,
+    "sinal_shorts": "Seção Shorts visível no índice público, IDs da aba ainda pendentes.",
+    "playlist_uploads_candidata": "UUm8_XHZkaBjq6dApi5uxp6g",
+    "fonte_rss_candidata": "https://www.youtube.com/feeds/videos.xml?channel_id=UCm8_XHZkaBjq6dApi5uxp6g",
+    "proxima": "Autorizar YouTube Data API e conferir channels.list antes da paginação por playlistItems.list; complementar com videos.list e playlists.list."
+  },
+  "wordpress": {
+    "lote": "001",
+    "estado": "parcial",
+    "registros": 35,
+    "proxima_pagina": 2,
+    "por_pagina": 35,
+    "fonte": "https://portal.lucianopires.com.br/wp-json/wp/v2/posts?per_page=35&_fields=id,link,title,date,modified,categories,content"
+  },
+  "rss": {
+    "lote": "001",
+    "estado": "parcial",
+    "registros": 8,
+    "total_observado_feed": 465,
+    "fonte": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/96b1993c-7047-47e4-a6db-b40101365c75/e1cf8bf6-ae5b-4ccc-9499-b40101365c7e/podcast.rss",
+    "proxima": "Percorrer restantes do feed por GUID; localizar feeds dos outros programas."
+  },
+  "livros_palestras": {
+    "lote": "001",
+    "estado": "parcial",
+    "registros": 5,
+    "proxima": "Verificar catálogo oficial, edições e ISBNs e expandir palestras pelo site do autor."
+  },
+  "lacunas": [
+    "YouTube Data API anônima retornou 403 PERMISSION_DENIED. Chave autorizada não identificada nas variáveis usuais.",
+    "O navegador remoto não abriu o YouTube (ERR_TUNNEL_CONNECTION_FAILED). As abas, a playlist de uploads e o feed do canal não puderam ser lidos. Os registros usam evidência do índice público e referências no próprio Portal.",
+    "Livraria retornou 403 no fetch. O site do autor ofereceu fontes alternativas para o lote inicial.",
+    "Dados de audiência, capítulos, legendas, direitos e transcrições dos vídeos continuam pendentes."
+  ]
+}

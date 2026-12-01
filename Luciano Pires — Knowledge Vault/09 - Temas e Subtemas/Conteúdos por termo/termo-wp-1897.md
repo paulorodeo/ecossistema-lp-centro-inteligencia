@@ -1,0 +1,46 @@
+# Conteúdos candidatos · mudança
+
+<!-- LOTE 009: inicio gerado -->
+Classificações temáticas candidatas com curadoria pendente.
+[[09 - Temas e Subtemas/Vocabulário/termo-wp-1897|Voltar ao índice]]
+
+- [[05 - Artigos e Reflexões/2016/wp-cb-27236|045 – Recuperando do trauma]]
+- [[05 - Artigos e Reflexões/2016/wp-cb-27220|9 motivos para você repensar a sua profissão]]
+- [[05 - Artigos e Reflexões/2024/wp-cb-88668|A Fórmula da Inovação]]
+- [[05 - Artigos e Reflexões/2016/wp-cb-27051|As visões se clareando]]
+- [[05 - Artigos e Reflexões/2016/wp-cb-33822|Atitude]]
+- [[03 - Episódios/Canal Café Brasil/2016/rss-cb-http---lucianopire-dccc76a0776482ea|Café Brasil 515 – Se vira, meu]]
+- [[03 - Episódios/Canal Café Brasil/2018/rss-cb-http---lucianopire-ef3da1294adf8352|Café Brasil 621 – Orgulho de Ser Brasileiro]]
+- [[03 - Episódios/Canal Café Brasil/2019/rss-cb-http---lucianopire-7b709bb360189e47|Café Brasil 663 – A crisálida]]
+- [[03 - Episódios/Canal Café Brasil/2019/rss-cb-http---lucianopire-4171a1caaa05348f|Café Brasil 664 – Sobre lagartas e borboletas]]
+- [[03 - Episódios/Canal Café Brasil/2019/rss-cb-http---lucianopire-84849788e770ebdb|Café Brasil 665 – O Vale]]
+- [[03 - Episódios/Canal Café Brasil/2019/rss-cb-http---lucianopire-d300ed1c9a63e5af|Café Brasil 667 – Ajuda, por favor]]
+- [[03 - Episódios/Canal Café Brasil/2020/rss-cb-http---lucianopire-415164f3f9f0d31e|Café Brasil 704 – 45 Minutos do Primeiro Tempo]]
+- [[03 - Episódios/Canal Café Brasil/2022/rss-cb-ff49e1f4-3ee6-43d9-a2ff-aec100de9e51|Café Brasil 828 - O catalisador]]
+- [[03 - Episódios/Canal Café Brasil/2024/rss-cb-a3cc9542-6039-4923-b19e-b1af00dbc659|Café Brasil 935 - O que faz a sua cabeça?]]
+- [[03 - Episódios/Canal Café Brasil/2025/rss-cb-81861861-8ea3-4553-a102-b29501590db6|Café Brasil 968 - Adapte-se ou morra]]
+- [[03 - Episódios/Canal Café Brasil/2025/rss-cb-501c0534-05fb-4473-8d61-b34c011e5a48|Café Brasil 994 – O abismo - Fé, estratégia e travessia]]
+- [[05 - Artigos e Reflexões/2017/wp-cb-58881|Café Brasil Curto 18 – O problema são os outros]]
+- [[05 - Artigos e Reflexões/2017/wp-cb-58883|Café Brasil Curto 19 – Mudar por discurso?]]
+- [[05 - Artigos e Reflexões/2024/wp-cb-89545|Café Com Leite Especial – O sapo na fervura]]
+- [[03 - Episódios/Cafezinho/2019/rss-cb-http---lucianopire-2842fb5e26d0ec9f|Cafezinho 233 – Na raiz dos problemas]]
+- [[03 - Episódios/Cafezinho/2020/rss-cb-http---lucianopire-142a6cd961895d6e|Cafezinho 295 – O Domingão do Faustinho]]
+- [[03 - Episódios/Cafezinho/2021/rss-cb-965ebcba-e788-4490-a71f-acde00f13bc3|Cafezinho 364 – Isolacionismo Intelectual]]
+- [[03 - Episódios/Cafezinho/2022/rss-cb-22d41733-90da-4639-a20f-ae5f00fece6b|Cafezinho 474 – Quem mudou?]]
+- [[05 - Artigos e Reflexões/2022/wp-cb-83439|Cafezinho 478 – Provocando mudanças]]
+- [[03 - Episódios/Cafezinho/2024/rss-cb-7f8382d0-6554-46b4-8342-b1a400e73260|Cafezinho 631 - Quem ousa mudar]]
+- [[03 - Episódios/Cafezinho/2018/rss-cb-http---lucianopire-edde9dfd5eb00cc6|Cafezinho 81 – A Confederação]]
+- [[05 - Artigos e Reflexões/2016/wp-cb-27200|Convivendo com a mudança]]
+- [[05 - Artigos e Reflexões/2017/wp-cb-48969|Desafiando a Zona de Conforto]]
+- [[05 - Artigos e Reflexões/2016/wp-cb-37417|Faltam heróis]]
+- [[07 - Cursos e Coleções/Fichas Premium/cbp-000021|Jornada Gestão de Mudanças]]
+- [[03 - Episódios/LíderCast/2018/rss-cb-http---lucianopire-af50eb81ebc4f020|LíderCast 100 – Neide Santos]]
+- [[05 - Artigos e Reflexões/2016/wp-cb-29386|Mudança e tolerância]]
+- [[05 - Artigos e Reflexões/2017/wp-cb-59086|Mudança, inovação e o espírito conservador]]
+- [[05 - Artigos e Reflexões/2016/wp-cb-27247|Os monstros da negatividade]]
+- [[05 - Artigos e Reflexões/2016/wp-cb-27230|Recuperando do trauma]]
+- [[05 - Artigos e Reflexões/2016/wp-cb-27234|Sonhos e metas]]
+- [[05 - Artigos e Reflexões/2017/wp-cb-58938|Tá tudo invertido]]
+<!-- LOTE 009: fim gerado -->
+
+## Anotações pessoais

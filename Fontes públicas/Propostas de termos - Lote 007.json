@@ -1,0 +1,59 @@
+{
+  "estado": "fila_sem_admissao_automatica",
+  "itens": [
+    {
+      "id": "prop-007-desobediencia-civil",
+      "preferencial": "Desobediência civil",
+      "tipo": "tema",
+      "registro_id": "cbp-000033",
+      "nivel": "E1",
+      "justificativa": "Subtema de cidadania com expressão explícita no cartão; conferir a obra de referência.",
+      "estado": "proposta_sem_admissao"
+    },
+    {
+      "id": "prop-007-assedio-no-trabalho",
+      "preferencial": "Assédio no trabalho",
+      "tipo": "tema",
+      "registro_id": "palestra-assedio-moral-no-trabalho",
+      "nivel": "E2",
+      "justificativa": "Distinguir de ética genérica e de simples menção a trabalho.",
+      "estado": "proposta_sem_admissao"
+    },
+    {
+      "id": "prop-007-echronomia",
+      "preferencial": "Echronomia",
+      "tipo": "expressao_ou_metodologia_candidata",
+      "registro_id": "palestra-temponomia-como-entender-e-usar-melhor-o-seu-tempo",
+      "nivel": "E2",
+      "justificativa": "Termo editorial no cartão da palestra; definição e atribuição ainda precisam de fonte.",
+      "estado": "proposta_sem_admissao"
+    },
+    {
+      "id": "prop-007-financiamento-do-agronegocio",
+      "preferencial": "Financiamento do agronegócio",
+      "tipo": "subtema",
+      "registro_id": "wp-cb-95354",
+      "nivel": "E3",
+      "justificativa": "A descrição documenta especialista em direito do agronegócio e o título especifica financiamento. Distinguir de finanças em geral.",
+      "estado": "proposta_sem_admissao"
+    },
+    {
+      "id": "prop-007-meritocracia",
+      "preferencial": "Meritocracia",
+      "tipo": "conceito",
+      "registro_id": "palestra-quanto-voce-vale",
+      "nivel": "E2",
+      "justificativa": "Tema declarado no subtítulo. Conferir emprego e definição antes de promover ao vocabulário.",
+      "estado": "proposta_sem_admissao"
+    },
+    {
+      "id": "prop-007-gestao-da-mudanca",
+      "preferencial": "Gestão da mudança",
+      "tipo": "subtema",
+      "registro_id": "cbp-000021",
+      "nivel": "E1",
+      "justificativa": "O título identifica a combinação dos temas existentes, ainda por verificar como subtema editorial.",
+      "estado": "proposta_sem_admissao"
+    }
+  ]
+}

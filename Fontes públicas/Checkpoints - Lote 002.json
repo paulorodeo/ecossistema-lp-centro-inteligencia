@@ -1,0 +1,52 @@
+{
+  "data": "2026-11-30",
+  "registro_mestre": "../FONTES.json",
+  "wordpress": {
+    "anterior": 35,
+    "adicionados": 6395,
+    "total": 6430,
+    "ultimo_checkpoint": "65/65 páginas",
+    "proxima": "atualizações desde o corte"
+  },
+  "rss": {
+    "anterior": 8,
+    "adicionados": 3877,
+    "total_por_feed": 3885,
+    "guids_distintos": 2440,
+    "proxima": "atualização incremental"
+  },
+  "referencias_youtube": {
+    "anterior": 51,
+    "adicionados": 5355,
+    "total": 5406,
+    "em_rss": 878
+  },
+  "premium": {
+    "lote": "001",
+    "estado": "aguardando_acesso_autenticado",
+    "cartoes": 32,
+    "proxima": "Cursos e demais listagens paginadas"
+  },
+  "youtube": {
+    "lote": "001",
+    "estado": "parcial",
+    "canal_id": "UCm8_XHZkaBjq6dApi5uxp6g",
+    "publicacoes_confirmadas_no_canal_por_id": 0,
+    "ids_detectados": 54,
+    "videos_com_titulo_em_indice": 3,
+    "playlists_confirmadas": 0,
+    "secoes_catalogadas": 6,
+    "shorts_confirmados": 0,
+    "lives_confirmadas": 0,
+    "sinal_shorts": "Seção Shorts visível no índice público, IDs da aba ainda pendentes.",
+    "playlist_uploads_candidata": "UUm8_XHZkaBjq6dApi5uxp6g",
+    "fonte_rss_candidata": "https://www.youtube.com/feeds/videos.xml?channel_id=UCm8_XHZkaBjq6dApi5uxp6g",
+    "proxima": "Autorizar YouTube Data API e conferir channels.list antes da paginação por playlistItems.list; complementar com videos.list e playlists.list."
+  },
+  "correlacoes_episodio": {
+    "anteriores": 7,
+    "novas": 2087,
+    "total": 2094,
+    "divergencias_anteriores_preservadas": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "resultado": "aprovado_estruturalmente",
+  "fichas_anteriores_revisadas": 18,
+  "fichas_desenv": 216,
+  "reserva_sem_rotulos": 47,
+  "obrigacoes": {
+    "ids_preservados": true,
+    "sem_ciclos": true,
+    "reciprocidade": true,
+    "sobreposicao_broader_related_removida": true,
+    "json_jsonl_iguais": true,
+    "vinculos_grafo_validados": true,
+    "sem_superior_justificados": true,
+    "yaml_e_wikilinks_validos": true,
+    "areas_obsidian": 18,
+    "notas_verificadas": 71
+  },
+  "estabilidade_estrutural": {
+    "temas_principais_conservados_apos_descricao": true,
+    "rotulos_candidatos_anteriores_conservados": true,
+    "interpretacao": "Esta checagem mede conservação do processo, não acurácia semântica."
+  }
+}

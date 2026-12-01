@@ -1,0 +1,73 @@
+{
+  "versao": "0.2.0",
+  "fontes": [
+    {
+      "id": "fonte-cbp-app",
+      "titulo": "Café Brasil Premium",
+      "url": "https://www.cafebrasilpremium.com.br/app",
+      "cobertura": "Página inicial e quatro seções observadas. Catálogo integral pendente."
+    },
+    {
+      "id": "fonte-cbp-ficha63",
+      "titulo": "Podsumário 63 - Not Born Yesterday",
+      "url": "https://www.cafebrasilpremium.com.br/app/podsumarios/podsumario-63-not-born-yesterday",
+      "cobertura": "Aviso de acesso exclusivo a assinantes. Conteúdo integral indisponível nesta sessão."
+    },
+    {
+      "id": "fonte-print-categorias",
+      "titulo": "Print do menu Categorias fornecido na conversa",
+      "cobertura": "20 rótulos, incluindo Teste. A presença do rótulo não confirma a existência de itens na seção."
+    },
+    {
+      "id": "fonte-print-cursos",
+      "titulo": "Print do menu Cursos fornecido na conversa",
+      "cobertura": "Nove atalhos editoriais."
+    },
+    {
+      "id": "fonte-oferta",
+      "titulo": "Página de oferta indicada pelo usuário",
+      "url": "https://canalcafebrasil.com.br/",
+      "cobertura": "Indicada como fonte comercial. Consulta nesta etapa pendente."
+    }
+  ],
+  "categorias_originais": [
+    "MLA 6.0",
+    "Cursos",
+    "Jornadas",
+    "PodSumários",
+    "Podcast Café Brasil Premium",
+    "Podcast Café Com Leite",
+    "Podcast Cafezinho Premium",
+    "Podcast LíderCast",
+    "Podcast Café Brasil Musical",
+    "35MLA",
+    "E-books",
+    "Séries",
+    "Palestras",
+    "Eventos",
+    "Eventos Artísticos",
+    "Isca Intelectual",
+    "Clube Café Com Leite",
+    "MLA 5.0",
+    "Variedades",
+    "Teste"
+  ],
+  "atalhos_cursos": [
+    "Curso Planejamento Antifrágil",
+    "Curso CAMP - Comunicação",
+    "Curso CAMP - Planejamento",
+    "Curso CAMP - Produtividade",
+    "Curso CAMP - Moral e Ética",
+    "Curso CAMP - Inovação",
+    "Curso CAMP - Liderança",
+    "Curso Produtividade Antifrágil",
+    "Curso Inteligência Acima da Média"
+  ],
+  "data_coleta": "2026-11-30",
+  "checkpoint": {
+    "estado": "inventario_inicial_parcial",
+    "fichas_verificadas": 1,
+    "itens_amostrados": 6,
+    "autenticacao": "Sessão remota não autenticada na ficha consultada"
+  }
+}

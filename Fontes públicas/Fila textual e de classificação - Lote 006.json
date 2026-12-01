@@ -1,0 +1,2577 @@
+{
+  "falhas_wp": {},
+  "falhas_rss": {},
+  "correcoes_de_evidencia": [
+    "wp-cb-17862",
+    "wp-cb-18312",
+    "wp-cb-22354",
+    "wp-cb-22544",
+    "wp-cb-71964"
+  ],
+  "reavaliacao": [
+    {
+      "id": "rss-cl-2f436439-38ae-4f1e-b340-b4fb010fd7ea",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-ulisses-e-o-canto-das-sereias",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "obra-meu-everest",
+      "fonte": "https://lucianopires.com.br/publicacoes/",
+      "formato": "livro",
+      "evidencia_niveis": [
+        "E0",
+        "E1"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "texto_util_nao_confirmado",
+        "metadados_insuficientes",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-72885",
+      "fonte": "https://portal.lucianopires.com.br/675-homem-na-lua/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-71395",
+      "fonte": "https://portal.lucianopires.com.br/bolsonaro-errou-mas-nem-tanto/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-95303",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-746-ouse-saber/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-76100",
+      "fonte": "https://portal.lucianopires.com.br/palestra-o-meu-everest/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-94937",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-733-o-advogado-do-diabo/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-88691",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-especial-a-lenda-dos-tambores-africanos/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-91811",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-669-sexo-por-wifi/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-92604",
+      "fonte": "https://portal.lucianopires.com.br/isca-intelectual-o-voo-que-virou-tragedia/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-59971",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-89-manifesto/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-92182",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-99-o-que-e-um-professor/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-76129",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-173-henrique-prata/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-92434",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-992-a-era-da-ansiedade-bote-a-vida-real-na-agenda/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-95324",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-431-especial-andav-ricardo-bonacin-como-sobreviver-e-crescer-no-agro/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-94841",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-especial-o-que-e-guerra/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-94934",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-417-marcelo-schmid-floresta-em-pe-vale-mais/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-92700",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-1000-orgulho-de-ser-brasileiro/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-91970",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-977-reconhecendo-padroes/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-95196",
+      "fonte": "https://portal.lucianopires.com.br/uma-trilogia-cientifica-sobre-fractais-cidades-e-mente-humana/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-94950",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-nossos-cinco-dedos/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-82660",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-799-essa-tal-meritocracia/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-91992",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-367-a-autoconfianca-pela-imagem-adriana-oliveira/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-94849",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-415-bruno-musa-repensando-o-brasil/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-93120",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-comunicado-de-final-de-ano/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-19288",
+      "fonte": "https://portal.lucianopires.com.br/benito-di-paula/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-18102",
+      "fonte": "https://portal.lucianopires.com.br/as-tiriricas/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-78707",
+      "fonte": "https://portal.lucianopires.com.br/comunicado-cafe-brasil-e-omnystudio/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-84957",
+      "fonte": "https://portal.lucianopires.com.br/o-seu-cafe-coado-da-semana-7/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-82894",
+      "fonte": "https://portal.lucianopires.com.br/expectativas-em-relacao-a-china/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-95376",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-especial-a-fontana-de-trevi/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-92361",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-100-o-segredo-da-babica/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-91466",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-especial-o-padre-na-enchente/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-33928",
+      "fonte": "https://portal.lucianopires.com.br/promocao-combo-cafe-brasil-10-anos/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-94769",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-1031-a-ditadura-da-interpretacao/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-82021",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-785-lidercast-leandro-bueno/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-93140",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-707-caiu-de-maduro/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-92401",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-especial-as-moedas-da-viuva-uma-licao-sobre-generosidade-e-humildade/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-59393",
+      "fonte": "https://portal.lucianopires.com.br/59393-2/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-93282",
+      "fonte": "https://portal.lucianopires.com.br/o-que-aprendi-em-vinte-anos-como-podcaster/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-91753",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-361-ana-paula-salmaso/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-26813",
+      "fonte": "https://portal.lucianopires.com.br/confraria-primeiro-post/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "texto_util_nao_confirmado",
+        "metadados_insuficientes",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-68312",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-143-doug-alvorocado/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-85214",
+      "fonte": "https://portal.lucianopires.com.br/o-seu-cafe-coado-semanal-2/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "wp-cb-94687",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1028-reduflacao-cognitiva/",
+      "formato": "wordpress",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/xap6cd/LiderCast_047_Dado_Schneider.m4a",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-047-dado-schneider",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/2rawt6/LiderCast_092_Viviane_Sedola.m4a",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-92-viviane-sedola",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/2vzapb/LiderCast_103_Ivan_Witti.m4a",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-103-ivan-witt",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/7afpt8/LiderCast_160_-_Parker_Treacy.m4a",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-160-parker-treacy",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/c8gkux/LiderCast_185_-_Sergio_Victor.m4a",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-185-sergio-victor",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-lc-642d1fb8-ba67-48f5-983c-acbd0121bdda",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-217-amyr-klink",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-lc-c51db364-1db3-4353-8abc-ae220153b1cf",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/221-lidercast-aurelio-alfieri",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-lc-356da31f-d7d5-41ae-a36a-b2040136d6e8",
+      "fonte": "https://omny.fm/shows/cafe-brasil/lidercast-341-samanta-pineda",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/dwuzin/LiderCast_015_-_Mauricio_Pereira.mp3",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-015-mauricio-pereira",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/h4i44s/LiderCast_037_-_Ricardo_Marques.mp3",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-037-ricardo-marques",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/n5hyav/LiderCast_144_Daniel_Arcoverde_e_Rafael_Belmonte.m4a",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-144-daniel-arcoverde-e-rafael-belmonte",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/7cqdd3/Cafe_Brasil_016_-_Natal.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/016-natal",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/2yh56u/Cafe_Brasil_029_-_Seu_Duarte_Dona_Dora.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/029-seu-duarte-dona-dora",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/waudjn/Cafe_Brasil_205_-_Nordestinadas.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/205-nordestinadas",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/6hmru6/286-a-fantastica-fabrica-de-estupidez.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/286-a-fant-stica-f-brica-de-estupidez",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/95e2i3/389-os-dois-deuses-do-brasil.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/389-os-dois-deuses-do-brasil",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/zhzesg/480-a-critica-nutritiva.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-480-a-cr-tica-nutritiva",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/izq3a4/495-crise-ou-transformacao.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-495-crise-ou-transforma-o",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/9qkcht/549-os-quatro-compromissos.m4a",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-549-os-quatro-compromissos",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/myuawy/Cafe_Brasil_629_-_Gramsci_e_os_cadernos_do_carcere.m4a",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-629-gramsci-e-os-cadernos-do-c-rcere",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/wr5y5s/Cafezinho_236_-_Farinha_Pouca.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-236-farinha-pouca",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cb-30db57f0-94b0-436a-a80e-adc501130dba",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-430-a-desigualdade-nossa-de-cada-dia",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [
+        {
+          "id": "termo-wp-498",
+          "bases": [
+            "E3"
+          ],
+          "tags_originais": []
+        }
+      ],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "provisoria",
+      "confianca": "baixa",
+      "causas_e_lacunas": [
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cb-0563430f-7ca4-42b1-b571-b0ad00ff972d",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-295-gustavo-cerbasi",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cz-http://lucianopires.podbean.com/mf/feed/k985dn/Cafezinho_32_-_Natal.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-32-natal",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cz-6efa6d64-de8c-430f-bd5b-ac4a0118c7f0",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-322-o-deleite",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cz-a9ffbafa-56e4-439c-b71d-ad9800f66db2",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-417-we-are-the-world",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cz-e6591c34-32b5-4dbc-b494-af2700d8bf27",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-531-o-arm-rio-pol-tico",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cz-15780c37-ff3e-48da-8f39-b07001567692",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-583-o-home-theater",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cz-http://lucianopires.podbean.com/mf/feed/2bhvqg/Cafezinho_25_-_Podres_de_mimados_2.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-25-podres-de-mimados-2",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cz-http://lucianopires.podbean.com/mf/feed/caxdtz/Cafezinho_240_-_O_Mentor.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-240-o-mentor",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cz-e5c5a8a2-3c28-4407-89f9-af2a010a5384",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-532-eu-sa-do-arm-rio-pol-tico",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cz-7634c308-5bcc-4a19-94ad-af90002f649e",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-555-pirataria-ou-democratiza-o",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cl-b58fc8a5-8b24-46d4-8cae-af2a00e3815e",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-19-o-nosso-hino",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cl-191d9f05-57ce-4bf8-8004-b06d00bd84b4",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-57-a-lei",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cl-2829ac5d-8340-45d3-9030-b0f0010526d0",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-brasil-70-saci-perer",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cl-ee3d5bd2-6c68-40f3-af05-b34a0140b590",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-com-leite-especial-a-lenda-da-ratoeira-a-indiferen-a-custa-caro",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cl-d3289825-4ca9-4a9d-aa5d-aecb00bec6af",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/um-convite-para-voc",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cl-b2c65c49-d7ad-42ca-a6f5-b143015e3751",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-especial-tutu-maramb",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cl-a3092fba-4e67-41b6-a3b0-b3d1002ddaa1",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-com-leite-especial-livros-s-o-convites",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cl-9b4e979b-6de4-4805-a818-ae1900d77272",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/cafe-brasil-piloto-cafe-com-leite",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cl-d3614b99-4fac-4140-85cf-afc2013e76fb",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-37-o-ovo-que-voc-come",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cl-78eb6e5d-6c5b-4da3-9193-b21800134c74",
+      "fonte": "https://omny.fm/shows/cafe-brasil/hist40-a-pedra-e-a-areia",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cl-887800e1-b84c-4abb-ac9e-b28d00d5d2cb",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-com-leite-o-nosso-hino-revisitado",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cl-7dbf38d4-eb39-4b5a-aa42-b05000eef049",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-53-o-minotauro",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/awhsfv/Cafe_Brasil_106_-_Pinguinho_de_gente.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/106-pinguinho-de-gente",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/d2fytc/Cafe_Brasil_225_-_Especial_de_Natal.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/225-especial-de-natal",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/4esiu6/424-aos-vinte-e-sete.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/424-aos-vinte-e-sete",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/pypgkn/455-bohemian-rhapsody-revisitada.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-455-bohemian-rhapsody-revisitada",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/uqxzw8/500-caleidoscopio.mp3",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-500-caleidosc-pio",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/qfqmnk/Cafe_Brasil_587_-_Podres_de_mimados_1_.m4a",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-587-podres-de-mimados",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/x6ynkb/Cafe_Brasil_594_-_Sultans_of_swing.m4a",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-594-sultans-of-swing",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/pbmter/Cafe_Brasil_646_-_Harry_Nilsson.m4a",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-646-harry-nilsson",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cm-79dc1800-9295-4531-a8bb-b071013feb02",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-726-gently-weeps",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cm-f3a5379e-eb9a-465a-ae1a-af2a00dfc1a8",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-843-o-nosso-hino",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "rss-cm-046e0b3c-13ba-4b12-9c42-af7900d12e23",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-855-algu-m-me-avisou",
+      "formato": "podcast",
+      "evidencia_niveis": [
+        "E0",
+        "E1",
+        "E3"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "descricao_insuficiente",
+        "limite_do_classificador_lexical",
+        "termo_adequado_nao_identificado",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "obra-brasileiros-pocoto",
+      "fonte": "https://lucianopires.com.br/produto/livro-brasileiros-pocoto/",
+      "formato": "livro",
+      "evidencia_niveis": [
+        "E0",
+        "E1"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "texto_util_nao_confirmado",
+        "metadados_insuficientes",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "obra-cafezinho-livro",
+      "fonte": "https://lucianopires.com.br/produto/e-book-cafezinho/",
+      "formato": "livro",
+      "evidencia_niveis": [
+        "E0",
+        "E1"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "texto_util_nao_confirmado",
+        "metadados_insuficientes",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "obra-leadership-diaries",
+      "fonte": "https://lucianopires.com.br/produto/e-book-leadership-diaries/",
+      "formato": "livro",
+      "evidencia_niveis": [
+        "E0",
+        "E1"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "texto_util_nao_confirmado",
+        "metadados_insuficientes",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "obra-me-engana-que-eu-gosto",
+      "fonte": "https://lucianopires.com.br/produto/e-book-me-engana-que-eu-gosto/",
+      "formato": "livro",
+      "evidencia_niveis": [
+        "E0",
+        "E1"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "texto_util_nao_confirmado",
+        "metadados_insuficientes",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "obra-merdades-e-ventiras",
+      "fonte": "https://lucianopires.com.br/produto/merdades-e-ventiras-e-book/",
+      "formato": "livro",
+      "evidencia_niveis": [
+        "E0",
+        "E1"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "texto_util_nao_confirmado",
+        "metadados_insuficientes",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    },
+    {
+      "id": "obra-reflexoes-sobre-o-podcast",
+      "fonte": "https://lucianopires.com.br/produto/reflexoes-sobre-o-podcast/",
+      "formato": "livro",
+      "evidencia_niveis": [
+        "E0",
+        "E1"
+      ],
+      "rotulos_candidatos": [],
+      "tema_principal_candidato": null,
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "confianca": "nao_avaliada",
+      "causas_e_lacunas": [
+        "texto_util_nao_confirmado",
+        "metadados_insuficientes",
+        "direitos_para_analise_integral_pendentes"
+      ],
+      "avaliacao_automatizada": true,
+      "revisao_humana": "pendente",
+      "evidencia_nova_em_relacao_ao_lote_005": false,
+      "promocao_de_estado": false
+    }
+  ]
+}

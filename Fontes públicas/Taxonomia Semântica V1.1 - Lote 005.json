@@ -1,0 +1,372 @@
+{
+  "versao": "1.1-proposta",
+  "estado": "piloto_ampliado",
+  "areas": [
+    {
+      "id": "area-organizacoes",
+      "nome": "Organizações, trabalho e negócios",
+      "subordinados": [
+        "macro-001",
+        "macro-006"
+      ],
+      "associados": []
+    },
+    {
+      "id": "area-publica",
+      "nome": "Vida pública e cidadania",
+      "subordinados": [
+        "macro-politica",
+        "macro-economia"
+      ],
+      "associados": []
+    },
+    {
+      "id": "area-aprendizagem",
+      "nome": "Aprendizagem, pensamento e conduta",
+      "subordinados": [
+        "macro-003",
+        "macro-005",
+        "macro-comportamento"
+      ],
+      "associados": []
+    },
+    {
+      "id": "area-comunicacao",
+      "nome": "Comunicação, artes e cultura",
+      "subordinados": [
+        "macro-cultura",
+        "macro-midias"
+      ],
+      "associados": []
+    },
+    {
+      "id": "area-tecnologia",
+      "nome": "Tecnologia e transformação",
+      "subordinados": [
+        "macro-007"
+      ],
+      "associados": []
+    }
+  ],
+  "macrocategorias": [
+    {
+      "id": "macro-001",
+      "nome": "Liderança e Gestão",
+      "superiores": [
+        "area-organizacoes"
+      ],
+      "subordinados": [
+        "tema-001",
+        "tema-002",
+        "tema-016",
+        "tema-019",
+        "termo-wp-1275",
+        "termo-wp-737",
+        "termo-wp-856",
+        "termo-wp-1209",
+        "termo-wp-1897",
+        "termo-wp-301",
+        "termo-wp-402"
+      ],
+      "associados": []
+    },
+    {
+      "id": "macro-006",
+      "nome": "Empreendedorismo e Negócios",
+      "superiores": [
+        "area-organizacoes"
+      ],
+      "subordinados": [
+        "tema-009",
+        "tema-015",
+        "termo-wp-846",
+        "termo-wp-1307"
+      ],
+      "associados": []
+    },
+    {
+      "id": "macro-politica",
+      "nome": "Política e Cidadania",
+      "superiores": [
+        "area-publica"
+      ],
+      "subordinados": [
+        "tema-008",
+        "termo-wp-655",
+        "termo-wp-650",
+        "termo-wp-227",
+        "termo-wp-118",
+        "termo-wp-178",
+        "termo-wp-654",
+        "termo-wp-816",
+        "termo-wp-13",
+        "termo-wp-101",
+        "termo-wp-657",
+        "termo-wp-667",
+        "termo-wp-531",
+        "termo-wp-4457",
+        "termo-wp-869"
+      ],
+      "associados": []
+    },
+    {
+      "id": "macro-003",
+      "nome": "Filosofia e Pensamento Crítico",
+      "superiores": [
+        "area-aprendizagem"
+      ],
+      "subordinados": [
+        "tema-004",
+        "tema-007",
+        "tema-012",
+        "termo-wp-259",
+        "termo-wp-185",
+        "termo-wp-1576",
+        "termo-wp-720",
+        "termo-wp-2432",
+        "termo-wp-651",
+        "termo-wp-132",
+        "termo-wp-776"
+      ],
+      "associados": []
+    },
+    {
+      "id": "macro-005",
+      "nome": "Educação e Desenvolvimento",
+      "superiores": [
+        "area-aprendizagem"
+      ],
+      "subordinados": [
+        "tema-010",
+        "termo-wp-3975",
+        "termo-wp-2158",
+        "termo-wp-1075",
+        "termo-wp-3171",
+        "termo-wp-2842"
+      ],
+      "associados": []
+    },
+    {
+      "id": "macro-007",
+      "nome": "Tecnologia e Transformação",
+      "superiores": [
+        "area-tecnologia"
+      ],
+      "subordinados": [
+        "tema-011",
+        "tema-017",
+        "termo-wp-692",
+        "termo-wp-1427",
+        "termo-wp-2127"
+      ],
+      "associados": []
+    },
+    {
+      "id": "macro-comportamento",
+      "nome": "Comportamento e Desenvolvimento Humano",
+      "superiores": [
+        "area-aprendizagem"
+      ],
+      "subordinados": [
+        "tema-003",
+        "tema-006",
+        "tema-016",
+        "conceito-002",
+        "termo-wp-308",
+        "termo-wp-974",
+        "termo-wp-152",
+        "termo-wp-2079",
+        "termo-wp-805",
+        "termo-wp-437",
+        "termo-wp-25",
+        "termo-wp-2177",
+        "termo-wp-16",
+        "termo-wp-2075",
+        "termo-wp-1581",
+        "termo-wp-947",
+        "termo-wp-2794",
+        "termo-wp-852",
+        "termo-wp-722",
+        "termo-wp-671",
+        "termo-wp-1253",
+        "termo-wp-498",
+        "termo-wp-637"
+      ],
+      "associados": []
+    },
+    {
+      "id": "macro-cultura",
+      "nome": "Cultura, Arte e Identidade",
+      "superiores": [
+        "area-comunicacao"
+      ],
+      "subordinados": [
+        "tema-018",
+        "termo-wp-4",
+        "termo-wp-817",
+        "termo-wp-1696",
+        "termo-wp-863",
+        "termo-wp-632",
+        "termo-wp-786"
+      ],
+      "associados": []
+    },
+    {
+      "id": "macro-midias",
+      "nome": "Comunicação, Imprensa e Mídia",
+      "superiores": [
+        "area-comunicacao"
+      ],
+      "subordinados": [
+        "tema-005",
+        "tema-014",
+        "termo-wp-222",
+        "termo-wp-773",
+        "termo-wp-1178",
+        "termo-wp-2529",
+        "termo-wp-221",
+        "termo-wp-1617",
+        "termo-wp-4879",
+        "termo-wp-3391"
+      ],
+      "associados": []
+    },
+    {
+      "id": "macro-economia",
+      "nome": "Economia e Sociedade",
+      "superiores": [
+        "area-publica"
+      ],
+      "subordinados": [
+        "termo-wp-179",
+        "termo-wp-1294",
+        "termo-wp-1116",
+        "termo-wp-1744",
+        "termo-wp-1777",
+        "termo-wp-880",
+        "termo-wp-546",
+        "termo-wp-879",
+        "termo-wp-1278",
+        "termo-wp-547",
+        "termo-wp-1708"
+      ],
+      "associados": []
+    }
+  ],
+  "associacoes": [
+    {
+      "origem": "tema-009",
+      "destino": "tema-001",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        38,
+        50,
+        152,
+        0.622956
+      ]
+    },
+    {
+      "origem": "tema-008",
+      "destino": "lugar-001",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        40,
+        245,
+        83,
+        0.310533
+      ]
+    },
+    {
+      "origem": "tema-008",
+      "destino": "termo-ambiguo-001",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        40,
+        317,
+        81,
+        0.450445
+      ]
+    },
+    {
+      "origem": "tema-004",
+      "destino": "tema-012",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        182,
+        184,
+        54,
+        0.789352
+      ]
+    },
+    {
+      "origem": "tema-014",
+      "destino": "tema-013",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        93,
+        1023,
+        39,
+        0.62418
+      ]
+    },
+    {
+      "origem": "tema-007",
+      "destino": "tema-016",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        706,
+        3145,
+        1,
+        0.113228
+      ]
+    },
+    {
+      "origem": "tema-005",
+      "destino": "tema-020",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        90,
+        3799,
+        22,
+        0.379198
+      ]
+    },
+    {
+      "origem": "tema-018",
+      "destino": "tema-005",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": "Comunicação e música podem ser analisadas como práticas relacionadas quando há evidência do papel comunicacional."
+    },
+    {
+      "origem": "tema-003",
+      "destino": "metodo-001",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": "O método aplica noções de antifragilidade ao planejamento; relação conceitual, não identidade."
+    },
+    {
+      "origem": "tema-006",
+      "destino": "tema-014",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": "A atenção pode aparecer em discussões sobre mídias; a vinculação de cada conteúdo depende de evidência."
+    },
+    {
+      "origem": "conceito-002",
+      "destino": "conceito-001",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": "Construções de nomes semelhantes e aplicação interpessoal; evolução e equivalência documental pendentes."
+    }
+  ],
+  "nota": "Hierarquia inicial revisável. A taxonomia histórica e o piloto anterior mantêm seus próprios identificadores e arquivos.",
+  "data": "2026-12-01"
+}

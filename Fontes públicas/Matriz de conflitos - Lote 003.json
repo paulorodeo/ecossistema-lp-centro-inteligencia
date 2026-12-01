@@ -1,0 +1,3356 @@
+{
+  "revisao_pontual": [
+    {
+      "programa": "lc",
+      "numero": 433,
+      "registro_portal": "wp-cb-95380",
+      "fonte": "https://portal.lucianopires.com.br/wp-json/wp/v2/posts/95380?_fields=id,title,link,content",
+      "nome_no_titulo_portal": "Vivian Lima",
+      "grafias_observadas_no_corpo_portal": ["Lilian Lima", "Vivian Lima"],
+      "nome_no_titulo_rss": "Lilian Lima",
+      "estado": "revisao_necessaria",
+      "proxima_operacao": "Solicitar confirmação editorial ou verificar o crédito da gravação original."
+    }
+  ],
+  "casos_herdados": [
+    {
+      "origem_id": "yt-QdU-4H8GaWQ",
+      "destino_id": "cbp-000018",
+      "tipo": "compartilha_tema",
+      "natureza": "inferida",
+      "status": "pendente",
+      "metodo": "descrição indexada do vídeo e título do cartão Premium",
+      "confianca": "media",
+      "evidencias": [
+        "https://www.youtube.com/watch?v=QdU-4H8GaWQ",
+        "https://www.cafebrasilpremium.com.br/app/jornadas/jornada-gestao-da-inovacao/"
+      ],
+      "observacao": "Inovação é um possível tema comum. A jornada integral ainda precisa de consulta."
+    },
+    {
+      "origem_id": "cbp-000012",
+      "destino_id": "palestra-formula-inovacao",
+      "tipo": "referencia_obra",
+      "natureza": "inferida",
+      "status": "pendente",
+      "metodo": "título da vitrine e ficha pública de palestra",
+      "confianca": "media",
+      "evidencias": [
+        "https://lucianopires.com.br/palestras/a-formula-da-inovacao-2/?category=lideranca-e-inovacao",
+        "https://www.cafebrasilpremium.com.br/app"
+      ],
+      "observacao": "Conferir qual versão da palestra aparece no encontro."
+    },
+    {
+      "origem_id": "wp-cb-95380",
+      "destino_id": "rss-lc-0af27692-cb22-42b9-814e-b4e30124067a",
+      "tipo": "mesma_obra",
+      "natureza": "inferida",
+      "status": "revisao_necessaria",
+      "metodo": "programa, número e assunto coincidem; nome da convidada diverge",
+      "confianca": "baixa",
+      "evidencias": [
+        "https://portal.lucianopires.com.br/lidercast-433-especial-andav-vivian-lima-os-desafios-do-marketing-no-agro/",
+        "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/96b1993c-7047-47e4-a6db-b40101365c75/e1cf8bf6-ae5b-4ccc-9499-b40101365c7e/podcast.rss"
+      ],
+      "observacao": "Portal e canal indexado mostram Vivian Lima; RSS mostra Lilian Lima."
+    }
+  ],
+  "programa_e_numero_com_variantes": [
+    {
+      "programa": "cb",
+      "numero": 454,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-25338",
+          "titulo_original": "Café Brasil 454 – Café Brasil – Os primeiros 10 anos",
+          "url": "https://portal.lucianopires.com.br/454-cafe-brasil-os-primeiros-10-anos/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/rkkb9m/454-cafe-brasil-os-primeiros-10-anos.mp3",
+          "guid": "http://lucianopires.podbean.com/mf/feed/rkkb9m/454-cafe-brasil-os-primeiros-10-anos.mp3",
+          "titulo_original": "Café Brasil 454 – Os primeiros 10 anos",
+          "url": "https://omny.fm/shows/cafe-brasil/454-caf-brasil-os-primeiros-10-anos"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 729,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-79351",
+          "titulo_original": "Café Brasil 729 – Cala Boca Zebedeu",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-729-cala-boca-zebedeu/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-fd663656-f9c4-4a59-8126-ac0d00d67f86",
+          "guid": "fd663656-f9c4-4a59-8126-ac0d00d67f86",
+          "titulo_original": "Café Brasil 729 - Cala a Boca Zé Bedeu",
+          "url": "https://omny.fm/shows/cafe-brasil/cafe-brasil-729-cala-a-boca-ze-bedeu"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 741,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-80410",
+          "titulo_original": "Café Brasil 741 – A cascata de disponibilidade",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-741-a-cascata-de-disponibilidade/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-e4d0d63b-8fa9-4dc8-af67-ac6101070a7a",
+          "guid": "e4d0d63b-8fa9-4dc8-af67-ac6101070a7a",
+          "titulo_original": "Café Brasil 741 - Cascata de disponibilidade",
+          "url": "https://omny.fm/shows/cafe-brasil/741-cascata-de-disponibilidade"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 744,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-80528",
+          "titulo_original": "Café Brasil 744 – Sinalização de virtude",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-744-sinalizacao-de-virtude/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-985d7dd5-309f-420f-ac51-ac7501018e05",
+          "guid": "985d7dd5-309f-420f-ac51-ac7501018e05",
+          "titulo_original": "Café Brasil 744 - A sinalização de virtude",
+          "url": "https://omny.fm/shows/cafe-brasil/cafe-brasil-744-a-sinaliza-o-de-virtude"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 763,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-81281",
+          "titulo_original": "Café Brasil 763 – A Agro é pop?",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-762-a-agro-e-pop/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-60904390-c467-45ec-b58a-acfb013c67ea",
+          "guid": "60904390-c467-45ec-b58a-acfb013c67ea",
+          "titulo_original": "Café Brasil 763 - O agro é pop?",
+          "url": "https://omny.fm/shows/cafe-brasil/763-o-agro-pop"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 764,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-81318",
+          "titulo_original": "Café Brasil 764 – LíderCast Live – Gastronomia Viva",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-764-lidercast-live-gastronomia-viva/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-f1db19e5-e648-41ff-8dcc-ad0300104a02",
+          "guid": "f1db19e5-e648-41ff-8dcc-ad0300104a02",
+          "titulo_original": "Café Brasil 764 - Gastronomia Viva",
+          "url": "https://omny.fm/shows/cafe-brasil/764-gastronomia-viva"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 768,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-81462",
+          "titulo_original": "Café Brasil 768 – A Expedição Franklin",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-768-a-expedicao-franklin/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-53e3be18-4cf4-482d-af6b-ad1e00ec0820",
+          "guid": "53e3be18-4cf4-482d-af6b-ad1e00ec0820",
+          "titulo_original": "Café Brasil 768 -Expedição Franklin",
+          "url": "https://omny.fm/shows/cafe-brasil/cafe-brasil-768-expedi-o-franklin"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 772,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-81586",
+          "titulo_original": "Café Brasil 772 – ComunicaAgro – Live com Tejon",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-772-comunicaagro-live-com-tejon/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-e746c666-db46-4c41-8194-ad3900dd246a",
+          "guid": "e746c666-db46-4c41-8194-ad3900dd246a",
+          "titulo_original": "Café Brasil 772 - ComunicaAgro live 1",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-772-comunicaagro-live-1"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 785,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-82021",
+          "titulo_original": "Café Brasil 785 – LíderCast Leandro Bueno",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-785-lidercast-leandro-bueno/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-824b90ec-91ba-4f22-a1b8-ad94011b83db",
+          "guid": "824b90ec-91ba-4f22-a1b8-ad94011b83db",
+          "titulo_original": "Café Brasil 785 - LiderCast Leandro Bueno - O contador",
+          "url": "https://omny.fm/shows/cafe-brasil/cafe-brasil-785-lidercast-leandro-bueno-o-contador"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 789,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-82191",
+          "titulo_original": "Café Brasil 789 – LíderCast Osvaldo Pimentel – Monetizze",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-789-lidercast-osvaldo-pimentel-monetizze/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-6729c7cb-ae30-4379-9369-b4160126d45b",
+          "guid": "6729c7cb-ae30-4379-9369-b4160126d45b",
+          "titulo_original": "Café Brasil 789 - LiderCast Osvaldo Pimentel",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-789-lidercast-osvaldo-pimentel"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 799,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-82660",
+          "titulo_original": "Café Brasil 799 – Essa tal meritocracia",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-799-essa-tal-meritocracia/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-23a9d742-3d1c-4489-9323-adf701779100",
+          "guid": "23a9d742-3d1c-4489-9323-adf701779100",
+          "titulo_original": "Café Brasil 799 - essa tal meritocracria",
+          "url": "https://omny.fm/shows/cafe-brasil/799-essa-tal-meritocracria"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 815,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-83372",
+          "titulo_original": "Café Brasil 815 – Redes sociais: bem ou mal?",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-815-redes-sociais-bem-ou-mal/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-8e9ef9f9-1cef-4bf2-9bac-ae64015f851d",
+          "guid": "8e9ef9f9-1cef-4bf2-9bac-ae64015f851d",
+          "titulo_original": "Café Brasil 815 - Redes sociais_bem ou mal",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-815-redes-sociais-bem-ou-mal"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 816,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-83436",
+          "titulo_original": "Café Brasil 816 – Leve a sério e educação dos filhos",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-816-leve-a-serio-e-educacao-dos-filhos/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-20b1e0d1-e071-4a84-b2c1-ae6d015900be",
+          "guid": "20b1e0d1-e071-4a84-b2c1-ae6d015900be",
+          "titulo_original": "Café Brasil 816 - Para educar filhos",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-816-para-educar-filhos"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 852,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-84851",
+          "titulo_original": "Café Brasil 852 – Os donos das vendas",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-852-os-donos-das-vendas/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-868648b3-2b27-45b5-9a6e-af6900c9cf90",
+          "guid": "868648b3-2b27-45b5-9a6e-af6900c9cf90",
+          "titulo_original": "Café Brasil 852 - Os donos da vendas",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-852-os-donos-da-vendas"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 854,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-84938",
+          "titulo_original": "Café Brasil 854 – O Otimismo Trágico",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-854-o-otimismo-tragico/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-e67b2ad3-e902-480f-b090-af74015af552",
+          "guid": "e67b2ad3-e902-480f-b090-af74015af552",
+          "titulo_original": "Café Brasil 854 - Otimismo Trágico",
+          "url": "https://omny.fm/shows/cafe-brasil/cafe-brasil-854-otimismo-tr-gico"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 860,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-85156",
+          "titulo_original": "Café Brasil 860 – Liberdade, igualdade, fraternidade",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-860-liberdade-igualdade-fraternidade/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-19038129-17dc-4b90-b2ef-afa100d29bf3",
+          "guid": "19038129-17dc-4b90-b2ef-afa100d29bf3",
+          "titulo_original": "Café Brasil 860 - Liberdade, igualdade e fraternidade",
+          "url": "https://omny.fm/shows/cafe-brasil/cafe-brasil-860-liberdade-igualdade-e-fraternidade"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 866,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-85385",
+          "titulo_original": "Café Brasil 866 – O manicômio tributário",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-866-o-manicomio-tributario/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-b4fea976-43c3-4742-bd0a-afca00bffa2b",
+          "guid": "b4fea976-43c3-4742-bd0a-afca00bffa2b",
+          "titulo_original": "Café Brasil 866 - Manicômio tributario",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-866-manic-mio-tributario"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 876,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-85800",
+          "titulo_original": "Café Brasil 876 –  Três princípios da Justiça – Revisitado",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-876-tres-principios-da-justica-revisitado/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-ff69127d-1fc9-4c2c-8b93-b01100e13272",
+          "guid": "ff69127d-1fc9-4c2c-8b93-b01100e13272",
+          "titulo_original": "Café Brasil 876 - 3 princípios da justiça revisitado",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-876-3-princ-pios-da-justi-a-revisitado"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 877,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-85855",
+          "titulo_original": "Café Brasil 877 –  Os fins do mundo",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-877-os-fins-do-mundo/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-7000ab5e-3ce1-417c-84fc-b01701532b85",
+          "guid": "7000ab5e-3ce1-417c-84fc-b01701532b85",
+          "titulo_original": "Café Brasil 877 - O Fim do Mundo",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-877-o-fim-do-mundo"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 883,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-86079",
+          "titulo_original": "Café Brasil 883 – Os negacionistas",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-883-os-negacionistas/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-54212f01-6f3d-4e07-a3bc-b07101457806",
+          "guid": "54212f01-6f3d-4e07-a3bc-b07101457806",
+          "titulo_original": "Café Brasil 883 - Dissidentes e negacionistas",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-883-dissidentes-e-negacionistas"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 895,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-88138",
+          "titulo_original": "Café Brasil 895 – O plantador de tâmaras",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-895-o-plantador-de-tamaras/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-2e881614-c0a3-40fd-8f67-b09600cb933e",
+          "guid": "2e881614-c0a3-40fd-8f67-b09600cb933e",
+          "titulo_original": "Café Brasil 895 - O plantador de tâmaras (Premium)",
+          "url": "https://omny.fm/shows/cafe-brasil/895-o-plantador-de-tamaras"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 953,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91083",
+          "titulo_original": "Café Brasil 953 – Quem é o seu Virgílio?",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-953-quem-e-o-seu-virgilio/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-7078569d-e000-477e-a5c5-b22a0157d4ef",
+          "guid": "7078569d-e000-477e-a5c5-b22a0157d4ef",
+          "titulo_original": "Café Brasil 953 - Quem é Seu Virgílio?",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-953-quem-seu-virg-lio"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 960,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91293",
+          "titulo_original": "Café Brasil 960 – Mergulho no Deep State",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-960-mergulho-no-deep-state/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-c02f5ee4-b1b7-4113-bb34-b25d013085d7",
+          "guid": "c02f5ee4-b1b7-4113-bb34-b25d013085d7",
+          "titulo_original": "Café Brasil 960 - Um mergulho no Deep State",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-960-um-mergulho-no-deep-state"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 961,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91288",
+          "titulo_original": "Café Brasil 961 – O Algoritmo de Sowell",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-961-o-algoritmo-de-sowell/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-2bc3d560-048e-43f9-8586-b26200daa9c2",
+          "guid": "2bc3d560-048e-43f9-8586-b26200daa9c2",
+          "titulo_original": "Café Brasil 961 - O Algoritmo de Sowell_",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-961-o-algoritmo-de-sowell"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 965,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91566",
+          "titulo_original": "Café Brasil 965 – Operações psicológicas",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-965-operacoes-psicologicas/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-c2c39125-e86b-438a-9371-b2810150881a",
+          "guid": "c2c39125-e86b-438a-9371-b2810150881a",
+          "titulo_original": "Café Brasil 965 - Psyops - Operações Psicológicas",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-965-psyops-opera-es-psicol-gicas"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 966,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91600",
+          "titulo_original": "Café Brasil 966 – O poder dos sem poderes",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-966-o-poder-dos-sem-poderes/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-379dfe09-9729-4a6d-b4fa-b287011e6dad",
+          "guid": "379dfe09-9729-4a6d-b4fa-b287011e6dad",
+          "titulo_original": "Café Brasil 966 - O poder dos sem poder",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-966-o-poder-dos-sem-poder"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 967,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91617",
+          "titulo_original": "Café Brasil 967 – Educação de jovens e revolução tecnológica  ",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-967-educacao-de-jovens-e-revolucao-tecnologica/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-1ac60d11-6ac3-4dd8-a2be-b28b00e4c059",
+          "guid": "1ac60d11-6ac3-4dd8-a2be-b28b00e4c059",
+          "titulo_original": "Café Brasil 967 - Educação, jovens e tecnologia",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-967-educa-o-jovens-e-tecnologia"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 970,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91733",
+          "titulo_original": "Café Brasil 970 – As Doze Camadas da Personalidade",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-970-as-doze-camadas-da-personalidade/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-98f292a7-8d51-43dc-b068-b2a300d3910c",
+          "guid": "98f292a7-8d51-43dc-b068-b2a300d3910c",
+          "titulo_original": "Café Brasil 970 - As 12 camadas da personalidade",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-970-as-12-camadas-da-personalidade"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 976,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91939",
+          "titulo_original": "Café Brasil 976 – O grande fedor",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-976-o-grande-fedor/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-68dd1f7f-0d28-4e01-85a1-b2cd00eac8cb",
+          "guid": "68dd1f7f-0d28-4e01-85a1-b2cd00eac8cb",
+          "titulo_original": "Café Brasil 976 - O Grande Fedor: Como o Esgoto Salvou a Civilização",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-976-o-grande-fedor"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 977,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91970",
+          "titulo_original": "Café Brasil 977 – Reconhecendo Padrões",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-977-reconhecendo-padroes/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-d7997728-224a-49c8-b5a0-b2d400d27c02",
+          "guid": "d7997728-224a-49c8-b5a0-b2d400d27c02",
+          "titulo_original": "Café Brasil 977 - Reconhecendo padrões: Como separar o improviso da maestria",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-977-reconhecendo-padr-es"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 978,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92005",
+          "titulo_original": "Café Brasil 978 – E agora, José? – Uma fábula sobre pertencimento",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-978-e-agora-jose-uma-fabula-sobre-pertencimento/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-49b0ecd6-3467-4c89-9f15-b2da00ec666d",
+          "guid": "49b0ecd6-3467-4c89-9f15-b2da00ec666d",
+          "titulo_original": "Café Brasil 978 - E agora, José? - Sobre a necessidade de pertencer.",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-978-e-agora-jos-sobre-a-necessidade-de-pertencer"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 979,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92033",
+          "titulo_original": "Café Brasil 979 – Espere o marshmallow",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-979-espere-o-marshmallow/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-88fee2d5-8c2f-455b-bb68-b2e200c4179b",
+          "guid": "88fee2d5-8c2f-455b-bb68-b2e200c4179b",
+          "titulo_original": "Café Brasil 979 - Espere pelo marshmallow - Sobre investir no futuro",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-979-espere-pelo-marshmallow-sobre-investir-no-futuro"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 980,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92056",
+          "titulo_original": "Café Brasil 980  – A Mente-Colmeia",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-980-a-mente-colmeia/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-d39d4f85-87d0-4a57-87c6-b2e80114f458",
+          "guid": "d39d4f85-87d0-4a57-87c6-b2e80114f458",
+          "titulo_original": "Café Brasil 980 - A mente colmeia - Não terceirize seu pensamento",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-980-a-mente-colmeia-n-o-terceirize-seu-pensamento"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 982,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92109",
+          "titulo_original": "Café Brasil 982 – O riso clandestino",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-982-o-riso-clandestino/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-6def2164-7f96-4b9b-a27b-b2f700e1f3d1",
+          "guid": "6def2164-7f96-4b9b-a27b-b2f700e1f3d1",
+          "titulo_original": "Café Brasil 982 - O riso clandestino - Defendendo o direito de incomodar",
+          "url": "https://omny.fm/shows/cafe-brasil/cafe-brasil-982-o-riso-clandestino-defendendo-o-direito-de-incomodar"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 984,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92173",
+          "titulo_original": "Café Brasil 984 – O materialismo estratégico",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-984-o-materialismo-estrategico/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-53ef5d49-6867-4bb4-a495-b305016898e9",
+          "guid": "53ef5d49-6867-4bb4-a495-b305016898e9",
+          "titulo_original": "Café Brasil  984 - O materialismo estrategico - Uma viagem entre aparências e essência",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-984-o-materialismo-estrategico"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 989,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92344",
+          "titulo_original": "Café Brasil 989 – A Infância Sequestrada: Como Se Fabrica a Ignorância em Cores Vibrantes",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-989-a-infancia-sequestrada-como-se-fabrica-a-ignorancia-em-cores-vibrantes/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-0fad5f87-3f0e-44db-81da-b327015b6288",
+          "guid": "0fad5f87-3f0e-44db-81da-b327015b6288",
+          "titulo_original": "Café Brasil 989 - A infância sequestrada - Como Fabricar a Ignorância em Cores Vibrantes",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-989-a-inf-ncia-sequestrada-como-fabricar-a-ignor-ncia-em-cores-vibrantes"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 990,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92386",
+          "titulo_original": "Café Brasil 990 – Bem-vindo ao Tecnofeudalismo – Onde o produto é você.",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-990-bem-vindo-ao-tecnofeudalismo-onde-o-produto-e-voce/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-394c2944-26f0-48ac-bac2-b32f00f40e3b",
+          "guid": "394c2944-26f0-48ac-bac2-b32f00f40e3b",
+          "titulo_original": "Café Brasil 990 - A vida no Tecnofeudalismo - Onde o produto é você",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-990-a-vida-no-tecnofeudalismo-onde-o-produto-voc"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 991,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92417",
+          "titulo_original": "Café Brasil 991 – A arrogância fatal – Podemos controlar tudo?",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-991-a-arrogancia-fatal-podemos-controlar-tudo/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-5998af1e-4766-45e7-a2d6-b33701088e33",
+          "guid": "5998af1e-4766-45e7-a2d6-b33701088e33",
+          "titulo_original": "Café Brasil 991 - A arrogância fatal",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-991-a-arrog-ncia-fatal"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 993,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92465",
+          "titulo_original": "Café Brasil 993 – A liberdade de rir e fazer rir",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-993-a-liberdade-para-rir-e-fazer-rir/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-d048d325-7fa3-4738-b07f-b34400d66102",
+          "guid": "d048d325-7fa3-4738-b07f-b34400d66102",
+          "titulo_original": "Café Brasil 993 - Liberdade de rir e fazer rir",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-993-liberdade-de-rir-e-fazer-rir"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 995,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92532",
+          "titulo_original": "Café Brasil 995 – A Infância Roubada: Crianças, Telas e a Batalha Invisível Dentro de Casa",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-995-a-infancia-roubada-criancas-telas-e-a-batalha-invisivel-dentro-de-casa/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-f66e213d-b9f8-41c2-a2f4-b35300d61a73",
+          "guid": "f66e213d-b9f8-41c2-a2f4-b35300d61a73",
+          "titulo_original": "Café Brasil 995 - A infância roubada",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-995-a-inf-ncia-roubada"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1001,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92752",
+          "titulo_original": "Café Brasil 1001 – A Ilha dos Prazeres",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1001-a-ilha-dos-prazeres/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-561a008b-57bd-4d00-9cc1-b37c00d64f79",
+          "guid": "561a008b-57bd-4d00-9cc1-b37c00d64f79",
+          "titulo_original": "Café Brasil 1001 - A Ilha dos Prazeres - Conectados e solitários",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-1001-a-ilha-dos-prazeres-conectados-e-solit-rios"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1005,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92918",
+          "titulo_original": "Café Brasil 1005 – Guerra cultural – A disputa por hegemonia",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1005-guerra-cultural-a-disputa-por-hegemonia/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-8950ae64-84f9-43bd-ac50-b398013d5603",
+          "guid": "8950ae64-84f9-43bd-ac50-b398013d5603",
+          "titulo_original": "Café Brasil 1005 - A Guerra cultural - A disputa por hegemonia",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-1005-a-guerra-cultural-a-disputa-por-hegemonia"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1011,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93137",
+          "titulo_original": "Café Brasil Expresso 1011 – Tô vivo, porra!",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1011-to-vivo-porra/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-a040469f-eafb-49bb-aa59-b3ca011b2e8e",
+          "guid": "a040469f-eafb-49bb-aa59-b3ca011b2e8e",
+          "titulo_original": "Café Brasil 1011- To vivo porra (Expresso)",
+          "url": "https://omny.fm/shows/cafe-brasil/1011-to-vivo-porra"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1012,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93149",
+          "titulo_original": "Café Brasil Expresso 1012 – Rules for Radicals – Quando a crítica vira artifício",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1012-rules-for-radicals-quando-a-critica-vira-artificio/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-6a381028-2a5f-4771-b794-b3d101010ae0",
+          "guid": "6a381028-2a5f-4771-b794-b3d101010ae0",
+          "titulo_original": "Café Brasil 1012 - Rules for Radicals - Quando a critica vira artificio (Expresso)",
+          "url": "https://omny.fm/shows/cafe-brasil/cafe-brasil-expresso-1012-rules-for-radicals-quando-a-critica-vira-artificio"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1013,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93158",
+          "titulo_original": "Café Brasil Expresso 1013 – O gladiador –  O futuro inalcançável.",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1013-o-gladiador-grandes-quedas-comecam-com-aplausos/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-81de2645-7d3b-4b25-88cb-b3d7012c64da",
+          "guid": "81de2645-7d3b-4b25-88cb-b3d7012c64da",
+          "titulo_original": "Café Brasil 1013 - O gladiador. O futuro inalcançável. (Expresso)",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-expresso-1013-o-gladiador-o-futuro-inalcan-vel"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1014,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93196",
+          "titulo_original": "Café Brasil Expresso 1014 – A banalidade do mal",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1014-a-banalidade-do-mal/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-35bd97b5-08a5-46a9-87db-b3de00b7b4f2",
+          "guid": "35bd97b5-08a5-46a9-87db-b3de00b7b4f2",
+          "titulo_original": "Café Brasil 1014 - A banalidade do mal-Mude, palavras, mude a percepção. (Expresso)",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-expresso-1014-a-banalidade-do-mal-mude-palavras-mude-a-percep-o"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1015,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93201",
+          "titulo_original": "Café Brasil Expresso 1015 – O QI médio do brasileiro. Puxando o país pra baixo.",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1015-o-qi-medio-do-brasileiro-puxando-o-pais-pra-baixo/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-0f84c46c-a145-421e-a8ea-b3e30153542a",
+          "guid": "0f84c46c-a145-421e-a8ea-b3e30153542a",
+          "titulo_original": "Café Brasil 1015 - O QI medio do brasileiro. Puxando o pais pra baixo (Expresso)",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-expresso-1015-o-qi-medio-do-brasileiro-puxando-o-pais-pra-baixo"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1016,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93250",
+          "titulo_original": "Café Brasil 1016 – Um lutador. A vulnerabilidade que nos conecta.",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1016-um-lutador-a-vulnerabilidade-que-nos-conecta/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-96c23680-8c90-4b1e-8ceb-b3eb01526289",
+          "guid": "96c23680-8c90-4b1e-8ceb-b3eb01526289",
+          "titulo_original": "Café Brasil 1016 - Um lutador. A vulnerabilidade que nos conecta (Expresso)",
+          "url": "https://omny.fm/shows/cafe-brasil/cafe-brasil-expresso-1016-um-lutador-a-vulnerabilidade-que-nos-conecta"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1017,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93273",
+          "titulo_original": "Café Brasil 1017 – Idiocracy. O risco de parar de pensar.",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1017-idiocracy-o-risco-de-parar-de-pensar/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-45af8c91-dbef-4f55-a72c-b3f300d51f2b",
+          "guid": "45af8c91-dbef-4f55-a72c-b3f300d51f2b",
+          "titulo_original": "Café Brasil 1017 - Idiocracy. O risco de parar de pensar (Expresso)",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-expresso-1017-idiocracy-o-risco-de-parar-de-pensar"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1018,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93305",
+          "titulo_original": "Café Brasil Expresso 1018 – O Teorema de Bayes – Você e as verdades sagradas.",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1018-o-teorema-de-bayes-voce-e-as-verdades-sagradas/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-e8147faf-6765-4cd7-aaa9-b3f9015b59e0",
+          "guid": "e8147faf-6765-4cd7-aaa9-b3f9015b59e0",
+          "titulo_original": "Café Brasil 1018 - O teorema de Bayes - Você e as verdades sagradas (Expresso)",
+          "url": "https://omny.fm/shows/cafe-brasil/cafe-brasil-expresso-1018-o-teorema-de-bayes"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1019,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93345",
+          "titulo_original": "Café Brasil Expresso 1019 – As visões se clareando",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1019-as-visoes-se-clareando/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-d65509cf-1309-4601-8ccd-b4020105e892",
+          "guid": "d65509cf-1309-4601-8ccd-b4020105e892",
+          "titulo_original": "Café Brasil 1019 - As visões se clareando",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-1019-as-vis-es-se-clareando"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1020,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93361",
+          "titulo_original": "Café Brasil Expresso 1020 – Quando a IA parece pensar. E fingimos que acreditamos.",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1020-quando-a-ia-parece-pensar-e-fingimos-que-acreditamos/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-f4563c62-aa3f-49b3-a643-b40800d47576",
+          "guid": "f4563c62-aa3f-49b3-a643-b40800d47576",
+          "titulo_original": "Café Brasil 1020 - Quando a I.A. parece pensar (Expresso)",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-expresso-1020-quando-a-i-a-parece-pensar"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1021,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93384",
+          "titulo_original": "Café Brasil Expresso 1021 – O novo Frankenstein",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1021-o-novo-frankenstein/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-c5c7a990-512b-4cbc-b85e-b40f00debd35",
+          "guid": "c5c7a990-512b-4cbc-b85e-b40f00debd35",
+          "titulo_original": "Café Brasil 1021 - O novo Frankenstein (Expresso)",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-expresso-1021-o-novo-frankenstein"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1023,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93437",
+          "titulo_original": "Café Brasil Expresso 1023 – A teoria dos quatro discursos",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1023-a-teoria-dos-quatro-discursos/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-382fe3b1-99d9-4a29-a2dc-b4260153126a",
+          "guid": "382fe3b1-99d9-4a29-a2dc-b4260153126a",
+          "titulo_original": "Cafe Brasil 1023 - A teoria dos quatro discursos",
+          "url": "https://omny.fm/shows/cafe-brasil/cafe-brasil-1023-a-teoria-dos-quatro-discursos"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1049,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-95267",
+          "titulo_original": "Café Brasil 1049 – Sapere aude – Ouse saber",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1049-sapere-aude/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-0f9d70af-62a3-472e-8377-b4c5010bf26a",
+          "guid": "0f9d70af-62a3-472e-8377-b4c5010bf26a",
+          "titulo_original": "Café Brasil Expresso 1049 - Sapere aude - Ouse saber.",
+          "url": "https://omny.fm/shows/cafe-brasil/cafe-brasil-expresso-1049-sapere-aude-ouse-saber"
+        }
+      ]
+    },
+    {
+      "programa": "cb",
+      "numero": 1053,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-95413",
+          "titulo_original": "Café Brasil – 1053 – Os dois minutos de ódio",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-1053-os-dois-minutos-de-odio/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cb-22ff072a-55b1-4211-87bd-b4ee01253c49",
+          "guid": "22ff072a-55b1-4211-87bd-b4ee01253c49",
+          "titulo_original": "Café Brasil Expresso 1053 - Os dois minutos de ódio",
+          "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-expresso-1053-os-dois-minutos-de-dio"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 328,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-80441",
+          "titulo_original": "Cafezinho 328 – Lídercast Temporada 16",
+          "url": "https://portal.lucianopires.com.br/cafezinho-328/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-d2fffe65-a97c-4c5b-bd5f-b18f0124b247",
+          "guid": "d2fffe65-a97c-4c5b-bd5f-b18f0124b247",
+          "titulo_original": "Cafezinho 328 - Crimes de Honra",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-328-crimes-de-honra"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 342,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-80697",
+          "titulo_original": "Cafezinho 342 –Tornando aceitável o reprovável",
+          "url": "https://portal.lucianopires.com.br/cafezinho-342-tornando-aceitavel-o-reprovavel/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-7ab63be9-12f8-43c0-b58b-ac9000f6f292",
+          "guid": "7ab63be9-12f8-43c0-b58b-ac9000f6f292",
+          "titulo_original": "Cafezinho 342- Tornando o reprovável aceitável",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-342-tornando-o-reprov-vel-aceit-vel"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 366,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-81183",
+          "titulo_original": "Cafezinho 366 – Dissonância e hipocrisia",
+          "url": "https://portal.lucianopires.com.br/cafezinho-366-sobre-dissonancia-e-hipocrisia/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-628dfc71-e010-4e1e-9fd0-ace500ec3c18",
+          "guid": "628dfc71-e010-4e1e-9fd0-ace500ec3c18",
+          "titulo_original": "Cafezinho 366 – Sobre dissonância e hipocrisia",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-355-disson-ncia-e-hipocrisia"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 367,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-81210",
+          "titulo_original": "Cafezinho 367 – Imunização Cognitiva",
+          "url": "https://portal.lucianopires.com.br/cafezinho-367-a-imunizacao-cognitiva/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-b82614c0-15da-4cf5-bfe3-ace90104db63",
+          "guid": "b82614c0-15da-4cf5-bfe3-ace90104db63",
+          "titulo_original": "Cafezinho 367- A imunizaçao cognitiva",
+          "url": "https://omny.fm/shows/cafe-brasil/luciano-pires-cafezinho-367-a-imuniza-ao-cognitiva"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 393,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-81663",
+          "titulo_original": "Cafezinho 393 – Velhos Ranzinzas",
+          "url": "https://portal.lucianopires.com.br/cafezinho-393-velhos-ranzinzas/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-b095de47-43df-4b4a-a32f-ad4400d71311",
+          "guid": "b095de47-43df-4b4a-a32f-ad4400d71311",
+          "titulo_original": "Cafezinho 393 – Velhos razinzas",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-393-velhos-razinzas"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 461,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-83045",
+          "titulo_original": "Cafezinho 461 – Ouça os negacionistas",
+          "url": "https://portal.lucianopires.com.br/cafezinho-461-ouca-os-negacionistas/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-e0615c5d-64ee-4faa-baa9-ae3100f10a1c",
+          "guid": "e0615c5d-64ee-4faa-baa9-ae3100f10a1c",
+          "titulo_original": "Cafezinho 461 - Ouça os neg@cionistas",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-461-ou-a-os-neg-cionistas"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 503,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-83950",
+          "titulo_original": "Cafezinho 503 – Quantos anos tenho?",
+          "url": "https://portal.lucianopires.com.br/cafezinho-503-quantos-anos-tenho/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-73c09d63-b407-4a36-b426-aec501201935",
+          "guid": "73c09d63-b407-4a36-b426-aec501201935",
+          "titulo_original": "Cafezinho 503 - Quantos anos eu tenho",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-503-quantos-anos-eu-tenho"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 508,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-84042",
+          "titulo_original": "Cafezinho 508 – O mais do mesmo",
+          "url": "https://portal.lucianopires.com.br/cafezinho-508-o-mais-do-mesmo/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-f0024b44-c3ed-4360-986a-aed60112ddc2",
+          "guid": "f0024b44-c3ed-4360-986a-aed60112ddc2",
+          "titulo_original": "Cafezinho 508 - Mais do mesmo",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-508-mais-do-mesmo"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 523,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-84338",
+          "titulo_original": "Cafezinho 523 – O menticídio",
+          "url": "https://portal.lucianopires.com.br/cafezinho-523-o-menticidio/"
+        },
+        {
+          "id": "wp-cb-84351",
+          "titulo_original": "Cafezinho 523 – Pavlov e seus cães",
+          "url": "https://portal.lucianopires.com.br/cafezinho-523-pavlov-e-seus-caes/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-6dd9dcca-43ec-49fc-b044-af0b01112441",
+          "guid": "6dd9dcca-43ec-49fc-b044-af0b01112441",
+          "titulo_original": "Cafezinho 523 - O menticídio",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-523-o-mentic-dio"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 535,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-84550",
+          "titulo_original": "Cafezinho 535 – Milhões de mortos",
+          "url": "https://portal.lucianopires.com.br/cafezinho-535-milhoes-de-mortos/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-9fefecd0-f9e0-484e-b6b2-af3600f5715d",
+          "guid": "9fefecd0-f9e0-484e-b6b2-af3600f5715d",
+          "titulo_original": "Cafezinho 535 - Milhões de m0rt0s",
+          "url": "https://omny.fm/shows/cafe-brasil/audio-luciano-pires-cafezinho-535-milh-es-de-m0rt0"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 552,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-84940",
+          "titulo_original": "Cafezinho 552 – Uma mensagem de ano novo.",
+          "url": "https://portal.lucianopires.com.br/cafezinho-552-uma-mensagem-de-ano-novo/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-8a932f55-4c32-4e79-a43f-af740115a920",
+          "guid": "8a932f55-4c32-4e79-a43f-af740115a920",
+          "titulo_original": "Cafezinho 552- Uma mensagem pro ano novo",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-552-uma-mensagem-pro-ano-novo"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 557,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-85152",
+          "titulo_original": "Cafezinho 557 – Em busca de um sentido II",
+          "url": "https://portal.lucianopires.com.br/cafezinho-557-em-busca-de-um-sentido/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-719fec0b-2117-4383-b510-af9e0174e810",
+          "guid": "719fec0b-2117-4383-b510-af9e0174e810",
+          "titulo_original": "Cafezinho 557 - Em Busca de Sentido",
+          "url": "https://omny.fm/shows/cafe-brasil/audio-luciano-pires-cafezinho-557-em-busca-de-sent"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 558,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-85197",
+          "titulo_original": "Cafezinho 558 – Quem é o seu dono?",
+          "url": "https://portal.lucianopires.com.br/cafezinho-558-quem-e-o-seu-dono/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-7cc74191-ef68-42fc-b24e-afa50101506a",
+          "guid": "7cc74191-ef68-42fc-b24e-afa50101506a",
+          "titulo_original": "Cafezinho 558 - Quem é seu dono",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-558-quem-e-seu-dono"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 561,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-85320",
+          "titulo_original": "Cafezinho 561- Elon Musk é generoso?",
+          "url": "https://portal.lucianopires.com.br/cafezinho-561-elon-musk-e-generoso/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-a73121b2-4712-4ec9-8268-afba0140ae4f",
+          "guid": "a73121b2-4712-4ec9-8268-afba0140ae4f",
+          "titulo_original": "Cafezinho 561 - Elon Musk, o generoso",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-561-elon-musk-o-generoso"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 574,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-85849",
+          "titulo_original": "Cafezinho 574 – Vai dar merd@",
+          "url": "https://portal.lucianopires.com.br/cafezinho-574-vai-dar-merd/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-0eb0b39f-9631-4255-a9d9-b01501015476",
+          "guid": "0eb0b39f-9631-4255-a9d9-b01501015476",
+          "titulo_original": "Cafezinho 574 - Vai dar merda",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-574-vai-dar-merda"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 584,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-86212",
+          "titulo_original": "Cafezinho 584 – Armadilha Emocional",
+          "url": "https://portal.lucianopires.com.br/cafezinho-584-armadilha-emocional/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-e4519f8f-6e30-4871-9737-b0700156768e",
+          "guid": "e4519f8f-6e30-4871-9737-b0700156768e",
+          "titulo_original": "Cafezinho 584 - Armadura Emocional",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-584-armadura-emocional"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 591,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-88072",
+          "titulo_original": "Cafezinho 591 – A máquina de matar",
+          "url": "https://portal.lucianopires.com.br/cafezinho-591-a-maquina-de-matar/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-0b6880dc-d048-48eb-9834-b08c012cd575",
+          "guid": "0b6880dc-d048-48eb-9834-b08c012cd575",
+          "titulo_original": "Cafezinho 591 - A máquina de m@t@r",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-591-a-m-quina-de-m-t-r"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 595,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-88235",
+          "titulo_original": "Cafezinho 595 – Guerra Santa é um oxímoro?",
+          "url": "https://portal.lucianopires.com.br/cafezinho-595-guerra-santa-e-um-oximoro/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-81edb963-a94f-46c3-8302-b0a801517260",
+          "guid": "81edb963-a94f-46c3-8302-b0a801517260",
+          "titulo_original": "Cafezinho 595 - Guerra Santa é oxímoro?",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-595-guerra-santa-ox-moro"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 614,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-88976",
+          "titulo_original": "Cafezinho 614 – Um abismo cultural",
+          "url": "https://portal.lucianopires.com.br/cafezinho-614-um-abismo-cultural/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-b612bfa7-4564-4d8d-b567-b12d0159ade4",
+          "guid": "b612bfa7-4564-4d8d-b567-b12d0159ade4",
+          "titulo_original": "Cafezinho 614 - Abismo cultural",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-614-abismo-cultural"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 652,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91149",
+          "titulo_original": "Cafezinho 652 – Cante. Atue. E Cale a Boca.",
+          "url": "https://portal.lucianopires.com.br/cafezinho-652-cante-atue-e-cale-a-boca/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-5a904144-9113-4515-bb6f-b23701199fac",
+          "guid": "5a904144-9113-4515-bb6f-b23701199fac",
+          "titulo_original": "Cafezinho 652 | Artistas, Entretenham! Ninguém Quer Saber da Sua Opinião Política",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-652-cante-atue-e-cale-a-boca"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 653,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91199",
+          "titulo_original": "Cafezinho 653 – Uma elite que divide ou agrega?",
+          "url": "https://portal.lucianopires.com.br/cafezinho-653-uma-elite-que-divide-ou-agrega/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-e45a1331-a93e-433f-a600-b23e00bb83aa",
+          "guid": "e45a1331-a93e-433f-a600-b23e00bb83aa",
+          "titulo_original": "Cafezinho 653 | Uma elite intelectual que divide ou agrega?",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-653-uma-elite-que-divide-ou-agrega"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 654,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91246",
+          "titulo_original": "Cafezinho 654 – A Sociedade do Espetáculo",
+          "url": "https://portal.lucianopires.com.br/91246-2/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-55bb0437-d6bf-4062-82a4-b24500d41044",
+          "guid": "55bb0437-d6bf-4062-82a4-b24500d41044",
+          "titulo_original": "Cafezinho 654 | A SOCIEDADE DO ESPETÁCULO : Quando a Imagem Substitui a Realidade",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-654-a-sociedade-do-espet-culo"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 655,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91297",
+          "titulo_original": "Cafezinho 655 – Sobre envelhecer e amadurecer",
+          "url": "https://portal.lucianopires.com.br/cafezinho-655-sobre-envelhecer-e-amadurecer/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-383af222-8eb1-44f5-a97e-b24c00f0ee79",
+          "guid": "383af222-8eb1-44f5-a97e-b24c00f0ee79",
+          "titulo_original": "Cafezinho 655 | Envelhecer ou Amadurecer? Descubra a Diferença",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-655-sobre-envelhecer-e-amadurecer"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 656,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91321",
+          "titulo_original": "Cafezinho 656 – O Milagre",
+          "url": "https://portal.lucianopires.com.br/cafezinho-656-o-milagre/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-34aef556-2ccc-436c-8b10-b25000c17d7f",
+          "guid": "34aef556-2ccc-436c-8b10-b25000c17d7f",
+          "titulo_original": "Cafezinho 656 | Como Pequenos Gestos Podem Transformar o Brasil",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-656-o-milagre"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 658,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91411",
+          "titulo_original": "Cafezinho 658 – Cachorro azul não voa",
+          "url": "https://portal.lucianopires.com.br/cafezinho-658-cachorro-azul-nao-voa/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-b522b47a-0d1c-4ab8-8381-b26100ed076d",
+          "guid": "b522b47a-0d1c-4ab8-8381-b26100ed076d",
+          "titulo_original": "Cafézinho 658 | Cachorro Azul Não Voa! Desenvolvendo um Pensamento Crítico em Tempos de Fake News",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-658-cachorro-azul-n-o-voa"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 659,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91449",
+          "titulo_original": "Cafezinho 659 – O deus que falhou",
+          "url": "https://portal.lucianopires.com.br/cafezinho-659-o-deus-que-falhou/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-488844b5-5666-4dbb-b60f-b26800f538b6",
+          "guid": "488844b5-5666-4dbb-b60f-b26800f538b6",
+          "titulo_original": "Cafezinho 659 | Quando a Ideologia Entra em Colapso | O Deus Que Falhou",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-659-o-deus-que-falhou"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 660,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91493",
+          "titulo_original": "Cafezinho 660 – Estado Mimo",
+          "url": "https://portal.lucianopires.com.br/cafezinho-660-estado-mimo/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-9be7537b-7bfd-48fa-946f-b26f011b1861",
+          "guid": "9be7537b-7bfd-48fa-946f-b26f011b1861",
+          "titulo_original": "Cafezinho 660 | O Custo de uma Geração Mimada | Estado MIMO",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-660-estado-mimo"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 661,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91537",
+          "titulo_original": "Cafezinho 661 – A prisão do pensamento",
+          "url": "https://portal.lucianopires.com.br/cafezinho-661-a-prisao-do-pensamento/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-3798876c-a142-448e-a4c2-b27800f3322f",
+          "guid": "3798876c-a142-448e-a4c2-b27800f3322f",
+          "titulo_original": "Cafezinho 661 | Como Escapar da PRISÃO DO PENSAMENTO",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-661-a-pris-o-do-pensamento"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 662,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91560",
+          "titulo_original": "Cafezinho 662 – Sobre quem se acha",
+          "url": "https://portal.lucianopires.com.br/91560-2/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-8191d6b7-3e71-412c-b2c7-b27f00e255e8",
+          "guid": "8191d6b7-3e71-412c-b2c7-b27f00e255e8",
+          "titulo_original": "Cafezinho 662 | BOVARISMO: Quando a Arrogância Vira Doença",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-662-sobre-quem-se-acha"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 663,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91592",
+          "titulo_original": "Cafezinho 663 – Totalitarismo e Liberdade Digital",
+          "url": "https://portal.lucianopires.com.br/cafezinho-663-totalitaismo-e-liberdade-digital/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-2769b25b-6047-4806-bd8c-b2840128d4ed",
+          "guid": "2769b25b-6047-4806-bd8c-b2840128d4ed",
+          "titulo_original": "Cafezinho 663 | Você Já É Escravo Digital e Ainda Não Percebeu",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-663-totalitarismo-e-liberdade-digital"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 664,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91628",
+          "titulo_original": "Cafezinho 664 – E se você disser não?",
+          "url": "https://portal.lucianopires.com.br/cafezinho-664-e-se-voce-disser-nao/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-be72e969-17c7-4b52-b947-b28b00d69736",
+          "guid": "be72e969-17c7-4b52-b947-b28b00d69736",
+          "titulo_original": "Cafezinho 664 | E Se Você Disser Não? A Coragem de Enfrentar a Falsa Unanimidade",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-664-e-se-voc-disser-n-o"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 665,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91667",
+          "titulo_original": "Cafezinho 665 – A classe dos inúteis",
+          "url": "https://portal.lucianopires.com.br/cafezinho-665-a-classe-dos-inuteis/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-0c0ea930-5df9-4e9b-b188-b29200f64add",
+          "guid": "0c0ea930-5df9-4e9b-b188-b29200f64add",
+          "titulo_original": "Cafezinho 665 | O Fim do Trabalho e a Classe dos Inúteis",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-665-a-classe-dos-in-teis"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 666,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91696",
+          "titulo_original": "Cafezinho 666 – A besta",
+          "url": "https://portal.lucianopires.com.br/cafezinho-666-a-besta/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-2ca8ae8b-34b0-4bd8-97d2-b299011483b7",
+          "guid": "2ca8ae8b-34b0-4bd8-97d2-b299011483b7",
+          "titulo_original": "Cafezinho 666 | A Besta: Ignorância, Manipulação e o Sistema que nos Devora",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-666-a-besta"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 667,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91726",
+          "titulo_original": "Cafezinho 667 – Sobreviva à Tempestade Informativa",
+          "url": "https://portal.lucianopires.com.br/cafezinho-667-sobreviva-a-tempestade-informativa/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-7159061f-0f9a-4ba9-9f52-b2a000d3c005",
+          "guid": "7159061f-0f9a-4ba9-9f52-b2a000d3c005",
+          "titulo_original": "Cafezinho 667 | Como Sobreviver à Tempestade Informativa",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-667-sobreviva-tempestade-informativa"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 668,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91766",
+          "titulo_original": "Cafezinho 668 – O fenômeno do Fandom",
+          "url": "https://portal.lucianopires.com.br/cafezinho-668-o-fenomeno-do-fandom/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-b15c448f-c99e-41f8-98c8-b2a7010b2cc2",
+          "guid": "b15c448f-c99e-41f8-98c8-b2a7010b2cc2",
+          "titulo_original": "Cafezinho 668 | O Fenômeno do Fandom: Amor, Tribos e Identidade",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-668-o-fen-meno-do-fandom"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 669,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91811",
+          "titulo_original": "Cafezinho 669 – Sexo por Wifi",
+          "url": "https://portal.lucianopires.com.br/cafezinho-669-sexo-por-wifi/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-50009c9d-21e9-4c30-a157-b2ae01201985",
+          "guid": "50009c9d-21e9-4c30-a157-b2ae01201985",
+          "titulo_original": "Cafezinho 669 | Sexo por Wi-Fi: Conexão ou Desconexão Humana?",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-669-sexo-por-wifi"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 670,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91840",
+          "titulo_original": "Cafezinho 670 – Trabalhar pra quê?",
+          "url": "https://portal.lucianopires.com.br/cafezinho-670-trabalhar-pra-que/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-eac085a7-fbbf-4743-ba7a-b2b50101f762",
+          "guid": "eac085a7-fbbf-4743-ba7a-b2b50101f762",
+          "titulo_original": "Cafezinho 670 | Trabalhar Pra Quê? Repensando o Sentido do Trabalho",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-670-trabalhar-pra-qu"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 672,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91908",
+          "titulo_original": "Cafezinho 672 – Um velho roqueiro",
+          "url": "https://portal.lucianopires.com.br/cafezinho-672-um-velho-roqueiro/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-d01f944d-473f-415d-b6ae-b2c3010372c2",
+          "guid": "d01f944d-473f-415d-b6ae-b2c3010372c2",
+          "titulo_original": "Cafezinho 672 | O Rock Acabou? Roqueiros, Política e a Rebeldia Perdida",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-672-um-velho-roqueiro"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 673,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91934",
+          "titulo_original": "Cafezinho 673 – A guerra da China",
+          "url": "https://portal.lucianopires.com.br/91934-2/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-a10b8dd0-ffe0-46a7-b16e-b2ca0124e4c4",
+          "guid": "a10b8dd0-ffe0-46a7-b16e-b2ca0124e4c4",
+          "titulo_original": "Cafezinho 673 | A GUERRA DA CHINA: TikTok Expõe os Bastidores das Marcas de Luxo",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-673-a-guerra-da-china"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 678,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92085",
+          "titulo_original": "Cafezinho 678 – Doisladismo – Canalhice ou ignorância?",
+          "url": "https://portal.lucianopires.com.br/92085-2/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-1798b252-7b5c-446d-b54c-b2ee00033eee",
+          "guid": "1798b252-7b5c-446d-b54c-b2ee00033eee",
+          "titulo_original": "Cafezinho 678 - O Doisladismo - Canalhice ou ignorância?",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-678-o-doisladismo-canalhice-ou-ignor-ncia"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 680,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92143",
+          "titulo_original": "Cafezinho 680 – O Salário Emocional – De Sobremesa à Refeição Principal",
+          "url": "https://portal.lucianopires.com.br/cafezinho-680-o-salario-emocional-de-sobremesa-a-refeicao-principal/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-ad1be768-cdef-455a-9b94-b2fc00b7100b",
+          "guid": "ad1be768-cdef-455a-9b94-b2fc00b7100b",
+          "titulo_original": "Cafezinho 680 - O Salário Emocional",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-680-o-sal-rio-emocional"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 690,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92456",
+          "titulo_original": "Cafezinho 690 – O Julgamento de Bolsonaro: Torre, Praça e a Luta pelo Legado da Legitimidade",
+          "url": "https://portal.lucianopires.com.br/cafezinho-690-o-julgamento-de-bolsonaro-torre-praca-e-a-luta-pelo-legado-da-legitimidade/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-7919a5bc-daf7-4215-9b78-b34100e691b9",
+          "guid": "7919a5bc-daf7-4215-9b78-b34100e691b9",
+          "titulo_original": "Cafezinho 690 - O Julgamento de Jair - Torre, Praça e a Luta pelo Legado da Legitimidade",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-690-o-julgamento-de-jair-torre-pra-a-e-a-luta-pelo-legado-da-legitimidade"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 691,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92496",
+          "titulo_original": "Cafezinho 691 – O Salário Emocional: de sobremesa a prato principal",
+          "url": "https://portal.lucianopires.com.br/cafezinho-691-o-salario-emocional-de-sobremesa-a-prato-principal/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-5fcfe194-ae51-4a0c-8f6b-b34800fea03a",
+          "guid": "5fcfe194-ae51-4a0c-8f6b-b34800fea03a",
+          "titulo_original": "Cafezinho 691 - O Salário Emocional ",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-691-o-sal-rio-emocional"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 695,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92623",
+          "titulo_original": "Cafezinho 695 – A Pequena Via e a Lógica da Acumulação",
+          "url": "https://portal.lucianopires.com.br/cafezinho-695-a-pequena-via-e-a-logica-da-acumulacao/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-3cee15ac-be81-4857-8229-b36400d1ff9f",
+          "guid": "3cee15ac-be81-4857-8229-b36400d1ff9f",
+          "titulo_original": "Cafezinho 695 - A lógica da acumulação- Ou soma ou desmorona",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-695-a-l-gica-da-acumula-o-ou-soma-ou-desmorona"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 705,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93007",
+          "titulo_original": "Cafezinho 705 – A aristocracia dos algoritmos – Os idiotas dominaram o mundo",
+          "url": "https://portal.lucianopires.com.br/cafezinho-705-a-aristocracia-dos-algoritmos-os-idiotas-dominaram-o-mundo/"
+        },
+        {
+          "id": "wp-cb-93069",
+          "titulo_original": "Cafezinho 705 – Made In Paraguay",
+          "url": "https://portal.lucianopires.com.br/cafezinho-705-made-in-paraguay/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-c97da887-9242-4a7d-b848-b3aa00ce1bbf",
+          "guid": "c97da887-9242-4a7d-b848-b3aa00ce1bbf",
+          "titulo_original": "Cafezinho 705 - A aristocracia dos algoritmos - Os idiotas dominaram o mundo?",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-705-a-aristocracia-dos-algoritmos-os-idiotas-dominaram-o-mundo"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 706,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93041",
+          "titulo_original": "Cafezinho 706 – Por aqui o crime compensa",
+          "url": "https://portal.lucianopires.com.br/cafezinho-706-por-aqui-o-crime-compensa/"
+        },
+        {
+          "id": "wp-cb-93100",
+          "titulo_original": "Cafezinho 706 – Pare de se enganar. Começando pelas palavras.",
+          "url": "https://portal.lucianopires.com.br/cafezinho-706-pare-de-se-enganar-comecando-pelas-palavras/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-e9de266d-0faf-489d-b3b2-b3b1011d1be7",
+          "guid": "e9de266d-0faf-489d-b3b2-b3b1011d1be7",
+          "titulo_original": "Cafezinho 706 - Por aqui o crime compensa",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-706-por-aqui-o-crime-compensa"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 707,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-93140",
+          "titulo_original": "Cafezinho 707 – Caiu de Maduro.",
+          "url": "https://portal.lucianopires.com.br/cafezinho-707-caiu-de-maduro/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-b803d692-9328-48bb-bb0b-b3b80109358b",
+          "guid": "b803d692-9328-48bb-bb0b-b3b80109358b",
+          "titulo_original": "Cafezinho 707 - Made in Paraguay",
+          "url": "https://omny.fm/shows/cafe-brasil/cafezinho-707-made-in-paraguay"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 726,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-94722",
+          "titulo_original": "Cafezinho 726 – Na maior feira de educação da América Latina",
+          "url": "https://portal.lucianopires.com.br/cafezinho-726-na-maior-feira-de-educacao-da-america-latina/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-2dc415f4-8ad8-4101-8b78-b44500bf883c",
+          "guid": "2dc415f4-8ad8-4101-8b78-b44500bf883c",
+          "titulo_original": "Cafezinho 726 - Nosso estande na maior feira de educação",
+          "url": "https://omny.fm/shows/cafezinho/cafezinho-726-nosso-estande-na-maior-feira-de-educa-o"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 732,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-94894",
+          "titulo_original": "Cafezinho 732 – O teu fracasso é um Sucesso",
+          "url": "https://portal.lucianopires.com.br/cafezinho-732-a-diferenca-entre-fracasso-e-sucesso/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-1e740c82-6382-4b80-b1f2-b46e012bd1ff",
+          "guid": "1e740c82-6382-4b80-b1f2-b46e012bd1ff",
+          "titulo_original": "Cafezinho 732 - Teu Fracasso é um Sucesso",
+          "url": "https://omny.fm/shows/cafezinho/cafezinho-732-teu-fracasso-um-sucesso"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 734,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-94960",
+          "titulo_original": "Cafezinho 734 – Pra quem você aponta o dedo?",
+          "url": "https://portal.lucianopires.com.br/cafezinho-734-pra-quem-voce-aponta-o-dedo/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-b701adeb-6809-4a2b-bf60-b47c01476b07",
+          "guid": "b701adeb-6809-4a2b-bf60-b47c01476b07",
+          "titulo_original": "Cafezinho 734 - Para quem você aponta o dedo?",
+          "url": "https://omny.fm/shows/cafezinho/cafezinho-734-para-quem-voc-aponta-o-dedo"
+        }
+      ]
+    },
+    {
+      "programa": "cz",
+      "numero": 749,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-95383",
+          "titulo_original": "Cafezinho 749 – A liberdade que só aparece depois da disciplina",
+          "url": "https://portal.lucianopires.com.br/cafezinho-749-a-liberdade-que-so-aparece-depois-da-disciplina/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-cz-6e3a44d8-9305-46e9-9a43-b4e50127282e",
+          "guid": "6e3a44d8-9305-46e9-9a43-b4e50127282e",
+          "titulo_original": "Cafezinho 749 - A liberdade só depois da disciplina",
+          "url": "https://omny.fm/shows/cafezinho/cafezinho-749-a-liberdade-s-depois-da-disciplina"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 17,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-26348",
+          "titulo_original": "LíderCast 017 – Ozires Silva 2",
+          "url": "https://portal.lucianopires.com.br/lidercast-017-ozires-silva-2/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-1d2b422d-457f-4614-99a1-b14e016be2f6",
+          "guid": "1d2b422d-457f-4614-99a1-b14e016be2f6",
+          "titulo_original": "LíderCast 017 - Ozires Silva Part.2",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-017-ozires-silva-part-2"
+        },
+        {
+          "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/tcca48/LiderCast_017_-_Ozires_Silva_part_2.mp3",
+          "guid": "http://lucianopires.podbean.com/mf/feed/tcca48/LiderCast_017_-_Ozires_Silva_part_2.mp3",
+          "titulo_original": "LíderCast 017 – Ozires Silva 2",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-017-ozires-silva-2"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 33,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-27135",
+          "titulo_original": "LíderCast 033 – Edrey Momo",
+          "url": "https://portal.lucianopires.com.br/lidercast-33-edrey-momo/"
+        },
+        {
+          "id": "wp-cb-91436",
+          "titulo_original": "LíderCast 033 – Edrey Momo – Revisitado",
+          "url": "https://portal.lucianopires.com.br/lidercast-033-edrey-momo-revisitado/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-4c24fd88-1d75-45f6-b4ce-b264014d89cf",
+          "guid": "4c24fd88-1d75-45f6-b4ce-b264014d89cf",
+          "titulo_original": "LíderCast 033 - Edrey Momo - Revisitado",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-033-edrey-momo-revisitado"
+        },
+        {
+          "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/gck2uz/LiderCast_033_-_Edrey_Momo.mp3",
+          "guid": "http://lucianopires.podbean.com/mf/feed/gck2uz/LiderCast_033_-_Edrey_Momo.mp3",
+          "titulo_original": "LíderCast 033 – Edrey Momo",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-033-edrey-momo"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 40,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-27142",
+          "titulo_original": "LíderCast 040 – Leo Lins",
+          "url": "https://portal.lucianopires.com.br/lidercast-40-leo-lins/"
+        },
+        {
+          "id": "wp-cb-92137",
+          "titulo_original": "LíderCast 40 Revisitado – Léo Lins",
+          "url": "https://portal.lucianopires.com.br/lidercast-40-revisitado-leo-lins/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-ff64ed68-3ad0-4d92-b1c7-b2f90159f8d1",
+          "guid": "ff64ed68-3ad0-4d92-b1c7-b2f90159f8d1",
+          "titulo_original": "LíderCast 040 - Léo Lins revisitado",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-040-l-o-lins-revisitado"
+        },
+        {
+          "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/2zqatt/LiderCast_040_-_Leo_Lins.mp3",
+          "guid": "http://lucianopires.podbean.com/mf/feed/2zqatt/LiderCast_040_-_Leo_Lins.mp3",
+          "titulo_original": "LíderCast 040 – Leo Lins",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-040-leo-lins"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 50,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-39278",
+          "titulo_original": "LíderCast 050 – Bia Pacheco",
+          "url": "https://portal.lucianopires.com.br/lidercast-050-bia-pacheco/"
+        },
+        {
+          "id": "wp-cb-87307",
+          "titulo_original": "LíderCast 50 Revisitado – Bia Pacheco",
+          "url": "https://portal.lucianopires.com.br/lidercast-50-revisitado-bia-pacheco/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-91ab9780-9ce4-4004-b962-b07b00cc7356",
+          "guid": "91ab9780-9ce4-4004-b962-b07b00cc7356",
+          "titulo_original": "LíderCast 050 - Bia Pacheco revisitado",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-050-bia-pacheco-revisitado"
+        },
+        {
+          "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/naje34/LiderCast_050_Bia_Pacheco.m4a",
+          "guid": "http://lucianopires.podbean.com/mf/feed/naje34/LiderCast_050_Bia_Pacheco.m4a",
+          "titulo_original": "LíderCast 050 – Bia Pacheco",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-050-bia-pacheco"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 70,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-47952",
+          "titulo_original": "LíderCast 070 – Alexandre Barroso",
+          "url": "https://portal.lucianopires.com.br/lidercast-070-alexandre-barroso/"
+        },
+        {
+          "id": "wp-cb-86192",
+          "titulo_original": "LíderCast 70 – Alexandre Barroso – Revisitado",
+          "url": "https://portal.lucianopires.com.br/lidercast-70-alexandre-barroso-revisitado/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-c658b193-d79f-4112-b235-b3cc01177d4e",
+          "guid": "c658b193-d79f-4112-b235-b3cc01177d4e",
+          "titulo_original": "LíderCast 070 - Alexandre Barroso revisitado",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-070-alexandre-barroso-revisitado"
+        },
+        {
+          "id": "rss-lc-798cde6a-7611-4da4-9bb5-b05601040bc4",
+          "guid": "798cde6a-7611-4da4-9bb5-b05601040bc4",
+          "titulo_original": "LiderCast 070 - Alexandre Barroso revisitado",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-070-alexandre-barroso-revisitado"
+        },
+        {
+          "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/y7267u/LiderCast_070_Alexandre_Barroso_1_.m4a",
+          "guid": "http://lucianopires.podbean.com/mf/feed/y7267u/LiderCast_070_Alexandre_Barroso_1_.m4a",
+          "titulo_original": "LíderCast 070 – Alexandre Barroso",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-070-alexandre-barroso"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 100,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-59489",
+          "titulo_original": "LíderCast 100 – Neide Santos",
+          "url": "https://portal.lucianopires.com.br/licercast-100-neide-santos/"
+        },
+        {
+          "id": "wp-cb-86012",
+          "titulo_original": "LíderCast 100 – Neide dos Santos – Revisitado",
+          "url": "https://portal.lucianopires.com.br/lidercast-100-neide-dos-santos-revisitado/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-93b6b945-3173-4984-b4ec-b02f00edc55b",
+          "guid": "93b6b945-3173-4984-b4ec-b02f00edc55b",
+          "titulo_original": "LíderCast 100 - Neide dos Santos Revisitado",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-100-neide-dos-santos-revisitado"
+        },
+        {
+          "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/bwr5bx/LiderCast_100_Neide_dos_Santos.m4a",
+          "guid": "http://lucianopires.podbean.com/mf/feed/bwr5bx/LiderCast_100_Neide_dos_Santos.m4a",
+          "titulo_original": "LíderCast 100 – Neide Santos",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-100-neide-santos"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 173,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-76129",
+          "titulo_original": "LíderCast 173 – Henrique Prata",
+          "url": "https://portal.lucianopires.com.br/lidercast-173-henrique-prata/"
+        },
+        {
+          "id": "wp-cb-93096",
+          "titulo_original": "LíderCast 173 – Henrique Prata – Revisitado",
+          "url": "https://portal.lucianopires.com.br/lidercast-173-henrique-prata-revisitado/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-b82be817-1d4a-480b-ba46-b3bc0142abac",
+          "guid": "b82be817-1d4a-480b-ba46-b3bc0142abac",
+          "titulo_original": "LíderCast 173 - Henrique Prata - Revisitado",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-173-henrique-prata-revisitado"
+        },
+        {
+          "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/ruvwaj/LiderCast_173_-_Henrique_Prata_Clean_.m4a",
+          "guid": "http://lucianopires.podbean.com/mf/feed/ruvwaj/LiderCast_173_-_Henrique_Prata_Clean_.m4a",
+          "titulo_original": "LíderCast 173 – Henrique Prata",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-173-henrique-prata"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 181,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-76570",
+          "titulo_original": "LíderCast 181 – Christian Gurtner",
+          "url": "https://portal.lucianopires.com.br/lidercast-181-christian-gurtner/"
+        },
+        {
+          "id": "wp-cb-93388",
+          "titulo_original": "LíderCast 181 – Christian Gurtner – Revisitado",
+          "url": "https://portal.lucianopires.com.br/lidercast-181-christian-gurtner-revisitado/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-19f84351-8ed5-4b86-af1e-b40c016238e9",
+          "guid": "19f84351-8ed5-4b86-af1e-b40c016238e9",
+          "titulo_original": "LíderCast 181 - Christian Gurtner - Revisitado",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-181-christian-gurtner-revisitado"
+        },
+        {
+          "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/66zjis/LiderCast_181_-_Christian_Gurtner.m4a",
+          "guid": "http://lucianopires.podbean.com/mf/feed/66zjis/LiderCast_181_-_Christian_Gurtner.m4a",
+          "titulo_original": "LíderCast 181 – Christian Gurtner",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-181-christian-gurtner"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 182,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-76640",
+          "titulo_original": "LíderCast 182 – Alexis Fonteyne",
+          "url": "https://portal.lucianopires.com.br/lidercast-182-alexis-fontaine/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/6k5n5x/LiderCast_182_-_Alexis_Fontaine.m4a",
+          "guid": "http://lucianopires.podbean.com/mf/feed/6k5n5x/LiderCast_182_-_Alexis_Fontaine.m4a",
+          "titulo_original": "LíderCast 182 – Alexis Fontaine",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-182-alexis-fontaine"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 208,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-80505",
+          "titulo_original": "LíderCast 208 – Alon Lavi",
+          "url": "https://portal.lucianopires.com.br/lidercast-208-alon-lavi/"
+        },
+        {
+          "id": "wp-cb-93065",
+          "titulo_original": "LíderCast 208 – Alon Lavi – Ex-Cônsul de Israel em São Paulo – Revisitado",
+          "url": "https://portal.lucianopires.com.br/lidercast-208-alon-lavi-ex-consul-de-israel-em-sao-paulo-revisitado/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-39c64c9f-162d-441b-8674-b3b700d29085",
+          "guid": "39c64c9f-162d-441b-8674-b3b700d29085",
+          "titulo_original": "LíderCast 208 - Alon Lavi - Ex-Cônsul de Israel em São Paulo - Revisitado",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-208-alon-lavi-revisitado"
+        },
+        {
+          "id": "rss-lc-63924790-e26f-42ed-be31-ac7001322050",
+          "guid": "63924790-e26f-42ed-be31-ac7001322050",
+          "titulo_original": "LiderCast 208 - Alon Lavi",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-208-alon-lavi"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 213,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-80714",
+          "titulo_original": "LíderCast 213 – Brunna Farizel e Lucas Moreira",
+          "url": "https://portal.lucianopires.com.br/lidercast-213-brunna-farizel-e-lucas-moreira/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-a9df442c-bbad-4843-9818-ac93012ff9b6",
+          "guid": "a9df442c-bbad-4843-9818-ac93012ff9b6",
+          "titulo_original": "LiderCast 213 - Brunna Farizel e Lucas Moreira-adv",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-213-brunna-farizel-e-lucas-moreira-adv"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 218,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91481",
+          "titulo_original": "LíderCast 218 – César Menotti revisitado",
+          "url": "https://portal.lucianopires.com.br/lidercast-218-cesar-menotti-revisitado/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-ebdffbec-9b55-42c0-a089-b26d01721e97",
+          "guid": "ebdffbec-9b55-42c0-a089-b26d01721e97",
+          "titulo_original": "LíderCast 218 - Cesar Menotti revisitado",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-218-cesar-menotti-revisitado"
+        },
+        {
+          "id": "rss-lc-d1060b5e-b1f9-4c3e-a653-acd900dc7278",
+          "guid": "d1060b5e-b1f9-4c3e-a653-acd900dc7278",
+          "titulo_original": "LíderCast 218 - Cesar Menotti",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/218-lidercast-cesar-menotti"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 220,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91394",
+          "titulo_original": "LíderCast 220 – Ilona Becskeházy revisitado",
+          "url": "https://portal.lucianopires.com.br/lidercast-220-ilona-becskehazy-revisitado/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-f53d88b4-05a5-450e-95f8-b26000cd20d7",
+          "guid": "f53d88b4-05a5-450e-95f8-b26000cd20d7",
+          "titulo_original": "LíderCast 220 - Ilona Becskeházy revisitado",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-220-ilona-becskehazy-revisitado"
+        },
+        {
+          "id": "rss-lc-6be71fe4-d3e3-4e92-b680-ae22015287bd",
+          "guid": "6be71fe4-d3e3-4e92-b680-ae22015287bd",
+          "titulo_original": "LíderCast 220 - Ilona Becskehazy",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/220-lidercast-ilona-becskehazy"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 226,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-82967",
+          "titulo_original": "LíderCast 226 – Leticia Zamperlini e Cristian Lohbauer",
+          "url": "https://portal.lucianopires.com.br/lidercast-227-leticia-zamperlini-e-cristian-lohbauer/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-699295c7-a233-41b4-9e9e-ae22015d6204",
+          "guid": "699295c7-a233-41b4-9e9e-ae22015d6204",
+          "titulo_original": "LiderCast 226 - Leticia Zamperlini e Christian Lohbauer",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-227-leticia-zamperlini-e-christian-lohba"
+        },
+        {
+          "id": "rss-lc-50e7d419-e6d3-41db-b1c1-ae220159b265",
+          "guid": "50e7d419-e6d3-41db-b1c1-ae220159b265",
+          "titulo_original": "LíderCast  226 - Antonio Chaker",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-226-antonio-chaker"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 234,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-83318",
+          "titulo_original": "LíderCast 234 – Danilo Cavalcante",
+          "url": "https://portal.lucianopires.com.br/lidercast-244-danilo-cavalcante/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-d399c52c-2eb0-4211-99bb-ae5a0127eec2",
+          "guid": "d399c52c-2eb0-4211-99bb-ae5a0127eec2",
+          "titulo_original": "LiderCast 234 - Danilo Cavalcanti",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-234-danilo-cavalcanti"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 244,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-84436",
+          "titulo_original": "LíderCast 244 – José Otávio Machado Menten",
+          "url": "https://portal.lucianopires.com.br/lidercast-244-jose-otavio-machado-menten/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-06a00f0b-c2bc-4cda-ae80-af1f00ea82e4",
+          "guid": "06a00f0b-c2bc-4cda-ae80-af1f00ea82e4",
+          "titulo_original": "LíderCast 244 - Jose Otavio Menten",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-244-jose-otavio-menten"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 249,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-84580",
+          "titulo_original": "LíderCast 249 – Dom Lancelloti",
+          "url": "https://portal.lucianopires.com.br/lidercast-249-dom-lancelloti/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-f3f22793-bb14-4b3f-a118-af3c00dbe470",
+          "guid": "f3f22793-bb14-4b3f-a118-af3c00dbe470",
+          "titulo_original": "LíderCast 249 - Dom Lancelotti",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-249-dom-lancelotti"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 255,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-84978",
+          "titulo_original": "LíderCast 255 – Maurício Nunes (A Toca do Lobo)",
+          "url": "https://portal.lucianopires.com.br/lidercast-255-mauricio-nunes-a-toca-do-lobo/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-bcdc335f-9a4a-4368-9daf-af7a01242bbf",
+          "guid": "bcdc335f-9a4a-4368-9daf-af7a01242bbf",
+          "titulo_original": "LiderCast 255 - Mauricio Nunes",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-255-mauricio-nunes"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 258,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-85103",
+          "titulo_original": "LíderCast 258 – Alexis Fonteyne III",
+          "url": "https://portal.lucianopires.com.br/lidercast-258-alexis-fontaine-iii/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-6ed40ec2-a133-4418-bdd4-af93017255cb",
+          "guid": "6ed40ec2-a133-4418-bdd4-af93017255cb",
+          "titulo_original": "LiderCast 258 - Alexis Fonteyne",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-258-alexis-fontaine"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 261,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-85223",
+          "titulo_original": "LíderCast 261 – Paula Schmitt",
+          "url": "https://portal.lucianopires.com.br/lidercast-261-paula-schmitt/"
+        },
+        {
+          "id": "wp-cb-94740",
+          "titulo_original": "LíderCast 261 – Paula Schmitt – Revisitado",
+          "url": "https://portal.lucianopires.com.br/lidercast-261-paula-schmitt-revisitado/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-c6f7d70b-7cfa-49b0-b5f8-b44b00d4929a",
+          "guid": "c6f7d70b-7cfa-49b0-b5f8-b44b00d4929a",
+          "titulo_original": "LíderCast 261 - Paula Schmitt - Revisitado",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-261-paula-schmitt-revisitado"
+        },
+        {
+          "id": "rss-lc-6d5439c6-be7b-4d4a-87b2-afa900d28e32",
+          "guid": "6d5439c6-be7b-4d4a-87b2-afa900d28e32",
+          "titulo_original": "LíderCast 261 - Paula Schmitt",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-261-paula-schmitt"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 272,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-85667",
+          "titulo_original": "LíderCast 272 – Claudia Riecken",
+          "url": "https://portal.lucianopires.com.br/lidercast-272-claudia-riecken/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-551e891b-4141-41f9-aee2-aff600f56e43",
+          "guid": "551e891b-4141-41f9-aee2-aff600f56e43",
+          "titulo_original": "LÍderCast 272 - Claudia Reicken",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-272-claudia-reicken"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 285,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-86239",
+          "titulo_original": "LíderCast 285 – Cláudio Tomanini",
+          "url": "https://portal.lucianopires.com.br/lidercast-285-claudio-tomanini/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-32febe31-a8a2-4b33-99a4-b05e01518d78",
+          "guid": "32febe31-a8a2-4b33-99a4-b05e01518d78",
+          "titulo_original": "LíderCast 285 - Claudio Tomanini_",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-285-claudio-tomanini"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 297,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-88349",
+          "titulo_original": "LíderCast 297 – Dr. Francisco Cardoso",
+          "url": "https://portal.lucianopires.com.br/lidercast-297-dr-francisco-cardoso/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-c2cd485f-8f97-4fb5-92bf-b0b9013eb0da",
+          "guid": "c2cd485f-8f97-4fb5-92bf-b0b9013eb0da",
+          "titulo_original": "LíderCast 297 - Francisco Cardoso",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-297-francisco-cardoso"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 336,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-90042",
+          "titulo_original": "LíderCast 336 – Roberto Rodrigues",
+          "url": "https://portal.lucianopires.com.br/lidercast-336-roberto-rodrigues/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-2e835198-4965-42f4-a437-b1e100e93450",
+          "guid": "2e835198-4965-42f4-a437-b1e100e93450",
+          "titulo_original": "LíderCast 336 - Especial Andav - Roberto Rodrigues",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-336-roberto-rodrigues"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 347,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91106",
+          "titulo_original": "LíderCast 347 – Especial Andav – Roberta Alves e Antonio Neto",
+          "url": "https://portal.lucianopires.com.br/lidercast-347-especial-andav-roberta-alves-e-antonio-neto/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-b0216d47-a90f-4a0c-993a-b22f00dd3e6b",
+          "guid": "b0216d47-a90f-4a0c-993a-b22f00dd3e6b",
+          "titulo_original": "LÍderCast 347 - Roberta Alves e Antonio Neto",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-347-roberta-alves-e-antonio-neto-final"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 353,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91370",
+          "titulo_original": "LíderCast 353 – Gustavo Ferreira",
+          "url": "https://portal.lucianopires.com.br/lidercast-353-gustavo-ferreira/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-2cc0e2fe-49fc-487d-b120-b25b0106a588",
+          "guid": "2cc0e2fe-49fc-487d-b120-b25b0106a588",
+          "titulo_original": "LíderCast 353 | Dominando os Gatilhos Mentais para Vendas e Persuasão | Gustavo Ferreira",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-353-gustavo-ferreira"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 355,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91541",
+          "titulo_original": "LíderCast 355 – Willians Fiori",
+          "url": "https://portal.lucianopires.com.br/lidercast-355-willians-fiori/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-22b5eb25-12e1-418c-8e83-b2780108c96e",
+          "guid": "22b5eb25-12e1-418c-8e83-b2780108c96e",
+          "titulo_original": "LíderCast 355 | Como a Inovação Está Redefinindo o Envelhecimento | Willians Fiori",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-355-willians-fiori"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 356,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91585",
+          "titulo_original": "LíderCast 356 – Marcelo Ciccone",
+          "url": "https://portal.lucianopires.com.br/lidercast-356-marcelo-ciccone/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-5b4071b2-e252-46af-80db-b28300d6f41b",
+          "guid": "5b4071b2-e252-46af-80db-b28300d6f41b",
+          "titulo_original": "LíderCast 356 | Ele Criou uma Nova Forma de Dar Crédito – Marcelo Ciccone",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-356-marcelo-ciccone"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 357,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91620",
+          "titulo_original": "LíderCast 357 – Silvio Grimaldo",
+          "url": "https://portal.lucianopires.com.br/lidercast-357-silvio-grimaldo/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-db08df4a-766e-446c-9d48-b2890161c0fc",
+          "guid": "db08df4a-766e-446c-9d48-b2890161c0fc",
+          "titulo_original": "LíderCast 357 | O Que Está Mudando no Mercado Editorial e na Guerra Cultural | Silvio Grimaldo",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-357-silvio-grimaldo"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 360,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91722",
+          "titulo_original": "LíderCast 360 – Nanda Guardian",
+          "url": "https://portal.lucianopires.com.br/lidercast-360-nanda-guardian/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-88a3cc7a-c7b6-49d1-b0bc-b2a0000c25be",
+          "guid": "88a3cc7a-c7b6-49d1-b0bc-b2a0000c25be",
+          "titulo_original": "LíderCast 360 | Como Planejar o Futuro Financeiro | Nanda Guardian",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-360-nanda-guardian"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 361,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91753",
+          "titulo_original": "LíderCast 361 – Ana Paula Salmaso",
+          "url": "https://portal.lucianopires.com.br/lidercast-361-ana-paula-salmaso/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-d627eac1-ca54-408b-9592-b2a50101d86a",
+          "guid": "d627eac1-ca54-408b-9592-b2a50101d86a",
+          "titulo_original": "LíderCast 361 | A Dor, o Corpo e a Cura Integrada | Ana Paula Salmaso",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-361-ana-paula-salmaso"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 363,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91867",
+          "titulo_original": "LíderCast 363 – Wagner Yamuto",
+          "url": "https://portal.lucianopires.com.br/lidercast-363-wagner-yamuto/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-f5e5adae-6114-4178-915f-b2bc00279873",
+          "guid": "f5e5adae-6114-4178-915f-b2bc00279873",
+          "titulo_original": "LíderCast 363 | Aplicativo para Autistas: Como o Matraquinha Está Ajudando Famílias",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-363-wagner-yamuto"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 364,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91898",
+          "titulo_original": "LíderCast 364 – Mariana Castro",
+          "url": "https://portal.lucianopires.com.br/lidercast-364-mariana-castro/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-d00c55b3-eec2-4218-a302-b2c000e5bedc",
+          "guid": "d00c55b3-eec2-4218-a302-b2c000e5bedc",
+          "titulo_original": "LíderCast 364 | O Que Aprendi Sobre Vendas | Mariana Castro",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-364-mariana-castro"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 365,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-91931",
+          "titulo_original": "LíderCast 365 – Daniela do Lago",
+          "url": "https://portal.lucianopires.com.br/lidercast-365-daniela-do-lago/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-8b56b2f5-ea8f-429b-9b9a-b2c900e3fb4b",
+          "guid": "8b56b2f5-ea8f-429b-9b9a-b2c900e3fb4b",
+          "titulo_original": "LíderCast 365 | Liderança e Carreira: Você Está Carregando Dores Alheias? | Daniela do Lago",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-365-daniela-do-lago"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 380,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92429",
+          "titulo_original": "LíderCast 380- Especial Andav – Silvia Massruhá- Embrapa",
+          "url": "https://portal.lucianopires.com.br/lidercast-380-especial-andav-silvia-massuha-embrapa/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-3730f790-5e75-4d34-9516-b338014e6c97",
+          "guid": "3730f790-5e75-4d34-9516-b338014e6c97",
+          "titulo_original": "LíderCast 380- Especial Andav - Silvia Massuhá- Embrapa",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-380-especial-andav-silvia-massuh-embrapa"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 381,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92453",
+          "titulo_original": "LíderCast 381 – Especial Andav – Alberto Yoshida",
+          "url": "https://portal.lucianopires.com.br/lidercast-381-especial-andav-alberto-yoshida/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-e207371d-1fad-41e2-8002-b33e014edffe",
+          "guid": "e207371d-1fad-41e2-8002-b33e014edffe",
+          "titulo_original": "LíderCast 381 - Alberto Yoshida - Excelência em distribuição no Agro",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-381-alberto-yoshida-excel-ncia-em-distribui-o-no-agro"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 383,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92519",
+          "titulo_original": "LíderCast 383 – Especial Andav – Tatiane Tiemi – Great Places To Work",
+          "url": "https://portal.lucianopires.com.br/lidercast-383-especial-andav-tatiane-tiemi-great-place-to-work/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-fdf3a928-7b1a-4468-88c4-b34d010cf294",
+          "guid": "fdf3a928-7b1a-4468-88c4-b34d010cf294",
+          "titulo_original": "LíderCast 383 - Especial Andav - Tatiane Tiemi",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-383-especial-andav-tatiene-tieme"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 391,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-92830",
+          "titulo_original": "LíderCast 391 – Artur Grynbaum – O Boticário – A beleza do empreendedorismo",
+          "url": "https://portal.lucianopires.com.br/lidercast-391-artur-grymbaun-o-boticario-a-beleza-do-empreendedorismo/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-0117407e-b018-4c6b-8037-b38400e04e17",
+          "guid": "0117407e-b018-4c6b-8037-b38400e04e17",
+          "titulo_original": "LíderCast 391 - Artur Grymbaun - O Boticário - A beleza do empreendedorismo",
+          "url": "https://omny.fm/shows/cafe-brasil/l-dercast-391-artur-grymbaun-o-botic-rio-a-beleza-do-empreendedorismo"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 409,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-94612",
+          "titulo_original": "LíderCast 409 – Maria Eduarda Silveira",
+          "url": "https://portal.lucianopires.com.br/lidercast-409-maria-eduarda-silveira/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-e9e49437-3d99-4a88-b975-b42b00d8d053",
+          "guid": "e9e49437-3d99-4a88-b975-b42b00d8d053",
+          "titulo_original": "LíderCast 409 - Maria Eduarda Silveira Empregabilidade e performance",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-409-maria-eduarda-silveira"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 425,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-95134",
+          "titulo_original": "LíderCast 425 – Especial Andav – Ingo Plöger",
+          "url": "https://portal.lucianopires.com.br/lidercast-425-especial-andav-ingo-ploger/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-ce596cbb-21d8-46a2-8b1d-b4ad011624c0",
+          "guid": "ce596cbb-21d8-46a2-8b1d-b4ad011624c0",
+          "titulo_original": "LíderCast 425  - Ingo Plöger - Escolhas e o futuro no agro",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-425-ingo-pl-ger-escolhas-e-o-futuro-no-agro"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 428,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-95247",
+          "titulo_original": "LíderCast 428 – Soraya Battistini Zanin – A Indústria Automobilística e o Agro",
+          "url": "https://portal.lucianopires.com.br/lidercast-428-soraya-zanin-a-industria-automobilistica-e-o-agro/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-8f92b353-7ddd-43bf-9cd9-b4c000ca4546",
+          "guid": "8f92b353-7ddd-43bf-9cd9-b4c000ca4546",
+          "titulo_original": "LíderCast 428 - Especial Andav - Soraya Zanin - A Indústria Automobilística e o Agro",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-428-soraya-zanin-a-ind-stria-automobil-stica-e-o-agro"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 429,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-95252",
+          "titulo_original": "LíderCast 429 – Antonio da Luz – Economia do Agronegócio",
+          "url": "https://portal.lucianopires.com.br/lidercast-429-antonio-da-luz-economia-do-agronegocio/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-fc778d0b-e836-4de5-bef5-b4c000d20635",
+          "guid": "fc778d0b-e836-4de5-bef5-b4c000d20635",
+          "titulo_original": "LíderCast 429 - Especial Andav - Antonio da Luz - Economia do Agronegócio",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-429-antonio-da-luz-economia-do-agroneg-cio"
+        }
+      ]
+    },
+    {
+      "programa": "lc",
+      "numero": 433,
+      "estado": "revisao_necessaria",
+      "motivo": "numero repetido ou título divergente; não há fusão automática",
+      "portal": [
+        {
+          "id": "wp-cb-95380",
+          "titulo_original": "LíderCast 433 – Especial Andav – Vivian Lima – Os desafios do marketing no agro",
+          "url": "https://portal.lucianopires.com.br/lidercast-433-especial-andav-vivian-lima-os-desafios-do-marketing-no-agro/"
+        }
+      ],
+      "rss": [
+        {
+          "id": "rss-lc-0af27692-cb22-42b9-814e-b4e30124067a",
+          "guid": "0af27692-cb22-42b9-814e-b4e30124067a",
+          "titulo_original": "LíderCast 433 - Especial Andav - Lilian Lima- Os desafios do marketing no agro",
+          "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-433-especial-andav-lilian-lima-os-desafios-do-marketing-no-agro"
+        }
+      ]
+    }
+  ],
+  "proximo": "Conferir fontes editoriais e metadados, sem inferir equivalência por número."
+}

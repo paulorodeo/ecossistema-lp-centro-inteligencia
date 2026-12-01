@@ -1,0 +1,385 @@
+{
+  "versao": "1.0",
+  "atualizado_em": "2026-11-30",
+  "notas": [
+    "Validação compreende identidade na fonte, estrutura ou contagem conforme o checkpoint. Direitos e interpretação semântica têm validação própria.",
+    "Totais não são somáveis entre fontes. Registros editoriais podem estar em múltiplas manifestações, páginas ou feeds.",
+    "As 5.406 referências ao YouTube foram observadas em páginas e descrições RSS. A afiliação ao canal é validada separadamente."
+  ],
+  "fontes": [
+    {
+      "id": "wordpress-cb-posts",
+      "nome": "Portal Café Brasil — publicações",
+      "url": "https://portal.lucianopires.com.br/",
+      "tipo": "wordpress_posts",
+      "endpoint": "https://portal.lucianopires.com.br/wp-json/wp/v2/posts",
+      "metodo_coleta": "REST GET, 65 páginas ordenadas por ID",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": 6430,
+      "total_descoberto": 6430,
+      "total_inventariado": 6430,
+      "total_validado": 6430,
+      "total_duplicatas": 0,
+      "total_erros": 0,
+      "estado_cobertura": "completo_no_recorte",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "arquivo": "Fontes públicas/WordPress - Lote 002.json",
+        "paginas": 65,
+        "ultimo_dia_incluido": "2026-11-30"
+      },
+      "proxima_operacao": "Consultar atualizações após o corte e revalidar alterações."
+    },
+    {
+      "id": "wordpress-cb-taxonomias",
+      "nome": "Portal Café Brasil — categorias, assuntos e tags",
+      "url": "https://portal.lucianopires.com.br/",
+      "tipo": "wordpress_taxonomias",
+      "endpoint": "https://portal.lucianopires.com.br/wp-json/wp/v2/taxonomies",
+      "metodo_coleta": "REST GET",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": 6499,
+      "total_descoberto": 6499,
+      "total_inventariado": 6499,
+      "total_validado": 6499,
+      "total_duplicatas": 0,
+      "total_erros": 0,
+      "estado_cobertura": "completo_no_recorte_com_divergencias_de_contagem",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "categorias": 15,
+        "assuntos": 8,
+        "tags_total_informado": 6476,
+        "tags_estado": "65_de_65_paginas",
+        "tags_contagens_divergentes": 5193,
+        "arquivo": "Fontes públicas/WordPress - Tipos e páginas.json",
+        "arquivos": [
+          "Fontes públicas/WordPress - Tags originais - Lote 003.json",
+          "Fontes públicas/WordPress - Categorias e assuntos originais - Lote 003.json",
+          "Fontes públicas/WordPress - Relações post-taxonomia - Lote 003.json",
+          "Fontes públicas/WordPress - Análise de taxonomias - Lote 003.json",
+          "Fontes públicas/WordPress - Descoberta REST - Lote 003.json"
+        ]
+      },
+      "proxima_operacao": "Revalidar divergências sem sobrescrever o valor informado pela fonte."
+    },
+    {
+      "id": "wordpress-cb-paginas",
+      "nome": "Portal Café Brasil — páginas",
+      "url": "https://portal.lucianopires.com.br/",
+      "tipo": "wordpress_paginas",
+      "endpoint": "https://portal.lucianopires.com.br/wp-json/wp/v2/pages",
+      "metodo_coleta": "REST GET",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": 12,
+      "total_descoberto": 12,
+      "total_inventariado": 12,
+      "total_validado": 12,
+      "total_duplicatas": 0,
+      "total_erros": 0,
+      "estado_cobertura": "completo_no_recorte",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "arquivo": "Fontes públicas/WordPress - Tipos e páginas.json"
+      },
+      "proxima_operacao": "Atualizar metadados incrementalmente."
+    },
+    {
+      "id": "wordpress-lp",
+      "nome": "Site Luciano Pires — páginas públicas",
+      "url": "https://lucianopires.com.br/",
+      "tipo": "wordpress_paginas",
+      "endpoint": "https://lucianopires.com.br/wp-json/wp/v2/pages",
+      "metodo_coleta": "REST GET",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": 22,
+      "total_descoberto": 22,
+      "total_inventariado": 22,
+      "total_validado": 22,
+      "total_duplicatas": 0,
+      "total_erros": 0,
+      "estado_cobertura": "completo_no_recorte",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "arquivo": "Fontes públicas/WordPress - Tipos e páginas.json",
+        "posts_informados": 0,
+        "categorias_de_posts_informadas": 0
+      },
+      "proxima_operacao": "Conferir mudanças em páginas e tipos editoriais."
+    },
+    {
+      "id": "loja-lp",
+      "nome": "Loja Luciano Pires",
+      "url": "https://lucianopires.com.br/",
+      "tipo": "catalogo_produtos",
+      "endpoint": "https://lucianopires.com.br/wp-json/wp/v2/product",
+      "metodo_coleta": "REST GET",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": 27,
+      "total_descoberto": 27,
+      "total_inventariado": 27,
+      "total_validado": 27,
+      "total_duplicatas": 0,
+      "total_erros": 0,
+      "estado_cobertura": "produtos_api_completos_no_recorte",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "arquivo": "Fontes públicas/Livros e Palestras - Lote 002.json",
+        "total_isbn_na_api": 0
+      },
+      "proxima_operacao": "Conferir fichas de edição, ISBN e autoria editorial em fontes bibliográficas."
+    },
+    {
+      "id": "palestras-lp",
+      "nome": "Palestras Luciano Pires",
+      "url": "https://lucianopires.com.br/palestras/",
+      "tipo": "catalogo",
+      "endpoint": "https://lucianopires.com.br/palestras/",
+      "metodo_coleta": "Leitura e parsing dos links públicos",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": null,
+      "total_descoberto": 19,
+      "total_inventariado": 18,
+      "total_validado": 18,
+      "total_duplicatas": 1,
+      "total_erros": 0,
+      "estado_cobertura": "catalogo_publico_observado",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "arquivo": "Fontes públicas/Livros e Palestras - Lote 002.json",
+        "reutilizadas_do_lote_001": 3
+      },
+      "proxima_operacao": "Conferir fichas, participações e versões."
+    },
+    {
+      "id": "bibliografia-lp",
+      "nome": "Referências bibliográficas — edições por ISBN",
+      "url": "https://www.travessa.com.br/brasileiros-pocoto-reflexoes-sobre-a-mediocridade-que-assola-o-brasil/artigo/adc5b317-4e9d-41b3-9cd3-4c9f5345782b",
+      "tipo": "bibliografia",
+      "endpoint": [
+        "https://www.travessa.com.br/brasileiros-pocoto-reflexoes-sobre-a-mediocridade-que-assola-o-brasil/artigo/adc5b317-4e9d-41b3-9cd3-4c9f5345782b",
+        "https://www.travessa.com.br/brasileiros-pocoto-reflexao-sobre-a-mediocridade-que-assola-o-brasil/artigo/a9b7e4b5-c486-4332-84c7-3ea07ff8708b"
+      ],
+      "metodo_coleta": "Metadados livreiro e dígito verificador",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": null,
+      "total_descoberto": 8,
+      "total_inventariado": 8,
+      "total_validado": 8,
+      "total_duplicatas": 0,
+      "total_erros": 0,
+      "estado_cobertura": "parcial",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "arquivo": "Fontes públicas/Inventário bibliográfico - Lote 003.json",
+        "arquivo_complementar": "Fontes públicas/Livros e Palestras - Lote 002.json"
+      },
+      "proxima_operacao": "Verificar edições e demais ISBNs nas fontes editoriais."
+    },
+    {
+      "id": "rss-lc",
+      "nome": "Lidercast Café Brasil",
+      "url": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/96b1993c-7047-47e4-a6db-b40101365c75/e1cf8bf6-ae5b-4ccc-9499-b40101365c7e/podcast.rss",
+      "tipo": "rss",
+      "endpoint": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/96b1993c-7047-47e4-a6db-b40101365c75/e1cf8bf6-ae5b-4ccc-9499-b40101365c7e/podcast.rss",
+      "metodo_coleta": "Leitura XML pública por GUID no feed",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": 465,
+      "total_descoberto": 465,
+      "total_inventariado": 465,
+      "total_validado": 465,
+      "total_duplicatas": 0,
+      "total_erros": 0,
+      "estado_cobertura": "completo_na_resposta_do_feed",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "arquivo": "Fontes públicas/RSS programas - Lote 002.json",
+        "arquivo_complementar": "Fontes públicas/RSS LíderCast - Lote 001.json"
+      },
+      "proxima_operacao": "Atualizar por GUID e preservar participação em outros feeds."
+    },
+    {
+      "id": "rss-cb",
+      "nome": "Canal Café Brasil",
+      "url": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/d4cef5c8-cee0-4ac8-a2e5-b4010135e689/676eef67-39ad-4721-a8d2-b4010135e69d/podcast.rss",
+      "tipo": "rss",
+      "endpoint": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/d4cef5c8-cee0-4ac8-a2e5-b4010135e689/676eef67-39ad-4721-a8d2-b4010135e69d/podcast.rss",
+      "metodo_coleta": "Leitura XML pública por GUID no feed",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": 2440,
+      "total_descoberto": 2440,
+      "total_inventariado": 2439,
+      "total_validado": 2439,
+      "total_duplicatas": 1,
+      "total_erros": 0,
+      "estado_cobertura": "completo_na_resposta_do_feed",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "arquivo": "Fontes públicas/RSS programas - Lote 002.json",
+        "arquivo_complementar": null
+      },
+      "proxima_operacao": "Atualizar por GUID e preservar participação em outros feeds."
+    },
+    {
+      "id": "rss-cz",
+      "nome": "Cafezinho",
+      "url": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/65fc11a8-fe14-41ff-95da-b401013597b8/1d2138df-440b-4846-b037-b401013597c3/podcast.rss",
+      "tipo": "rss",
+      "endpoint": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/65fc11a8-fe14-41ff-95da-b401013597b8/1d2138df-440b-4846-b037-b401013597c3/podcast.rss",
+      "metodo_coleta": "Leitura XML pública por GUID no feed",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": 755,
+      "total_descoberto": 755,
+      "total_inventariado": 755,
+      "total_validado": 755,
+      "total_duplicatas": 0,
+      "total_erros": 0,
+      "estado_cobertura": "completo_na_resposta_do_feed",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "arquivo": "Fontes públicas/RSS programas - Lote 002.json",
+        "arquivo_complementar": null
+      },
+      "proxima_operacao": "Atualizar por GUID e preservar participação em outros feeds."
+    },
+    {
+      "id": "rss-cl",
+      "nome": "Café com Leite",
+      "url": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/4bb8524e-9d5a-4c66-98a9-b4010134d6c9/7cd088e0-d2c7-483e-a1b5-b4010134d6d5/podcast.rss",
+      "tipo": "rss",
+      "endpoint": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/4bb8524e-9d5a-4c66-98a9-b4010134d6c9/7cd088e0-d2c7-483e-a1b5-b4010134d6d5/podcast.rss",
+      "metodo_coleta": "Leitura XML pública por GUID no feed",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": 163,
+      "total_descoberto": 163,
+      "total_inventariado": 163,
+      "total_validado": 163,
+      "total_duplicatas": 0,
+      "total_erros": 0,
+      "estado_cobertura": "completo_na_resposta_do_feed",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "arquivo": "Fontes públicas/RSS programas - Lote 002.json",
+        "arquivo_complementar": null
+      },
+      "proxima_operacao": "Atualizar por GUID e preservar participação em outros feeds."
+    },
+    {
+      "id": "rss-cm",
+      "nome": "Café Brasil Musical",
+      "url": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/d4cef5c8-cee0-4ac8-a2e5-b4010135e689/51cae7d3-fa3c-4192-ba93-b405015927be/podcast.rss",
+      "tipo": "rss",
+      "endpoint": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/d4cef5c8-cee0-4ac8-a2e5-b4010135e689/51cae7d3-fa3c-4192-ba93-b405015927be/podcast.rss",
+      "metodo_coleta": "Leitura XML pública por GUID no feed",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": 63,
+      "total_descoberto": 63,
+      "total_inventariado": 63,
+      "total_validado": 63,
+      "total_duplicatas": 0,
+      "total_erros": 0,
+      "estado_cobertura": "completo_na_resposta_do_feed",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "arquivo": "Fontes públicas/RSS programas - Lote 002.json",
+        "arquivo_complementar": null
+      },
+      "proxima_operacao": "Atualizar por GUID e preservar participação em outros feeds."
+    },
+    {
+      "id": "youtube-lp",
+      "nome": "Canal Luciano Pires",
+      "url": "https://www.youtube.com/@LucianoPiresCafeBrasil",
+      "tipo": "youtube",
+      "endpoint": {
+        "api": "https://www.googleapis.com/youtube/v3/channels",
+        "channel_id": "UCm8_XHZkaBjq6dApi5uxp6g",
+        "feed_candidato": "https://www.youtube.com/feeds/videos.xml?channel_id=UCm8_XHZkaBjq6dApi5uxp6g"
+      },
+      "metodo_coleta": "Índice público, referências externas e API pendente",
+      "autenticacao_necessaria": true,
+      "total_informado_fonte": null,
+      "total_descoberto": 54,
+      "total_inventariado": 54,
+      "total_validado": 0,
+      "total_duplicatas": null,
+      "total_erros": 2,
+      "estado_cobertura": "parcial_sem_atribuicao_ao_canal",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "lote": "001",
+        "estado": "parcial",
+        "canal_id": "UCm8_XHZkaBjq6dApi5uxp6g",
+        "publicacoes_confirmadas_no_canal_por_id": 0,
+        "ids_detectados": 54,
+        "videos_com_titulo_em_indice": 3,
+        "playlists_confirmadas": 0,
+        "secoes_catalogadas": 6,
+        "shorts_confirmados": 0,
+        "lives_confirmadas": 0,
+        "sinal_shorts": "Seção Shorts visível no índice público, IDs da aba ainda pendentes.",
+        "playlist_uploads_candidata": "UUm8_XHZkaBjq6dApi5uxp6g",
+        "fonte_rss_candidata": "https://www.youtube.com/feeds/videos.xml?channel_id=UCm8_XHZkaBjq6dApi5uxp6g",
+        "proxima": "Autorizar YouTube Data API e conferir channels.list antes da paginação por playlistItems.list; complementar com videos.list e playlists.list."
+      },
+      "proxima_operacao": "Conectar API autorizada ou importar exportação do canal para confirmar afiliação."
+    },
+    {
+      "id": "referencias-youtube-publicas",
+      "nome": "Referências ao YouTube em WordPress e RSS",
+      "url": "https://portal.lucianopires.com.br/wp-json/wp/v2/",
+      "tipo": "referencias",
+      "endpoint": {
+        "portal": "https://portal.lucianopires.com.br/wp-json/wp/v2/",
+        "site_autor": "https://lucianopires.com.br/wp-json/wp/v2/"
+      },
+      "metodo_coleta": "REST GET e leitura de RSS, extração de URLs e deduplicação por origem e destino",
+      "autenticacao_necessaria": false,
+      "total_informado_fonte": null,
+      "total_descoberto": 5406,
+      "total_inventariado": 5406,
+      "total_validado": 5406,
+      "total_duplicatas": 51,
+      "total_erros": 0,
+      "estado_cobertura": "paginas_e_feeds_lidos_no_recorte",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "arquivos": [
+          "Fontes públicas/Referências YouTube - Lote 002.json",
+          "Fontes públicas/Referências YouTube em páginas do Portal - Lote 002.json",
+          "Fontes públicas/Referências YouTube em RSS - Lote 002.json",
+          "Fontes públicas/Inventário audiovisual consolidado - Lote 003.json"
+        ],
+        "origens_com_referencia": 2050,
+        "ids_de_video_distintos": 4255,
+        "referencias_em_rss": 878,
+        "referencias_presentes_no_lote_001": 51
+      },
+      "proxima_operacao": "Cruzar IDs com catálogo do canal quando disponível."
+    },
+    {
+      "id": "premium-cb",
+      "nome": "Café Brasil Premium",
+      "url": "https://www.cafebrasilpremium.com.br/app",
+      "tipo": "catalogo_premium",
+      "endpoint": "https://www.cafebrasilpremium.com.br/app",
+      "metodo_coleta": "Vitrine pública e sessão autenticada para listagens completas",
+      "autenticacao_necessaria": true,
+      "total_informado_fonte": null,
+      "total_descoberto": 32,
+      "total_inventariado": 32,
+      "total_validado": 32,
+      "total_duplicatas": 0,
+      "total_erros": 1,
+      "estado_cobertura": "aguardando_sessao_autenticada",
+      "ultima_coleta": "2026-11-30",
+      "checkpoint": {
+        "lote": "001",
+        "estado": "aguardando_acesso_autenticado",
+        "cartoes": 32,
+        "proxima": "Cursos e demais listagens paginadas"
+      },
+      "proxima_operacao": "Retomar pela categoria Cursos quando a sessão remota estiver autenticada."
+    }
+  ]
+}

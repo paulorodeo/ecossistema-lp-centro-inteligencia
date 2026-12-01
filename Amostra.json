@@ -1,0 +1,310 @@
+{
+  "versao": "0.2.0",
+  "unidades": [
+    {
+      "id": "cbp-000001",
+      "nivel": "obra",
+      "obra_id": "cbp-000001",
+      "pai_id": null,
+      "titulo_original": "MLA 6.0 - Encontro Online 6 - Podsumário Not Born Yesterday",
+      "tipo_conteudo": "encontro",
+      "dominio": "editorial_cafe_brasil",
+      "autoria": [],
+      "categorias_originais": [
+        "MLA 6.0"
+      ],
+      "url_observada": "https://www.cafebrasilpremium.com.br/app/mla-60/mla-60-encontro-online-6-podsumario-not-born-yesterday/",
+      "url_canonica": null,
+      "acesso": "desconhecido",
+      "direitos": {
+        "reproducao": "pendente",
+        "transcricao": "pendente",
+        "indexacao": "pendente",
+        "recuperacao_rag": "pendente",
+        "citacao": "pendente",
+        "publicacao_autorizada": false,
+        "elegivel_rag_publico": false,
+        "elegivel_rag_interno": "sujeito_a_autorizacao",
+        "modalidades_bule": []
+      },
+      "status_semantico": "pendente",
+      "classificacao": [],
+      "evidencias": [
+        {
+          "id": "ev-cbp-000001",
+          "fonte_id": "fonte-cbp-app",
+          "tipo": "titulo_listagem",
+          "localizador": {
+            "secao": "MLA 6.0"
+          },
+          "evidencia": "MLA 6.0 - Encontro Online 6 - Podsumário Not Born Yesterday"
+        }
+      ],
+      "pendencias": [
+        "Identificar o papel do encontro em relação ao PodSumário 63."
+      ]
+    },
+    {
+      "id": "cbp-000002",
+      "nivel": "obra",
+      "obra_id": "cbp-000002",
+      "pai_id": null,
+      "titulo_original": "Curso BRAINROT - O que está acontecendo com nosso cérebro?",
+      "tipo_conteudo": "curso",
+      "dominio": "editorial_cafe_brasil",
+      "autoria": [],
+      "categorias_originais": [
+        "Cursos"
+      ],
+      "url_observada": "https://www.cafebrasilpremium.com.br/app/cursos/curso-brainrot-o-que-esta-acontecendo-com-nosso-cerebro/",
+      "url_canonica": null,
+      "acesso": "desconhecido",
+      "direitos": {
+        "reproducao": "pendente",
+        "transcricao": "pendente",
+        "indexacao": "pendente",
+        "recuperacao_rag": "pendente",
+        "citacao": "pendente",
+        "publicacao_autorizada": false,
+        "elegivel_rag_publico": false,
+        "elegivel_rag_interno": "sujeito_a_autorizacao",
+        "modalidades_bule": []
+      },
+      "status_semantico": "inferido",
+      "classificacao": [
+        {
+          "termo_id": "macro-002",
+          "status": "inferido",
+          "evidencia_id": "ev-cbp-000002"
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "ev-cbp-000002",
+          "fonte_id": "fonte-cbp-app",
+          "tipo": "titulo_listagem",
+          "localizador": {
+            "secao": "Cursos"
+          },
+          "evidencia": "Curso BRAINROT - O que está acontecendo com nosso cérebro?"
+        }
+      ],
+      "pendencias": [
+        "Ler a ementa para verificar o tema, as aulas e os créditos."
+      ]
+    },
+    {
+      "id": "cbp-000003",
+      "nivel": "obra",
+      "obra_id": "cbp-000003",
+      "pai_id": null,
+      "titulo_original": "PodJornada 01 - Um Jeito Maduro de Olhar o Mundo",
+      "tipo_conteudo": "podjornada",
+      "dominio": "editorial_cafe_brasil",
+      "autoria": [],
+      "categorias_originais": [
+        "Jornadas"
+      ],
+      "url_observada": "https://www.cafebrasilpremium.com.br/app/jornadas/podjornada-01-um-jeito-maduro-de-olhar-o-mundo/",
+      "url_canonica": null,
+      "acesso": "desconhecido",
+      "direitos": {
+        "reproducao": "pendente",
+        "transcricao": "pendente",
+        "indexacao": "pendente",
+        "recuperacao_rag": "pendente",
+        "citacao": "pendente",
+        "publicacao_autorizada": false,
+        "elegivel_rag_publico": false,
+        "elegivel_rag_interno": "sujeito_a_autorizacao",
+        "modalidades_bule": []
+      },
+      "status_semantico": "pendente",
+      "classificacao": [],
+      "evidencias": [
+        {
+          "id": "ev-cbp-000003",
+          "fonte_id": "fonte-cbp-app",
+          "tipo": "titulo_listagem",
+          "localizador": {
+            "secao": "Jornadas"
+          },
+          "evidencia": "PodJornada 01 - Um Jeito Maduro de Olhar o Mundo"
+        }
+      ],
+      "pendencias": [
+        "Verificar a estrutura, o assunto e o suporte da PodJornada."
+      ]
+    },
+    {
+      "id": "cbp-000004",
+      "nivel": "obra",
+      "obra_id": "cbp-000004",
+      "pai_id": null,
+      "titulo_original": "Podsumário 63 - Not Born Yesterday",
+      "tipo_conteudo": "podsumario",
+      "dominio": "editorial_cafe_brasil",
+      "autoria": [],
+      "categorias_originais": [
+        "PodSumários"
+      ],
+      "url_observada": "https://www.cafebrasilpremium.com.br/app/podsumarios/podsumario-63-not-born-yesterday",
+      "url_canonica": null,
+      "acesso": "restrito",
+      "direitos": {
+        "reproducao": "pendente",
+        "transcricao": "pendente",
+        "indexacao": "pendente",
+        "recuperacao_rag": "pendente",
+        "citacao": "pendente",
+        "publicacao_autorizada": false,
+        "elegivel_rag_publico": false,
+        "elegivel_rag_interno": "sujeito_a_autorizacao",
+        "modalidades_bule": []
+      },
+      "status_semantico": "pendente",
+      "classificacao": [],
+      "evidencias": [
+        {
+          "id": "ev-cbp-000004",
+          "fonte_id": "fonte-cbp-app",
+          "tipo": "titulo_listagem",
+          "localizador": {
+            "secao": "PodSumários"
+          },
+          "evidencia": "Podsumário 63 - Not Born Yesterday"
+        },
+        {
+          "id": "ev-restricao-63",
+          "fonte_id": "fonte-cbp-ficha63",
+          "tipo": "aviso_acesso",
+          "localizador": {
+            "secao": "Aviso de exclusividade"
+          },
+          "evidencia": "A ficha apresenta aviso de conteúdo exclusivo para assinantes."
+        }
+      ],
+      "pendencias": [
+        "Ficha observada indica conteúdo exclusivo para assinantes. Verificar créditos, obra de referência e disponibilidade de texto."
+      ]
+    },
+    {
+      "id": "cbp-000005",
+      "nivel": "obra",
+      "obra_id": "cbp-000005",
+      "pai_id": null,
+      "titulo_original": "Curso Planejamento Antifrágil",
+      "tipo_conteudo": "curso",
+      "dominio": "editorial_cafe_brasil",
+      "autoria": [],
+      "categorias_originais": [],
+      "url_observada": null,
+      "url_canonica": null,
+      "acesso": "desconhecido",
+      "direitos": {
+        "reproducao": "pendente",
+        "transcricao": "pendente",
+        "indexacao": "pendente",
+        "recuperacao_rag": "pendente",
+        "citacao": "pendente",
+        "publicacao_autorizada": false,
+        "elegivel_rag_publico": false,
+        "elegivel_rag_interno": "sujeito_a_autorizacao",
+        "modalidades_bule": []
+      },
+      "status_semantico": "inferido",
+      "classificacao": [
+        {
+          "termo_id": "tema-002",
+          "status": "inferido",
+          "evidencia_id": "ev-cbp-000005"
+        },
+        {
+          "termo_id": "tema-003",
+          "status": "inferido",
+          "evidencia_id": "ev-cbp-000005"
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "ev-cbp-000005",
+          "fonte_id": "fonte-print-cursos",
+          "tipo": "titulo_menu",
+          "localizador": {
+            "secao": "Cursos"
+          },
+          "evidencia": "Curso Planejamento Antifrágil"
+        }
+      ],
+      "pendencias": [
+        "Conferir a ficha e distinguir do Curso CAMP - Planejamento."
+      ]
+    },
+    {
+      "id": "cbp-000006",
+      "nivel": "obra",
+      "obra_id": "cbp-000006",
+      "pai_id": null,
+      "titulo_original": "Curso CAMP - Liderança",
+      "tipo_conteudo": "curso",
+      "dominio": "editorial_cafe_brasil",
+      "autoria": [],
+      "categorias_originais": [],
+      "url_observada": null,
+      "url_canonica": null,
+      "acesso": "desconhecido",
+      "direitos": {
+        "reproducao": "pendente",
+        "transcricao": "pendente",
+        "indexacao": "pendente",
+        "recuperacao_rag": "pendente",
+        "citacao": "pendente",
+        "publicacao_autorizada": false,
+        "elegivel_rag_publico": false,
+        "elegivel_rag_interno": "sujeito_a_autorizacao",
+        "modalidades_bule": []
+      },
+      "status_semantico": "inferido",
+      "classificacao": [
+        {
+          "termo_id": "tema-001",
+          "status": "inferido",
+          "evidencia_id": "ev-cbp-000006"
+        },
+        {
+          "termo_id": "macro-001",
+          "status": "inferido",
+          "evidencia_id": "ev-cbp-000006"
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "ev-cbp-000006",
+          "fonte_id": "fonte-print-cursos",
+          "tipo": "titulo_menu",
+          "localizador": {
+            "secao": "Cursos"
+          },
+          "evidencia": "Curso CAMP - Liderança"
+        }
+      ],
+      "pendencias": [
+        "Confirmar a série CAMP e o tratamento do tema na ementa."
+      ]
+    }
+  ],
+  "relacoes": [],
+  "sugestoes": [
+    {
+      "origem_id": "cbp-000001",
+      "tipo": "relacionado_a",
+      "destino_id": "cbp-000004",
+      "natureza": "sugestao_editorial",
+      "status": "pendente",
+      "evidencias": [
+        "ev-cbp-000001",
+        "ev-cbp-000004"
+      ]
+    }
+  ]
+}

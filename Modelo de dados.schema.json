@@ -1,0 +1,723 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Amostra de unidades e relações do acervo",
+  "type": "object",
+  "required": [
+    "versao",
+    "unidades",
+    "relacoes"
+  ],
+  "properties": {
+    "versao": {
+      "const": "0.2.0"
+    },
+    "unidades": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "nivel",
+          "obra_id",
+          "pai_id",
+          "titulo_original",
+          "dominio",
+          "acesso",
+          "direitos",
+          "status_semantico",
+          "evidencias"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nivel": {
+            "enum": [
+              "obra",
+              "secao",
+              "passagem"
+            ]
+          },
+          "obra_id": {
+            "type": "string"
+          },
+          "pai_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "titulo_original": {
+            "type": "string"
+          },
+          "dominio": {
+            "enum": [
+              "autoral_luciano",
+              "convidados_terceiros",
+              "editorial_cafe_brasil",
+              "estrategica_comercial",
+              "engenharia_topleo",
+              "historica_consulta",
+              "oficial_vigente"
+            ]
+          },
+          "id_original": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "governanca_documental": {
+            "type": "object",
+            "properties": {
+              "universo_documental": {
+                "enum": ["patrimonio_luciano_pires", "documentacao_interna_topleo", "documentacao_oficial_vigente", "editorial_cafe_brasil", "terceiros"]
+              },
+              "procedencia": {"type": ["string", "null"]},
+              "status_documental": {"type": "string"},
+              "oficial": {"type": ["boolean", "null"]},
+              "vigente": {"type": ["boolean", "null"]},
+              "finalidade": {"type": ["string", "null"]},
+              "validacao_evidencia_id": {"type": ["string", "null"]}
+            }
+          },
+          "guid_rss": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tipo_obra": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tipo_conteudo": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "genero_editorial": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "formatos_midia": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "manifestacoes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "duracao_s": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "numero_episodio": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "unidade_editorial": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "materiais_complementares": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "url_observada": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "url_canonica": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "urls_alternativas": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "fonte_origem": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "categorias_originais": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "programa_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "serie_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "colecao_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "publicado_em": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "atualizado_em": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "idioma": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "autoria": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "entidade_id",
+                "papel",
+                "evidencia_id"
+              ],
+              "properties": {
+                "entidade_id": {
+                  "type": "string"
+                },
+                "papel": {
+                  "type": "string"
+                },
+                "evidencia_id": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "classificacao": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "termo_id",
+                "status",
+                "evidencia_id"
+              ],
+              "properties": {
+                "termo_id": {
+                  "type": "string"
+                },
+                "status": {
+                  "enum": [
+                    "verificado",
+                    "inferido",
+                    "pendente",
+                    "revisao_necessaria"
+                  ]
+                },
+                "evidencia_id": {
+                  "type": "string"
+                },
+                "papel": {
+                  "enum": [
+                    "principal",
+                    "secundario",
+                    "subtema",
+                    "candidato"
+                  ]
+                }
+              }
+            }
+          },
+          "area_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "conceitos": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "palavras_chave": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "entidades": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "necessidades": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["necessidade_id", "natureza", "status", "evidencias", "contribuicao"],
+              "properties": {
+                "necessidade_id": {"type": "string", "minLength": 1},
+                "natureza": {"enum": ["explicita", "inferida", "sugestao_editorial"]},
+                "status": {"enum": ["verificado", "inferido", "pendente", "revisao_necessaria"]},
+                "evidencias": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+                "contribuicao": {"type": "string", "minLength": 1},
+                "contextos": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+              },
+              "if": {"properties": {"status": {"const": "verificado"}}},
+              "then": {"properties": {"evidencias": {"minItems": 1}}}
+            }
+          },
+          "temporalidade": {
+            "type": "object"
+          },
+          "representacao": {
+            "enum": [
+              "original",
+              "transcricao",
+              "descricao_editorial",
+              "resumo_ia",
+              "classificacao_semantica",
+              "inferencia",
+              "comentario_editorial"
+            ]
+          },
+          "representacao_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "localizador": {
+            "type": "object",
+            "minProperties": 1,
+            "properties": {
+              "secao": {
+                "type": "string"
+              },
+              "pagina_inicio": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "pagina_fim": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "inicio_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "fim_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "ancora": {
+                "type": "string"
+              }
+            }
+          },
+          "visibilidade_original": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "acesso": {
+            "enum": [
+              "publico",
+              "restrito",
+              "desconhecido"
+            ]
+          },
+          "direitos": {
+            "type": "object",
+            "required": [
+              "reproducao",
+              "transcricao",
+              "indexacao",
+              "recuperacao_rag",
+              "citacao",
+              "publicacao_autorizada",
+              "elegivel_rag_publico",
+              "elegivel_rag_interno",
+              "modalidades_bule"
+            ],
+            "properties": {
+              "reproducao": {
+                "enum": [
+                  "autorizado",
+                  "negado",
+                  "pendente"
+                ]
+              },
+              "transcricao": {
+                "enum": [
+                  "autorizado",
+                  "negado",
+                  "pendente"
+                ]
+              },
+              "indexacao": {
+                "enum": [
+                  "autorizado",
+                  "negado",
+                  "pendente"
+                ]
+              },
+              "recuperacao_rag": {
+                "enum": [
+                  "autorizado",
+                  "negado",
+                  "pendente"
+                ]
+              },
+              "citacao": {
+                "enum": [
+                  "autorizado",
+                  "negado",
+                  "pendente"
+                ]
+              },
+              "publicacao_autorizada": {
+                "type": "boolean"
+              },
+              "elegivel_rag_publico": {
+                "type": "boolean"
+              },
+              "elegivel_rag_interno": {
+                "enum": [
+                  true,
+                  false,
+                  "sujeito_a_autorizacao"
+                ]
+              },
+              "modalidades_bule": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "evidencias": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            }
+          },
+          "status_semantico": {
+            "enum": [
+              "verificado",
+              "inferido",
+              "pendente",
+              "revisao_necessaria"
+            ]
+          },
+          "evidencias": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "fonte_id",
+                "tipo",
+                "localizador"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "fonte_id": {
+                  "type": "string"
+                },
+                "tipo": {
+                  "type": "string"
+                },
+                "localizador": {
+                  "type": "object",
+                  "minProperties": 1,
+                  "properties": {
+                    "secao": {
+                      "type": "string"
+                    },
+                    "pagina_inicio": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "pagina_fim": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "inicio_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "fim_s": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "ancora": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "autor_declaracao_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "versao_fonte": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "data_coleta": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "evidencia": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "confianca": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              }
+            },
+            "minItems": 1
+          },
+          "pendencias": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "nivel": {
+                  "const": "obra"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "pai_id": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "pai_id": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "nivel": {
+                  "const": "passagem"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "representacao",
+                "representacao_id",
+                "localizador"
+              ],
+              "properties": {
+                "representacao": {
+                  "enum": [
+                    "original",
+                    "transcricao"
+                  ]
+                },
+                "representacao_id": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "relacoes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "origem_id",
+          "tipo",
+          "destino_id",
+          "natureza",
+          "status",
+          "evidencias"
+        ],
+        "properties": {
+          "origem_id": {
+            "type": "string"
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "destino_id": {
+            "type": "string"
+          },
+          "natureza": {
+            "enum": [
+              "explicita",
+              "inferida",
+              "sugestao_editorial"
+            ]
+          },
+          "status": {
+            "enum": [
+              "verificado",
+              "inferido",
+              "pendente",
+              "revisao_necessaria"
+            ]
+          },
+          "evidencias": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "sugestoes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "origem_id",
+          "tipo",
+          "destino_id",
+          "natureza",
+          "status",
+          "evidencias"
+        ],
+        "properties": {
+          "origem_id": {
+            "type": "string"
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "destino_id": {
+            "type": "string"
+          },
+          "natureza": {
+            "enum": [
+              "explicita",
+              "inferida",
+              "sugestao_editorial"
+            ]
+          },
+          "status": {
+            "enum": [
+              "verificado",
+              "inferido",
+              "pendente",
+              "revisao_necessaria"
+            ]
+          },
+          "evidencias": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          }
+        }
+      }
+    }
+  }
+}

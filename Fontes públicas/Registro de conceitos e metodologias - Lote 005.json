@@ -1,0 +1,274 @@
+{
+  "regra": "As definições operacionais foram redigidas para o acervo. Os localizadores documentam o uso e as atribuições. Datas significam evidência encontrada no recorte, não data de criação.",
+  "registros": [
+    {
+      "id": "conceito-001",
+      "nome": "Liderança Nutritiva",
+      "tipo": "conceito_autoral_declarado",
+      "definicao_operacional": "Liderança que prepara e desenvolve outras pessoas.",
+      "definicao_autoral_literal": null,
+      "definicao_autoral_documentada": {
+        "parafrase": "A liderança nutritiva, nessa formulação, inspira e impulsiona outras pessoas a realizar, além de conduzi-las.",
+        "fonte": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/",
+        "localizador": "Parágrafo que começa com Liderança Nutritiva e contém a declaração de criação."
+      },
+      "origem_intelectual": "Luciano Pires declara ter criado o conceito em uma publicação em primeira pessoa. A prioridade intelectual além das fontes consultadas permanece aberta.",
+      "responsavel": "Luciano Pires",
+      "tipo_atribuicao": "criacao_declarada",
+      "obras_relacionadas": [
+        "palestra-lideranca-nutritiva",
+        "wp-cb-18312",
+        "wp-cb-94871"
+      ],
+      "evidencia_mais_antiga_localizada": "2013-02-21",
+      "evidencias": [
+        {
+          "registro_id": "wp-cb-18312",
+          "url": "https://portal.lucianopires.com.br/lideranca-nutritiva/",
+          "data": "2013-02-21",
+          "localizador": "Fim da publicação, com assinatura de Luciano Pires e anúncio do projeto.",
+          "fase": "recorte_publico"
+        },
+        {
+          "registro_id": "wp-cb-94871",
+          "url": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/",
+          "data": "2026-06-14",
+          "localizador": "Parágrafo que começa com Liderança Nutritiva e contém a declaração de criação.",
+          "fase": "recorte_publico"
+        }
+      ],
+      "relacoes": [
+        "conceito-002",
+        "tema-001"
+      ],
+      "estado": "vinculo_documentado_escopo_em_revisao"
+    },
+    {
+      "id": "conceito-002",
+      "nome": "Gente Nutritiva",
+      "tipo": "conceito_autoral_candidato",
+      "definicao_operacional": "Expressão que descreve presenças que contribuem positivamente para a convivência e o crescimento de outras pessoas.",
+      "definicao_autoral_literal": null,
+      "origem_intelectual": "O narrador declara ter desenvolvido uma palestra com esse nome. Isso comprova a adoção editorial da expressão e não a criação exclusiva do termo.",
+      "responsavel": "Luciano Pires",
+      "tipo_atribuicao": "utilizacao_e_formulacao_editorial",
+      "obras_relacionadas": [
+        "wp-cb-22354"
+      ],
+      "evidencia_mais_antiga_localizada": "2006-10-31",
+      "evidencias": [
+        {
+          "registro_id": "wp-cb-22354",
+          "url": "https://portal.lucianopires.com.br/gente-nutritiva/",
+          "data": "2006-10-31",
+          "localizador": "Transcrição, bloco após o crédito a Sérgio Sá; passagem da palestra e da convivência.",
+          "fase": "recorte_publico"
+        }
+      ],
+      "relacoes": [
+        "conceito-001"
+      ],
+      "estado": "vinculo_documentado_escopo_em_revisao"
+    },
+    {
+      "id": "metodo-001",
+      "nome": "Planejamento Antifrágil",
+      "tipo": "metodologia_adaptada_candidata",
+      "definicao_operacional": "Aplicar ideias de antifragilidade ao planejamento em cenários de incerteza.",
+      "definicao_autoral_literal": null,
+      "origem_intelectual": "O Portal atribui a apresentação a Luciano. Uma publicação do autor trata do livro de Taleb; é preciso confirmar a origem específica de cada recurso do método.",
+      "responsavel": "Luciano Pires, apresentador da palestra",
+      "tipo_atribuicao": "adaptacao_candidata_com_fonte_terceira",
+      "obras_relacionadas": [
+        "wp-cb-81486",
+        "wp-cb-88468",
+        "palestra-planejamento-antifragil-2"
+      ],
+      "evidencia_mais_antiga_localizada": "2021-05-04",
+      "evidencias": [
+        {
+          "registro_id": "wp-cb-81486",
+          "url": "https://portal.lucianopires.com.br/palestra-planejamento-antifragil/",
+          "data": "2021-05-04",
+          "localizador": "Registro editorial da palestra.",
+          "fase": "recorte_publico"
+        },
+        {
+          "registro_id": "wp-cb-88468",
+          "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+          "data": "2023-12-07",
+          "localizador": "Apresentação da abordagem para aumentar as chances de acerto na incerteza.",
+          "fase": "recorte_publico"
+        }
+      ],
+      "relacoes": [
+        "tema-003",
+        "tema-002"
+      ],
+      "estado": "vinculo_documentado_escopo_em_revisao"
+    },
+    {
+      "id": "tema-003",
+      "nome": "Antifragilidade",
+      "tipo": "conceito_de_terceiro",
+      "definicao_operacional": "Propriedade de se beneficiar da variabilidade ou de choques.",
+      "definicao_autoral_literal": null,
+      "origem_intelectual": "O Portal identifica Antifrágil como livro de Nassim Nicholas Taleb; Luciano comenta a ideia.",
+      "responsavel": "Nassim Nicholas Taleb, autor da referência intelectual",
+      "tipo_atribuicao": "uso_e_referencia",
+      "obras_relacionadas": [
+        "wp-cb-71964"
+      ],
+      "evidencia_mais_antiga_localizada": "2019-06-26",
+      "evidencias": [
+        {
+          "registro_id": "wp-cb-71964",
+          "url": "https://portal.lucianopires.com.br/cafe-brasil-671-antifragil/",
+          "data": "2019-06-26",
+          "localizador": "Trecho que identifica o livro Antifrágil e seu autor.",
+          "fase": "recorte_publico"
+        }
+      ],
+      "relacoes": [
+        "metodo-001"
+      ],
+      "estado": "vinculo_documentado_escopo_em_revisao"
+    },
+    {
+      "id": "termo-wp-402",
+      "nome": "Acabativa",
+      "tipo": "conceito_de_terceiro",
+      "definicao_operacional": "Termo usado para a capacidade de levar iniciativas à execução ou conclusão.",
+      "definicao_autoral_literal": null,
+      "origem_intelectual": "Luciano diz que encontrou a palavra num texto de Stephen Kanitz. A fonte atesta a atribuição feita por Luciano, não precedência universal.",
+      "responsavel": "Stephen Kanitz, creditado como fonte por Luciano",
+      "tipo_atribuicao": "uso_e_interpretacao",
+      "obras_relacionadas": [
+        "wp-cb-17862"
+      ],
+      "evidencia_mais_antiga_localizada": "2010-12-23",
+      "evidencias": [
+        {
+          "registro_id": "wp-cb-17862",
+          "url": "https://portal.lucianopires.com.br/acabativa-fazer-acontecer/",
+          "data": "2010-12-23",
+          "localizador": "Trecho que credita o encontro da palavra em texto de Stephen Kanitz.",
+          "fase": "recorte_publico"
+        }
+      ],
+      "relacoes": [
+        "tema-019"
+      ],
+      "estado": "vinculo_documentado_escopo_em_revisao"
+    },
+    {
+      "id": "referencia-eticometro",
+      "nome": "Eticômetro",
+      "tipo": "analogia_e_referencia_de_terceiro",
+      "definicao_operacional": "Imagem de um instrumento para discutir critérios de avaliação ética.",
+      "definicao_autoral_literal": null,
+      "origem_intelectual": "O episódio apresenta a ideia de Alexandre Possendoro. A metáfora não fica atribuída a Luciano.",
+      "responsavel": "Alexandre Possendoro, creditado na publicação",
+      "tipo_atribuicao": "apresentacao_e_referencia",
+      "obras_relacionadas": [
+        "wp-cb-22544"
+      ],
+      "evidencia_mais_antiga_localizada": "2008-12-05",
+      "evidencias": [
+        {
+          "registro_id": "wp-cb-22544",
+          "url": "https://portal.lucianopires.com.br/o-eticometro/",
+          "data": "2008-12-05",
+          "localizador": "Descrição do episódio, na passagem que atribui a proposta a Alexandre Possendoro.",
+          "fase": "recorte_publico"
+        }
+      ],
+      "relacoes": [
+        "tema-004"
+      ],
+      "estado": "vinculo_documentado_escopo_em_revisao"
+    },
+    {
+      "id": "termo-wp-3391",
+      "nome": "Críticas nutritivas",
+      "tipo": "expressao_caracteristica_candidata",
+      "definicao_operacional": "Expressão editorial usada para discutir críticas que oferecem contribuição.",
+      "definicao_autoral_literal": null,
+      "origem_intelectual": "A ocorrência no título e no resumo autoriza o registro da expressão, não a atribuição de sua criação.",
+      "responsavel": "Origem não determinada",
+      "tipo_atribuicao": "utilizacao",
+      "obras_relacionadas": [
+        "wp-cb-59390"
+      ],
+      "evidencia_mais_antiga_localizada": "2018-01-22",
+      "evidencias": [
+        {
+          "registro_id": "wp-cb-59390",
+          "url": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/",
+          "data": "2018-01-22",
+          "localizador": "Título e descrição do episódio que anuncia dicas para fazer críticas.",
+          "fase": "recorte_publico"
+        }
+      ],
+      "relacoes": [
+        "conceito-002",
+        "tema-005"
+      ],
+      "estado": "vinculo_documentado_escopo_em_revisao"
+    },
+    {
+      "id": "tese-preparo-oportunidade",
+      "nome": "Preparação para oportunidades",
+      "tipo": "tese_argumento_candidato",
+      "definicao_operacional": "O texto associa oportunidades à preparação anterior.",
+      "definicao_autoral_literal": null,
+      "origem_intelectual": "Formulação descrita a partir de uma publicação e restrita ao seu contexto.",
+      "responsavel": "Luciano Pires, voz atribuída à publicação",
+      "tipo_atribuicao": "interpretacao_editorial",
+      "obras_relacionadas": [
+        "wp-cb-94871"
+      ],
+      "evidencia_mais_antiga_localizada": "2026-06-14",
+      "evidencias": [
+        {
+          "registro_id": "wp-cb-94871",
+          "url": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/",
+          "data": "2026-06-14",
+          "localizador": "Passagem que relaciona preparação e oportunidade na narrativa sobre Tracy Chapman.",
+          "fase": "recorte_publico"
+        }
+      ],
+      "relacoes": [
+        "conceito-001"
+      ],
+      "estado": "vinculo_documentado_escopo_em_revisao"
+    },
+    {
+      "id": "tema-004",
+      "nome": "Ética",
+      "tipo": "principio_valor_discutido",
+      "definicao_operacional": "Exame de critérios e princípios de conduta.",
+      "definicao_autoral_literal": null,
+      "origem_intelectual": "O exemplo do Eticômetro é um contexto de discussão. Uma ocorrência não estabelece posição autoral geral.",
+      "responsavel": "Sem atribuição autoral exclusiva",
+      "tipo_atribuicao": "discussao",
+      "obras_relacionadas": [
+        "wp-cb-22544"
+      ],
+      "evidencia_mais_antiga_localizada": "2008-12-05",
+      "evidencias": [
+        {
+          "registro_id": "wp-cb-22544",
+          "url": "https://portal.lucianopires.com.br/o-eticometro/",
+          "data": "2008-12-05",
+          "localizador": "Descrição que separa a importância da ética da tarefa de identificar o que é certo.",
+          "fase": "recorte_publico"
+        }
+      ],
+      "relacoes": [
+        "referencia-eticometro"
+      ],
+      "estado": "vinculo_documentado_escopo_em_revisao"
+    }
+  ]
+}

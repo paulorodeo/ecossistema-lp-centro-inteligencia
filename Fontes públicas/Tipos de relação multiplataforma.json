@@ -1,0 +1,32 @@
+{
+  "relacoes": {
+    "mesma_obra": "Identidade intelectual comprovada, preservando os registros de publicação.",
+    "versao_em_video_de": "Manifestação audiovisual de obra identificada.",
+    "versao_em_audio_de": "Manifestação sonora de obra identificada.",
+    "corte_de": "Edição parcial derivada do original.",
+    "short_derivado_de": "Short identificado cuja origem foi verificada.",
+    "trecho_de": "Passagem ou recorte localizado em uma unidade maior.",
+    "divulga": "Apresenta ou promove um livro, curso ou produto.",
+    "introduz_tema": "Apresenta um tema em caráter inicial.",
+    "aprofunda_tema": "Amplia o tratamento de um tema.",
+    "integra_playlist": "Participação verificável em playlist do YouTube.",
+    "referencia_obra": "Menção verificável a uma obra; especialização de referencia.",
+    "compartilha_tema": "Evidência de tema comum entre conteúdos, sem declarar equivalência.",
+    "recomendacao_editorial": "Sugestão registrada com justificativa editorial."
+  },
+  "reutilizadas": [
+    "complementa",
+    "integra_jornada",
+    "referencia"
+  ],
+  "campos_obrigatorios": [
+    "origem_id",
+    "destino_id",
+    "tipo",
+    "natureza",
+    "metodo",
+    "confianca",
+    "status",
+    "evidencias"
+  ]
+}

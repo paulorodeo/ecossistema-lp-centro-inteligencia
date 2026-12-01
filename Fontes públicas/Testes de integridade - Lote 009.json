@@ -1,0 +1,20 @@
+{
+  "estado": "testes_de_entrega_aprovados",
+  "notas": 8651,
+  "frontmatters": 7706,
+  "wikilinks": 78805,
+  "registros_manifesto": 27413,
+  "estados_representacao": {
+    "modelagem_apresentada_na_ficha_da_necessidade": 17,
+    "ficha_markdown": 7698,
+    "indice_segmentado": 16159,
+    "manifestacao_em_ficha_compartilhada": 3539
+  },
+  "arquivos_baseline_sha256": 168,
+  "maior_caminho_relativo_windows": 116,
+  "yaml_inventarios": 1,
+  "nota_manual_preservada": true,
+  "regeneracao_integral_idempotente": true,
+  "arquivos_com_hash_e_mtime_preservados": 8655,
+  "arquivos_de_origem_e_cofre_historico_preservados": 255
+}

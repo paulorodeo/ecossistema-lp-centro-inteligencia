@@ -1,0 +1,711 @@
+{
+  "data_coleta": "2026-11-30",
+  "portal": {
+    "base": "https://portal.lucianopires.com.br/wp-json/wp/v2/",
+    "paginas": [
+      {
+        "id": "wp-cb-pagina-90620",
+        "id_original": 90620,
+        "url": "https://portal.lucianopires.com.br/a-formula-da-inovacao/",
+        "titulo_original": "A Fórmula da Inovação",
+        "publicado_em_site": "2024-10-20T00:18:15",
+        "atualizado_em_site": "2024-10-20T00:18:15"
+      },
+      {
+        "id": "wp-cb-pagina-90618",
+        "id_original": 90618,
+        "url": "https://portal.lucianopires.com.br/lidercast-lideranca-e-empreendedorismo-na-veia/",
+        "titulo_original": "LíderCast – LIDERANÇA e EMPREENDEDORISMO na veia",
+        "publicado_em_site": "2024-10-20T00:17:32",
+        "atualizado_em_site": "2024-10-20T00:17:32"
+      },
+      {
+        "id": "wp-cb-pagina-90616",
+        "id_original": 90616,
+        "url": "https://portal.lucianopires.com.br/assine-a-confraria-cafe-brasil/",
+        "titulo_original": "Assine a Confraria Café Brasil",
+        "publicado_em_site": "2024-10-20T00:17:07",
+        "atualizado_em_site": "2024-10-20T00:17:07"
+      },
+      {
+        "id": "wp-cb-pagina-90614",
+        "id_original": 90614,
+        "url": "https://portal.lucianopires.com.br/quais-os-feeds-dos-podcasts/",
+        "titulo_original": "Quais os Feeds dos Podcasts?",
+        "publicado_em_site": "2024-10-20T00:16:21",
+        "atualizado_em_site": "2024-10-20T00:16:21"
+      },
+      {
+        "id": "wp-cb-pagina-90612",
+        "id_original": 90612,
+        "url": "https://portal.lucianopires.com.br/patrocinar-o-podcast/",
+        "titulo_original": "Patrocinar o Podcast",
+        "publicado_em_site": "2024-10-20T00:15:36",
+        "atualizado_em_site": "2026-05-16T10:18:21"
+      },
+      {
+        "id": "wp-cb-pagina-90610",
+        "id_original": 90610,
+        "url": "https://portal.lucianopires.com.br/como-manter-se-atualizado/",
+        "titulo_original": "Como manter-se atualizado",
+        "publicado_em_site": "2024-10-20T00:15:05",
+        "atualizado_em_site": "2024-10-20T00:15:05"
+      },
+      {
+        "id": "wp-cb-pagina-90608",
+        "id_original": 90608,
+        "url": "https://portal.lucianopires.com.br/confraria-cafe-brasil/",
+        "titulo_original": "Confraria Café Brasil",
+        "publicado_em_site": "2024-10-20T00:14:30",
+        "atualizado_em_site": "2024-10-20T00:14:30"
+      },
+      {
+        "id": "wp-cb-pagina-90597",
+        "id_original": 90597,
+        "url": "https://portal.lucianopires.com.br/historia-do-programa/",
+        "titulo_original": "História do Programa",
+        "publicado_em_site": "2024-10-20T00:11:28",
+        "atualizado_em_site": "2024-10-20T00:11:28"
+      },
+      {
+        "id": "wp-cb-pagina-90594",
+        "id_original": 90594,
+        "url": "https://portal.lucianopires.com.br/quem-faz-o-cafe-brasil/",
+        "titulo_original": "Quem faz o Café Brasil",
+        "publicado_em_site": "2024-10-19T23:22:06",
+        "atualizado_em_site": "2024-10-19T23:22:06"
+      },
+      {
+        "id": "wp-cb-pagina-90590",
+        "id_original": 90590,
+        "url": "https://portal.lucianopires.com.br/que-site-e-esse/",
+        "titulo_original": "Que site é esse?",
+        "publicado_em_site": "2024-10-19T23:18:58",
+        "atualizado_em_site": "2024-10-19T23:19:04"
+      },
+      {
+        "id": "wp-cb-pagina-2",
+        "id_original": 2,
+        "url": "https://portal.lucianopires.com.br/sample-page/",
+        "titulo_original": "Sample Page",
+        "publicado_em_site": "2024-10-18T00:26:07",
+        "atualizado_em_site": "2024-10-18T00:26:07"
+      },
+      {
+        "id": "wp-cb-pagina-90267",
+        "id_original": 90267,
+        "url": "https://portal.lucianopires.com.br/",
+        "titulo_original": "Home",
+        "publicado_em_site": "2024-10-17T22:43:51",
+        "atualizado_em_site": "2026-01-21T17:18:02"
+      }
+    ],
+    "tipos": [
+      {
+        "id": "post",
+        "nome": "Posts",
+        "rest_base": "posts",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": [
+          "category",
+          "post_tag",
+          "assuntos"
+        ]
+      },
+      {
+        "id": "page",
+        "nome": "Páginas",
+        "rest_base": "pages",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "attachment",
+        "nome": "Mídia",
+        "rest_base": "media",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "nav_menu_item",
+        "nome": "Itens do menu",
+        "rest_base": "menu-items",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": [
+          "nav_menu"
+        ]
+      },
+      {
+        "id": "wp_block",
+        "nome": "Padrões",
+        "rest_base": "blocks",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": [
+          "wp_pattern_category"
+        ]
+      },
+      {
+        "id": "wp_template",
+        "nome": "Modelos",
+        "rest_base": "templates",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "wp_template_part",
+        "nome": "Partes de modelo",
+        "rest_base": "template-parts",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "wp_global_styles",
+        "nome": "Estilos globais",
+        "rest_base": "global-styles",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "wp_navigation",
+        "nome": "Menus de navegação",
+        "rest_base": "navigation",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "wp_font_family",
+        "nome": "Famílias de fonte",
+        "rest_base": "font-families",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "wp_font_face",
+        "nome": "Tipos de fonte",
+        "rest_base": "font-families/(?P<font_family_id>[\\d]+)/font-faces",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "bdpp_layout",
+        "nome": "Layouts",
+        "rest_base": "bdpp_layout",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      }
+    ],
+    "taxonomias": [
+      {
+        "id": "category",
+        "nome": "Categorias",
+        "rest_base": "categories",
+        "namespace": "wp/v2",
+        "types": [
+          "post"
+        ],
+        "taxonomies": null
+      },
+      {
+        "id": "post_tag",
+        "nome": "Tags",
+        "rest_base": "tags",
+        "namespace": "wp/v2",
+        "types": [
+          "post"
+        ],
+        "taxonomies": null
+      },
+      {
+        "id": "nav_menu",
+        "nome": "Menus",
+        "rest_base": "menus",
+        "namespace": "wp/v2",
+        "types": [
+          "nav_menu_item"
+        ],
+        "taxonomies": null
+      },
+      {
+        "id": "wp_pattern_category",
+        "nome": "Categorias de padrão",
+        "rest_base": "wp_pattern_category",
+        "namespace": "wp/v2",
+        "types": [
+          "wp_block"
+        ],
+        "taxonomies": null
+      },
+      {
+        "id": "assuntos",
+        "nome": "Assunto",
+        "rest_base": "assuntos",
+        "namespace": "wp/v2",
+        "types": [
+          "post"
+        ],
+        "taxonomies": null
+      }
+    ],
+    "assuntos": [
+      {
+        "id": 5860,
+        "count": 38,
+        "link": "https://portal.lucianopires.com.br/assuntos/ciencia-tecnologia/",
+        "name": "Ciência &amp; Tecnologia",
+        "slug": "ciencia-tecnologia"
+      },
+      {
+        "id": 5861,
+        "count": 69,
+        "link": "https://portal.lucianopires.com.br/assuntos/comunicacao-artes/",
+        "name": "Comunicação &amp; Artes",
+        "slug": "comunicacao-artes"
+      },
+      {
+        "id": 5862,
+        "count": 61,
+        "link": "https://portal.lucianopires.com.br/assuntos/economia-sociedade/",
+        "name": "Economia &amp; Sociedade",
+        "slug": "economia-sociedade"
+      },
+      {
+        "id": 5863,
+        "count": 38,
+        "link": "https://portal.lucianopires.com.br/assuntos/educacao-esportes/",
+        "name": "Educação &amp; Esportes",
+        "slug": "educacao-esportes"
+      },
+      {
+        "id": 5864,
+        "count": 92,
+        "link": "https://portal.lucianopires.com.br/assuntos/politica-cidadania/",
+        "name": "Política &amp; Cidadania",
+        "slug": "politica-cidadania"
+      },
+      {
+        "id": 5865,
+        "count": 13,
+        "link": "https://portal.lucianopires.com.br/assuntos/saude-espiritualidade/",
+        "name": "Saúde &amp; Espiritualidade",
+        "slug": "saude-espiritualidade"
+      },
+      {
+        "id": 5866,
+        "count": 424,
+        "link": "https://portal.lucianopires.com.br/assuntos/trabalho-comportamento/",
+        "name": "Trabalho &amp; Comportamento",
+        "slug": "trabalho-comportamento"
+      },
+      {
+        "id": 5867,
+        "count": 0,
+        "link": "https://portal.lucianopires.com.br/assuntos/variedades/",
+        "name": "Variedades",
+        "slug": "variedades"
+      }
+    ],
+    "tags_total_informado": 6476
+  },
+  "site_autor": {
+    "base": "https://lucianopires.com.br/wp-json/wp/v2/",
+    "paginas": [
+      {
+        "id": "wp-lp-pagina-20279",
+        "id_original": 20279,
+        "url": "https://lucianopires.com.br/contrate/",
+        "titulo_original": "Contrate",
+        "publicado_em_site": "2025-03-05T11:17:04",
+        "atualizado_em_site": "2025-03-05T17:47:49"
+      },
+      {
+        "id": "wp-lp-pagina-18374",
+        "id_original": 18374,
+        "url": "https://lucianopires.com.br/politica-de-cookies/",
+        "titulo_original": "Política de Cookies",
+        "publicado_em_site": "2021-11-26T17:21:11",
+        "atualizado_em_site": "2021-11-26T17:21:11"
+      },
+      {
+        "id": "wp-lp-pagina-18334",
+        "id_original": 18334,
+        "url": "https://lucianopires.com.br/politica-de-privacidade/",
+        "titulo_original": "Política de privacidade",
+        "publicado_em_site": "2021-11-25T16:59:28",
+        "atualizado_em_site": "2021-11-26T11:54:30"
+      },
+      {
+        "id": "wp-lp-pagina-1340",
+        "id_original": 1340,
+        "url": "https://lucianopires.com.br/produtividade-antifragil/",
+        "titulo_original": "Produtividade Antifrágil",
+        "publicado_em_site": "2020-05-12T12:08:13",
+        "atualizado_em_site": "2020-05-19T01:35:08"
+      },
+      {
+        "id": "wp-lp-pagina-1028",
+        "id_original": 1028,
+        "url": "https://lucianopires.com.br/loja/",
+        "titulo_original": "Loja",
+        "publicado_em_site": "2020-02-01T12:32:29",
+        "atualizado_em_site": "2021-12-16T15:58:17"
+      },
+      {
+        "id": "wp-lp-pagina-1025",
+        "id_original": 1025,
+        "url": "https://lucianopires.com.br/cart/",
+        "titulo_original": "Carrinho de compras",
+        "publicado_em_site": "2020-02-01T11:42:56",
+        "atualizado_em_site": "2020-02-18T23:14:48"
+      },
+      {
+        "id": "wp-lp-pagina-1026",
+        "id_original": 1026,
+        "url": "https://lucianopires.com.br/checkout/",
+        "titulo_original": "Finalização &#038; pagamento",
+        "publicado_em_site": "2020-02-01T11:42:56",
+        "atualizado_em_site": "2020-02-18T23:14:44"
+      },
+      {
+        "id": "wp-lp-pagina-1027",
+        "id_original": 1027,
+        "url": "https://lucianopires.com.br/my-account/",
+        "titulo_original": "Minha conta",
+        "publicado_em_site": "2020-02-01T11:42:56",
+        "atualizado_em_site": "2020-02-18T23:14:40"
+      },
+      {
+        "id": "wp-lp-pagina-2",
+        "id_original": 2,
+        "url": "https://lucianopires.com.br/",
+        "titulo_original": "Início",
+        "publicado_em_site": "2018-12-19T17:56:03",
+        "atualizado_em_site": "2023-05-22T12:52:22"
+      },
+      {
+        "id": "wp-lp-pagina-183",
+        "id_original": 183,
+        "url": "https://lucianopires.com.br/quem-e-esse-cara/",
+        "titulo_original": "Quem é esse cara",
+        "publicado_em_site": "2019-01-04T09:53:40",
+        "atualizado_em_site": "2024-09-26T09:14:59"
+      },
+      {
+        "id": "wp-lp-pagina-697",
+        "id_original": 697,
+        "url": "https://lucianopires.com.br/quem-e-esse-cara/mini-bio/",
+        "titulo_original": "Mini bio",
+        "publicado_em_site": "2019-02-22T18:13:19",
+        "atualizado_em_site": "2023-07-03T18:37:57"
+      },
+      {
+        "id": "wp-lp-pagina-289",
+        "id_original": 289,
+        "url": "https://lucianopires.com.br/quem-e-esse-cara/palestrante/",
+        "titulo_original": "Palestrante",
+        "publicado_em_site": "2019-01-08T17:06:09",
+        "atualizado_em_site": "2023-08-01T18:03:15"
+      },
+      {
+        "id": "wp-lp-pagina-253",
+        "id_original": 253,
+        "url": "https://lucianopires.com.br/quem-e-esse-cara/escritor/",
+        "titulo_original": "Escritor",
+        "publicado_em_site": "2019-01-07T15:35:59",
+        "atualizado_em_site": "2019-03-30T12:10:26"
+      },
+      {
+        "id": "wp-lp-pagina-261",
+        "id_original": 261,
+        "url": "https://lucianopires.com.br/quem-e-esse-cara/podcaster/",
+        "titulo_original": "Podcaster",
+        "publicado_em_site": "2019-01-07T15:49:27",
+        "atualizado_em_site": "2019-03-30T12:12:20"
+      },
+      {
+        "id": "wp-lp-pagina-266",
+        "id_original": 266,
+        "url": "https://lucianopires.com.br/quem-e-esse-cara/videocaster/",
+        "titulo_original": "Videocaster",
+        "publicado_em_site": "2019-01-07T15:57:44",
+        "atualizado_em_site": "2019-03-30T12:20:24"
+      },
+      {
+        "id": "wp-lp-pagina-268",
+        "id_original": 268,
+        "url": "https://lucianopires.com.br/quem-e-esse-cara/cartunista/",
+        "titulo_original": "Cartunista",
+        "publicado_em_site": "2019-01-07T15:58:01",
+        "atualizado_em_site": "2019-03-30T11:54:07"
+      },
+      {
+        "id": "wp-lp-pagina-267",
+        "id_original": 267,
+        "url": "https://lucianopires.com.br/quem-e-esse-cara/aventureiro/",
+        "titulo_original": "Aventureiro",
+        "publicado_em_site": "2019-01-07T15:58:44",
+        "atualizado_em_site": "2019-03-30T12:21:39"
+      },
+      {
+        "id": "wp-lp-pagina-56",
+        "id_original": 56,
+        "url": "https://lucianopires.com.br/palestras/",
+        "titulo_original": "Palestras",
+        "publicado_em_site": "2018-12-26T10:37:04",
+        "atualizado_em_site": "2024-01-11T15:45:27"
+      },
+      {
+        "id": "wp-lp-pagina-175",
+        "id_original": 175,
+        "url": "https://lucianopires.com.br/depoimentos/",
+        "titulo_original": "Depoimentos",
+        "publicado_em_site": "2019-01-04T08:56:33",
+        "atualizado_em_site": "2024-01-16T13:45:09"
+      },
+      {
+        "id": "wp-lp-pagina-104",
+        "id_original": 104,
+        "url": "https://lucianopires.com.br/publicacoes/",
+        "titulo_original": "Publicações",
+        "publicado_em_site": "2019-01-03T10:01:40",
+        "atualizado_em_site": "2020-04-08T17:50:16"
+      },
+      {
+        "id": "wp-lp-pagina-7",
+        "id_original": 7,
+        "url": "https://lucianopires.com.br/luciano-no-seu-evento/",
+        "titulo_original": "Luciano no seu evento",
+        "publicado_em_site": "2018-12-19T18:09:55",
+        "atualizado_em_site": "2021-12-13T12:25:44"
+      },
+      {
+        "id": "wp-lp-pagina-379",
+        "id_original": 379,
+        "url": "https://lucianopires.com.br/contato/",
+        "titulo_original": "Contato",
+        "publicado_em_site": "2019-01-30T10:00:26",
+        "atualizado_em_site": "2019-04-17T16:27:50"
+      }
+    ],
+    "tipos": [
+      {
+        "id": "post",
+        "nome": "Posts",
+        "rest_base": "posts",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": [
+          "category",
+          "post_tag"
+        ]
+      },
+      {
+        "id": "page",
+        "nome": "Páginas",
+        "rest_base": "pages",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "attachment",
+        "nome": "Mídia",
+        "rest_base": "media",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "nav_menu_item",
+        "nome": "Itens do menu",
+        "rest_base": "menu-items",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": [
+          "nav_menu"
+        ]
+      },
+      {
+        "id": "wp_block",
+        "nome": "Padrões",
+        "rest_base": "blocks",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": [
+          "wp_pattern_category"
+        ]
+      },
+      {
+        "id": "wp_template",
+        "nome": "Modelos",
+        "rest_base": "templates",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "wp_template_part",
+        "nome": "Partes de modelo",
+        "rest_base": "template-parts",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "wp_global_styles",
+        "nome": "Estilos globais",
+        "rest_base": "global-styles",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "wp_navigation",
+        "nome": "Menus de navegação",
+        "rest_base": "navigation",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "wp_font_family",
+        "nome": "Famílias de fonte",
+        "rest_base": "font-families",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "wp_font_face",
+        "nome": "Tipos de fonte",
+        "rest_base": "font-families/(?P<font_family_id>[\\d]+)/font-faces",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      },
+      {
+        "id": "product",
+        "nome": "Produtos",
+        "rest_base": "product",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": [
+          "product_brand",
+          "product_cat",
+          "product_tag"
+        ]
+      },
+      {
+        "id": "wpcf7_contact_form",
+        "nome": "Formulários de contato",
+        "rest_base": "wpcf7_contact_form",
+        "namespace": "wp/v2",
+        "types": null,
+        "taxonomies": []
+      }
+    ],
+    "taxonomias": [
+      {
+        "id": "category",
+        "nome": "Categorias",
+        "rest_base": "categories",
+        "namespace": "wp/v2",
+        "types": [
+          "post"
+        ],
+        "taxonomies": null
+      },
+      {
+        "id": "post_tag",
+        "nome": "Tags",
+        "rest_base": "tags",
+        "namespace": "wp/v2",
+        "types": [
+          "post"
+        ],
+        "taxonomies": null
+      },
+      {
+        "id": "nav_menu",
+        "nome": "Menus",
+        "rest_base": "menus",
+        "namespace": "wp/v2",
+        "types": [
+          "nav_menu_item"
+        ],
+        "taxonomies": null
+      },
+      {
+        "id": "wp_pattern_category",
+        "nome": "Categorias de padrão",
+        "rest_base": "wp_pattern_category",
+        "namespace": "wp/v2",
+        "types": [
+          "wp_block"
+        ],
+        "taxonomies": null
+      },
+      {
+        "id": "product_brand",
+        "nome": "Marcas",
+        "rest_base": "product_brand",
+        "namespace": "wp/v2",
+        "types": [
+          "product"
+        ],
+        "taxonomies": null
+      },
+      {
+        "id": "product_cat",
+        "nome": "Categorias de produto",
+        "rest_base": "product_cat",
+        "namespace": "wp/v2",
+        "types": [
+          "product"
+        ],
+        "taxonomies": null
+      },
+      {
+        "id": "product_tag",
+        "nome": "Tags de produto",
+        "rest_base": "product_tag",
+        "namespace": "wp/v2",
+        "types": [
+          "product"
+        ],
+        "taxonomies": null
+      },
+      {
+        "id": "categorias-de-palestras",
+        "nome": "Categorias de Palestras",
+        "rest_base": "categorias-de-palestras",
+        "namespace": "wp/v2",
+        "types": [
+          "palestras"
+        ],
+        "taxonomies": null
+      },
+      {
+        "id": "categorias-produtividade",
+        "nome": "Categorias de Produtividade",
+        "rest_base": "categorias-produtividade",
+        "namespace": "wp/v2",
+        "types": [
+          "produtividade"
+        ],
+        "taxonomies": null
+      }
+    ]
+  }
+}

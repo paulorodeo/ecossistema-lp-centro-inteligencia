@@ -1,0 +1,541 @@
+{
+  "coleta": "2026-11-30",
+  "obras": [
+    {
+      "id": "obra-diario-lider",
+      "titulo": "Diário de um líder",
+      "estado": "titulo_documentado",
+      "ofertas_de_formatos_ids": [
+        "wp-lp-produto-1055",
+        "wp-lp-produto-1088",
+        "wp-lp-produto-1076"
+      ],
+      "ofertas_compostas_relacionadas_ids": [],
+      "fonte": "https://lucianopires.com.br/quem-e-esse-cara/escritor/"
+    },
+    {
+      "id": "obra-meu-everest",
+      "titulo": "Meu Everest",
+      "estado": "titulo_documentado",
+      "ofertas_de_formatos_ids": [
+        "wp-lp-produto-1081"
+      ],
+      "ofertas_compostas_relacionadas_ids": [
+        "wp-lp-produto-20295"
+      ],
+      "fonte": "https://lucianopires.com.br/publicacoes/"
+    },
+    {
+      "id": "obra-brasileiros-pocoto",
+      "titulo": "Brasileiros Pocotó",
+      "estado": "titulo_documentado",
+      "ofertas_de_formatos_ids": [
+        "wp-lp-produto-1049",
+        "wp-lp-produto-1085"
+      ],
+      "ofertas_compostas_relacionadas_ids": [],
+      "fonte": "https://lucianopires.com.br/produto/livro-brasileiros-pocoto/"
+    },
+    {
+      "id": "obra-me-engana-que-eu-gosto",
+      "titulo": "Me Engana Que Eu Gosto",
+      "estado": "titulo_documentado",
+      "ofertas_de_formatos_ids": [
+        "wp-lp-produto-1034",
+        "wp-lp-produto-1075"
+      ],
+      "ofertas_compostas_relacionadas_ids": [
+        "wp-lp-produto-1140"
+      ],
+      "fonte": "https://lucianopires.com.br/produto/e-book-me-engana-que-eu-gosto/"
+    },
+    {
+      "id": "obra-reflexoes-sobre-o-podcast",
+      "titulo": "Reflexões sobre o Podcast",
+      "estado": "titulo_documentado",
+      "ofertas_de_formatos_ids": [
+        "wp-lp-produto-1125"
+      ],
+      "ofertas_compostas_relacionadas_ids": [],
+      "fonte": "https://lucianopires.com.br/produto/reflexoes-sobre-o-podcast/"
+    },
+    {
+      "id": "obra-merdades-e-ventiras",
+      "titulo": "Merdades e Ventiras",
+      "estado": "titulo_documentado",
+      "ofertas_de_formatos_ids": [
+        "wp-lp-produto-18985",
+        "wp-lp-produto-18981"
+      ],
+      "ofertas_compostas_relacionadas_ids": [],
+      "fonte": "https://lucianopires.com.br/produto/merdades-e-ventiras-e-book/"
+    },
+    {
+      "id": "obra-cafezinho-livro",
+      "titulo": "Cafezinho",
+      "estado": "titulo_documentado",
+      "ofertas_de_formatos_ids": [
+        "wp-lp-produto-1244"
+      ],
+      "ofertas_compostas_relacionadas_ids": [
+        "wp-lp-produto-11412"
+      ],
+      "fonte": "https://lucianopires.com.br/produto/e-book-cafezinho/"
+    },
+    {
+      "id": "obra-nois-qui-invertemo",
+      "titulo": "NÓIS – Qui Invertemo As Coisa",
+      "estado": "titulo_documentado",
+      "ofertas_de_formatos_ids": [
+        "wp-lp-produto-1097"
+      ],
+      "ofertas_compostas_relacionadas_ids": [],
+      "fonte": "https://lucianopires.com.br/produto/e-book-nois-que-invertemo-as-coisa/"
+    },
+    {
+      "id": "obra-cafe-brasil-10-anos",
+      "titulo": "Café Brasil 10 Anos",
+      "estado": "titulo_documentado",
+      "ofertas_de_formatos_ids": [
+        "wp-lp-produto-1087",
+        "wp-lp-produto-1077"
+      ],
+      "ofertas_compostas_relacionadas_ids": [
+        "wp-lp-produto-1110"
+      ],
+      "fonte": "https://lucianopires.com.br/produto/e-book-cafe-brasil-10-anos/"
+    },
+    {
+      "id": "obra-leadership-diaries",
+      "titulo": "Leadership Diaries",
+      "estado": "titulo_documentado",
+      "ofertas_de_formatos_ids": [
+        "wp-lp-produto-1116"
+      ],
+      "ofertas_compostas_relacionadas_ids": [],
+      "fonte": "https://lucianopires.com.br/produto/e-book-leadership-diaries/"
+    }
+  ],
+  "edicoes_por_isbn": [
+    {
+      "id": "isbn-9788587537737",
+      "isbn13": "9788587537737",
+      "titulo_referenciado": "Brasileiros Pocotó",
+      "fonte": "https://www.travessa.com.br/brasileiros-pocoto-reflexoes-sobre-a-mediocridade-que-assola-o-brasil/artigo/adc5b317-4e9d-41b3-9cd3-4c9f5345782b",
+      "ano_informado": 2004,
+      "estado": "identificador_observado_em_catalogo_livreiro",
+      "edicao_confirmada": null,
+      "nota": "Há divergência de editora e edição nas referências bibliográficas. Não vinculado automaticamente ao produto da loja.",
+      "obra_id": "obra-brasileiros-pocoto"
+    },
+    {
+      "id": "isbn-9788589821018",
+      "isbn13": "9788589821018",
+      "titulo_referenciado": "Brasileiros Pocotó",
+      "fonte": "https://www.travessa.com.br/brasileiros-pocoto-reflexao-sobre-a-mediocridade-que-assola-o-brasil/artigo/a9b7e4b5-c486-4332-84c7-3ea07ff8708b",
+      "ano_informado": 2003,
+      "estado": "identificador_observado_em_catalogo_livreiro",
+      "edicao_confirmada": null,
+      "nota": "Numeração da edição aguarda consulta ao registro editorial.",
+      "obra_id": "obra-brasileiros-pocoto"
+    },
+    {
+      "id": "isbn-9788575090527",
+      "isbn13": "9788575090527",
+      "obra_id": "obra-meu-everest",
+      "editora_informada": "Geração Editorial",
+      "fonte": "https://www.kalapalo.com.br/bibliot/o-meu-everest/",
+      "nota": "Fonte editorial. A editora também indica Kalapalo como distribuidora.",
+      "oferta_id_confirmada": null,
+      "estado": "isbn_documentado_em_fonte",
+      "edicao_numerada": null
+    },
+    {
+      "id": "isbn-9788578551445",
+      "isbn13": "9788578551445",
+      "obra_id": "obra-meu-everest",
+      "editora_informada": "Giz Editorial",
+      "fonte": "https://www.touchelivros.com.br/meu-everest/",
+      "nota": "Catálogo livreiro.",
+      "oferta_id_confirmada": null,
+      "estado": "isbn_documentado_em_fonte",
+      "edicao_numerada": null
+    },
+    {
+      "id": "isbn-9786550070137",
+      "isbn13": "9786550070137",
+      "obra_id": "obra-meu-everest",
+      "editora_informada": "Cafe Brasil",
+      "fonte": "https://www.touchelivros.com.br/meu-everest-2/",
+      "nota": "Catálogo livreiro.",
+      "oferta_id_confirmada": null,
+      "estado": "isbn_documentado_em_fonte",
+      "edicao_numerada": null
+    },
+    {
+      "id": "isbn-9788562900099",
+      "isbn13": "9788562900099",
+      "obra_id": "obra-diario-lider",
+      "editora_informada": "Original",
+      "fonte": "https://www.travessa.com.br/ProdutoAmp.aspx?CodArtigo=34d9a4e3-9699-4983-aaec-fb3d911a2e33",
+      "nota": "Catálogo livreiro.",
+      "oferta_id_confirmada": null,
+      "estado": "isbn_documentado_em_fonte",
+      "edicao_numerada": null
+    },
+    {
+      "id": "isbn-9788563249715",
+      "isbn13": "9788563249715",
+      "obra_id": "obra-me-engana-que-eu-gosto",
+      "editora_informada": "Reino Editorial",
+      "fonte": "https://www.touchelivros.com.br/me-engana-que-eu-gosto-dois-meio-brasis-jamais-somarao-um-brasil-inteiro/",
+      "nota": "Catálogo livreiro.",
+      "oferta_id_confirmada": null,
+      "estado": "isbn_documentado_em_fonte",
+      "edicao_numerada": null
+    },
+    {
+      "id": "isbn-9788566293067",
+      "isbn13": "9788566293067",
+      "obra_id": "obra-reflexoes-sobre-o-podcast",
+      "editora_informada": "Marsupial Editora",
+      "fonte": "https://portal2015.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/extensao-e-cultura/thaumacast/thaumacast_ep002",
+      "nota": "Referência bibliográfica institucional. A obra lista vários autores.",
+      "oferta_id_confirmada": null,
+      "estado": "isbn_documentado_em_fonte",
+      "edicao_numerada": null
+    }
+  ],
+  "ofertas": [
+    {
+      "id": "wp-lp-produto-20295",
+      "id_original": 20295,
+      "titulo_original": "Kit 25 exemplares Meu Everest",
+      "url": "https://lucianopires.com.br/produto/kit-25-exemplares-meu-everest/",
+      "classe": "oferta_composta",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-meu-everest",
+      "classe_normalizada": "kit",
+      "formato_declarado": null,
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-20270",
+      "id_original": 20270,
+      "titulo_original": "LíderCast Business",
+      "url": "https://lucianopires.com.br/produto/lidercast-business/",
+      "classe": "outro_produto",
+      "isbn_observados": [],
+      "obra_referenciada_id": null,
+      "classe_normalizada": "outra_oferta",
+      "formato_declarado": null,
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-20111",
+      "id_original": 20111,
+      "titulo_original": "Mastermind MLA 5.0",
+      "url": "https://lucianopires.com.br/produto/mla-5-0-copia/",
+      "classe": "outro_produto",
+      "isbn_observados": [],
+      "obra_referenciada_id": null,
+      "classe_normalizada": "outra_oferta",
+      "formato_declarado": null,
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-18985",
+      "id_original": 18985,
+      "titulo_original": "Merdades e Ventiras – E-book",
+      "url": "https://lucianopires.com.br/produto/merdades-e-ventiras-e-book/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-merdades-e-ventiras",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "ebook",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-18981",
+      "id_original": 18981,
+      "titulo_original": "Merdades e Ventiras – Capa Dura",
+      "url": "https://lucianopires.com.br/produto/merdades-e-ventiras-capa-dura/",
+      "classe": "outro_produto",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-merdades-e-ventiras",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "capa_dura",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-18991",
+      "id_original": 18991,
+      "titulo_original": "Curso Merdades e Ventiras",
+      "url": "https://lucianopires.com.br/produto/combo-curso-merdades-e-ventiras/",
+      "classe": "outro_produto",
+      "isbn_observados": [],
+      "obra_referenciada_id": null,
+      "classe_normalizada": "outra_oferta",
+      "formato_declarado": null,
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-17070",
+      "id_original": 17070,
+      "titulo_original": "Camisetas e Canecas",
+      "url": "https://lucianopires.com.br/produto/camisetas-e-canecas/",
+      "classe": "outro_produto",
+      "isbn_observados": [],
+      "obra_referenciada_id": null,
+      "classe_normalizada": "outra_oferta",
+      "formato_declarado": null,
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-11412",
+      "id_original": 11412,
+      "titulo_original": "Combo Cafezinho – Livro + E-book",
+      "url": "https://lucianopires.com.br/produto/combo-cafezinho-livro-e-book/",
+      "classe": "oferta_composta",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-cafezinho-livro",
+      "classe_normalizada": "combo",
+      "formato_declarado": null,
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1244",
+      "id_original": 1244,
+      "titulo_original": "E-book Cafezinho",
+      "url": "https://lucianopires.com.br/produto/e-book-cafezinho/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-cafezinho-livro",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "ebook",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1428",
+      "id_original": 1428,
+      "titulo_original": "PAI – Plano de Ação Imediata",
+      "url": "https://lucianopires.com.br/produto/pai-plano-de-acao-imediata/",
+      "classe": "outro_produto",
+      "isbn_observados": [],
+      "obra_referenciada_id": null,
+      "classe_normalizada": "outra_oferta",
+      "formato_declarado": null,
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1218",
+      "id_original": 1218,
+      "titulo_original": "Assinatura do Café Brasil Premium",
+      "url": "https://lucianopires.com.br/produto/assinatura-do-cafe-brasil-premium/",
+      "classe": "outro_produto",
+      "isbn_observados": [],
+      "obra_referenciada_id": null,
+      "classe_normalizada": "outra_oferta",
+      "formato_declarado": null,
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1081",
+      "id_original": 1081,
+      "titulo_original": "E-book Meu Everest",
+      "url": "https://lucianopires.com.br/produto/meu-everest-ebook/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-meu-everest",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "ebook",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1049",
+      "id_original": 1049,
+      "titulo_original": "Livro Brasileiros Pocotó",
+      "url": "https://lucianopires.com.br/produto/livro-brasileiros-pocoto/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-brasileiros-pocoto",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "livro_impresso",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1085",
+      "id_original": 1085,
+      "titulo_original": "E-book Brasileiros Pocotó",
+      "url": "https://lucianopires.com.br/produto/e-book-brasileiros-pocoto/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-brasileiros-pocoto",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "ebook",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1055",
+      "id_original": 1055,
+      "titulo_original": "Livro Diário de um líder",
+      "url": "https://lucianopires.com.br/produto/diario-de-um-lider/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-diario-lider",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "livro_impresso",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1116",
+      "id_original": 1116,
+      "titulo_original": "E-book Leadership Diaries",
+      "url": "https://lucianopires.com.br/produto/e-book-leadership-diaries/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-leadership-diaries",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "ebook",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1088",
+      "id_original": 1088,
+      "titulo_original": "E-book Diário De Um Líder",
+      "url": "https://lucianopires.com.br/produto/e-book-o-diario-de-um-lider/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-diario-lider",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "ebook",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1076",
+      "id_original": 1076,
+      "titulo_original": "Podbook Diário De Um Líder",
+      "url": "https://lucianopires.com.br/produto/podbook-diario-de-um-lider/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-diario-lider",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "podbook",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1034",
+      "id_original": 1034,
+      "titulo_original": "E-book Me Engana Que Eu Gosto",
+      "url": "https://lucianopires.com.br/produto/e-book-me-engana-que-eu-gosto/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-me-engana-que-eu-gosto",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "ebook",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1075",
+      "id_original": 1075,
+      "titulo_original": "Podbook Me Engana Que Eu Gosto",
+      "url": "https://lucianopires.com.br/produto/podbook-me-engana-que-eu-gosto/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-me-engana-que-eu-gosto",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "podbook",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1140",
+      "id_original": 1140,
+      "titulo_original": "Combo Me Engana Que Eu Gosto",
+      "url": "https://lucianopires.com.br/produto/combo-me-engana-que-eu-gosto/",
+      "classe": "oferta_composta",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-me-engana-que-eu-gosto",
+      "classe_normalizada": "combo",
+      "formato_declarado": null,
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1097",
+      "id_original": 1097,
+      "titulo_original": "E-book NÓIS – Qui Invertemo As Coisa",
+      "url": "https://lucianopires.com.br/produto/e-book-nois-que-invertemo-as-coisa/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-nois-qui-invertemo",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "ebook",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1087",
+      "id_original": 1087,
+      "titulo_original": "E-book Café Brasil 10 Anos",
+      "url": "https://lucianopires.com.br/produto/e-book-cafe-brasil-10-anos/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-cafe-brasil-10-anos",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "ebook",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1077",
+      "id_original": 1077,
+      "titulo_original": "Podbook Café Brasil 10 anos",
+      "url": "https://lucianopires.com.br/produto/podbook-cafe-brasil-10-anos/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-cafe-brasil-10-anos",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "podbook",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1110",
+      "id_original": 1110,
+      "titulo_original": "Combo Café Brasil – 10 Anos",
+      "url": "https://lucianopires.com.br/produto/combo-cafe-brasil-10-anos/",
+      "classe": "oferta_composta",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-cafe-brasil-10-anos",
+      "classe_normalizada": "combo",
+      "formato_declarado": null,
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1125",
+      "id_original": 1125,
+      "titulo_original": "Livro Reflexões sobre o Podcast",
+      "url": "https://lucianopires.com.br/produto/reflexoes-sobre-o-podcast/",
+      "classe": "oferta_de_edicao",
+      "isbn_observados": [],
+      "obra_referenciada_id": "obra-reflexoes-sobre-o-podcast",
+      "classe_normalizada": "oferta_de_formato",
+      "formato_declarado": "livro_impresso",
+      "edicao_isbn_id_confirmada": null
+    },
+    {
+      "id": "wp-lp-produto-1042",
+      "id_original": 1042,
+      "titulo_original": "CD Brasil Hinos à Paisana",
+      "url": "https://lucianopires.com.br/produto/audio-brasil-hinos-a-paisana/",
+      "classe": "outro_produto",
+      "isbn_observados": [],
+      "obra_referenciada_id": null,
+      "classe_normalizada": "outra_oferta",
+      "formato_declarado": null,
+      "edicao_isbn_id_confirmada": null
+    }
+  ],
+  "pendencias": [
+    "Associar ofertas a ISBNs somente com ficha comprovada do formato. ISBNs com dígito verificador válido não provam a associação.",
+    "Leadership Diaries e Diário de um líder mantêm registros distintos até comprovar o vínculo de tradução.",
+    "Brasileiros Pocotó tem dados divergentes de editora e número de edição nas fontes; preservar os dois ISBNs e investigar o registro editorial.",
+    "Os componentes de kits e combos podem incluir itens de outras obras. A relação registrada identifica a obra referenciada no título."
+  ]
+}

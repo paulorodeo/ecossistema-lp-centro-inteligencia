@@ -1,0 +1,393 @@
+{
+  "versao": "1.1-revisao-operacional-l006",
+  "regra": "Definições redigidas para o acervo. Revisões aplicam-se apenas a IDs existentes; autoria intelectual tem registro próprio.",
+  "revisoes": [
+    {
+      "id": "termo-wp-179",
+      "definicao": "Produção, distribuição e consumo de recursos e bens.",
+      "inclusao": "Análises de mercados, atividade econômica ou distribuição de recursos.",
+      "exclusao": "Menções isoladas a preços sem análise econômica.",
+      "proximos_nao_sinonimos": [
+        "finanças"
+      ]
+    },
+    {
+      "id": "termo-wp-1248",
+      "definicao": "Rótulo de pessoa que identifica Tom Coelho como possível entidade do corpus.",
+      "inclusao": "Nome explícito e papel documentado na ficha ou no conteúdo.",
+      "exclusao": "Atribuir autoria pelo uso da tag.",
+      "proximos_nao_sinonimos": [
+        "autor"
+      ]
+    },
+    {
+      "id": "termo-wp-222",
+      "definicao": "Influência que procura dirigir escolhas ou percepções de forma pouco transparente.",
+      "inclusao": "Discussões sobre distorção, pressão ou mecanismos de persuasão encoberta.",
+      "exclusao": "Persuasão explícita ou simples interferência técnica.",
+      "proximos_nao_sinonimos": [
+        "persuasão"
+      ]
+    },
+    {
+      "id": "termo-wp-308",
+      "definicao": "Ações e padrões de conduta de pessoas ou grupos.",
+      "inclusao": "Explicação de decisões, hábitos ou respostas observáveis.",
+      "exclusao": "Apenas traços atribuídos sem análise de conduta.",
+      "proximos_nao_sinonimos": [
+        "atitude"
+      ]
+    },
+    {
+      "id": "termo-wp-974",
+      "definicao": "Disposição que orienta como a pessoa avalia uma situação ou age.",
+      "inclusao": "Tomada de posição, disposição de agir ou iniciativa discutida.",
+      "exclusao": "Confundir atitude com todo comportamento observável.",
+      "proximos_nao_sinonimos": [
+        "comportamento"
+      ]
+    },
+    {
+      "id": "termo-wp-655",
+      "definicao": "Escolha de representantes ou decisões públicas por votação formal.",
+      "inclusao": "Disputa, organização ou implicações de eleições.",
+      "exclusao": "Escolhas privadas ou uso metafórico de voto.",
+      "proximos_nao_sinonimos": [
+        "voto"
+      ]
+    },
+    {
+      "id": "termo-wp-737",
+      "definicao": "Atividades laborais e a organização de suas condições.",
+      "inclusao": "Debates sobre exigências, vínculos ou ambiente de trabalho.",
+      "exclusao": "Mencionar uma profissão sem desenvolver relações de trabalho.",
+      "proximos_nao_sinonimos": [
+        "emprego"
+      ]
+    },
+    {
+      "id": "termo-wp-1275",
+      "definicao": "Coordenação de recursos, processos e responsabilidades para alcançar objetivos.",
+      "inclusao": "Discussões sobre gestão de equipes, organizações ou processos.",
+      "exclusao": "Generalizar para toda liderança ou influência informal.",
+      "proximos_nao_sinonimos": [
+        "liderança"
+      ]
+    },
+    {
+      "id": "termo-wp-650",
+      "definicao": "Uso indevido de poder ou posição para obter vantagem imprópria.",
+      "inclusao": "Investigação, exemplos ou mecanismos específicos de corrupção.",
+      "exclusao": "Acusações vagas, incompetência ou mera discordância.",
+      "proximos_nao_sinonimos": [
+        "fraude"
+      ]
+    },
+    {
+      "id": "termo-wp-227",
+      "definicao": "Condição de poder agir, escolher ou expressar-se dentro de limites discutidos.",
+      "inclusao": "A liberdade é examinada como princípio, direito ou condição prática.",
+      "exclusao": "Empregar livre como descrição de preço, agenda ou formato.",
+      "proximos_nao_sinonimos": [
+        "autonomia"
+      ]
+    },
+    {
+      "id": "termo-wp-152",
+      "definicao": "Seleção entre alternativas distinguíveis.",
+      "inclusao": "Discussão de opções, critérios e consequências de escolher.",
+      "exclusao": "Mera ação sem alternativas identificadas.",
+      "proximos_nao_sinonimos": [
+        "tomada de decisão"
+      ]
+    },
+    {
+      "id": "termo-wp-850",
+      "definicao": "Rótulo para rupturas graves em contextos econômicos, organizacionais ou pessoais.",
+      "inclusao": "Contexto permite identificar o domínio e explicar o que se rompe.",
+      "exclusao": "Uso retórico sem contexto, ou assumir automaticamente crise econômica.",
+      "proximos_nao_sinonimos": [
+        "incerteza"
+      ]
+    },
+    {
+      "id": "termo-wp-856",
+      "definicao": "Trajetória profissional e transições ao longo do trabalho.",
+      "inclusao": "Entradas, progressão, mudança de área ou reposicionamento profissional.",
+      "exclusao": "Apenas citar o cargo atual de uma pessoa.",
+      "proximos_nao_sinonimos": [
+        "trabalho"
+      ]
+    },
+    {
+      "id": "termo-wp-118",
+      "definicao": "Restrição, supressão ou condicionamento da circulação de expressão.",
+      "inclusao": "A fonte discute quem restringe, o que é restringido e como.",
+      "exclusao": "Qualquer crítica, moderação ou edição descrita sem contexto.",
+      "proximos_nao_sinonimos": [
+        "liberdade de expressão"
+      ]
+    },
+    {
+      "id": "termo-wp-817",
+      "definicao": "Geração de ideias ou soluções que combinam novidade e pertinência.",
+      "inclusao": "Processos criativos, repertórios ou exemplos de criação.",
+      "exclusao": "Tratar implementação de inovação como sinônimo.",
+      "proximos_nao_sinonimos": [
+        "inovação"
+      ]
+    },
+    {
+      "id": "termo-wp-178",
+      "definicao": "Conjunto de ideias e valores que organiza interpretações da sociedade e da política.",
+      "inclusao": "Análise de visões de mundo e seus efeitos.",
+      "exclusao": "Rótulo pejorativo sem conteúdo conceitual.",
+      "proximos_nao_sinonimos": [
+        "opinião"
+      ]
+    },
+    {
+      "id": "termo-wp-791",
+      "definicao": "Formato editorial de publicação seriada de episódios, geralmente em áudio.",
+      "inclusao": "Classificar a forma de publicação quando a fonte identifica episódio ou feed.",
+      "exclusao": "Inferir que podcast é o assunto de todo episódio.",
+      "proximos_nao_sinonimos": [
+        "programa"
+      ]
+    },
+    {
+      "id": "termo-wp-654",
+      "definicao": "Direitos, deveres e formas de participação na vida pública.",
+      "inclusao": "Debates sobre exercício de direitos ou participação cívica.",
+      "exclusao": "Usar a tag para qualquer referência ao país ou à política.",
+      "proximos_nao_sinonimos": [
+        "democracia"
+      ]
+    },
+    {
+      "id": "termo-wp-869",
+      "definicao": "Organização da vida coletiva e das relações entre grupos e instituições.",
+      "inclusao": "Questões de convivência, estruturas sociais ou transformações coletivas.",
+      "exclusao": "Classificar toda menção à palavra sociedade.",
+      "proximos_nao_sinonimos": [
+        "cidadania"
+      ]
+    },
+    {
+      "id": "termo-wp-846",
+      "definicao": "Estudo e prática de entender públicos e posicionar ofertas ou mensagens.",
+      "inclusao": "Estratégias de marca, comunicação de mercado ou construção de demanda.",
+      "exclusao": "Confundir com venda direta ou promoção isolada.",
+      "proximos_nao_sinonimos": [
+        "vendas"
+      ]
+    },
+    {
+      "id": "termo-wp-177",
+      "definicao": "Rótulo contextual para posições políticas descritas como esquerda.",
+      "inclusao": "Fonte explicita o sentido político e o contexto.",
+      "exclusao": "Direção espacial ou imputar filiação a pessoas sem evidência.",
+      "proximos_nao_sinonimos": [
+        "ideologia"
+      ]
+    },
+    {
+      "id": "termo-wp-1897",
+      "definicao": "Alteração relevante em práticas, situações ou estruturas ao longo do tempo.",
+      "inclusao": "A fonte descreve o que mudou, por quê ou com quais efeitos.",
+      "exclusao": "Ocorrência verbal sem discussão da transição.",
+      "proximos_nao_sinonimos": [
+        "inovação"
+      ]
+    },
+    {
+      "id": "termo-wp-259",
+      "definicao": "Investigação de fundamentos, conceitos e argumentos sobre conhecimento, ação ou realidade.",
+      "inclusao": "O conteúdo trabalha perguntas, conceitos ou autores filosóficos.",
+      "exclusao": "Uso coloquial de filosofia como lema organizacional.",
+      "proximos_nao_sinonimos": [
+        "pensamento crítico"
+      ]
+    },
+    {
+      "id": "termo-wp-692",
+      "definicao": "Rede e infraestrutura de comunicação e seus efeitos sociais ou tecnológicos.",
+      "inclusao": "Discute a rede, sua organização, acesso ou efeitos.",
+      "exclusao": "Confundir com uma rede social ou qualquer publicação online.",
+      "proximos_nao_sinonimos": [
+        "redes sociais"
+      ]
+    },
+    {
+      "id": "termo-wp-1427",
+      "definicao": "Técnicas e artefatos aplicados a finalidades práticas.",
+      "inclusao": "Tecnologia ou transformação técnica é objeto de discussão.",
+      "exclusao": "Citar uma ferramenta sem análise de sua função.",
+      "proximos_nao_sinonimos": [
+        "inovação"
+      ]
+    },
+    {
+      "id": "termo-wp-4",
+      "definicao": "Práticas, repertórios e sentidos partilhados por grupos ao longo do tempo.",
+      "inclusao": "Formas de expressão, costumes, artes ou processos culturais em foco.",
+      "exclusao": "Confundir automaticamente com identidade nacional ou clima organizacional.",
+      "proximos_nao_sinonimos": [
+        "identidade"
+      ]
+    },
+    {
+      "id": "termo-wp-4399",
+      "definicao": "Referência a um surto com disseminação ampla; o evento específico depende da fonte.",
+      "inclusao": "Data e contexto apontam a pandemia discutida.",
+      "exclusao": "Assumir Covid-19 sem marcador contextual.",
+      "proximos_nao_sinonimos": [
+        "Covid-19"
+      ]
+    },
+    {
+      "id": "termo-wp-174",
+      "definicao": "Rótulo contextual para posições políticas descritas como direita.",
+      "inclusao": "Fonte explicita o sentido político e o contexto.",
+      "exclusao": "Direção espacial ou inferir posição de pessoas apenas por associação.",
+      "proximos_nao_sinonimos": [
+        "ideologia"
+      ]
+    },
+    {
+      "id": "termo-wp-773",
+      "definicao": "Juízo, avaliação ou posição que alguém expressa sobre tema específico.",
+      "inclusao": "A análise distingue opinião, argumento e afirmação verificável.",
+      "exclusao": "Atribuir o que um convidado disse ao apresentador.",
+      "proximos_nao_sinonimos": [
+        "fato"
+      ]
+    },
+    {
+      "id": "termo-wp-4550",
+      "definicao": "Rótulo abreviado que pode indicar setor agropecuário, um evento ou seu ambiente editorial.",
+      "inclusao": "Resolver o sentido no título e na descrição antes de vincular ao agronegócio.",
+      "exclusao": "Mesclar toda ocorrência de agro à tag agronegócio.",
+      "proximos_nao_sinonimos": [
+        "agronegócio"
+      ]
+    },
+    {
+      "id": "termo-wp-4655",
+      "definicao": "Pessoas identificadas por produção de conteúdo e influência pública em plataformas.",
+      "inclusao": "A função de influenciador está expressa na fonte.",
+      "exclusao": "Usar presença em redes como prova do papel.",
+      "proximos_nao_sinonimos": [
+        "criador"
+      ]
+    },
+    {
+      "id": "termo-wp-1178",
+      "definicao": "Plataformas e interações digitais estruturadas por conexões entre usuários.",
+      "inclusao": "Discussão sobre redes, plataformas ou efeitos de interação.",
+      "exclusao": "Confundir com toda a internet.",
+      "proximos_nao_sinonimos": [
+        "internet"
+      ]
+    },
+    {
+      "id": "termo-wp-2079",
+      "definicao": "Enfrentamento de barreiras ou recuperação em relação a um desafio.",
+      "inclusao": "A fonte distingue o desafio e o processo de superá-lo.",
+      "exclusao": "Inferir resiliência ou antifragilidade apenas por haver adversidade.",
+      "proximos_nao_sinonimos": [
+        "resiliência"
+      ]
+    },
+    {
+      "id": "termo-wp-816",
+      "definicao": "Organização do poder político por participação pública e instituições representativas.",
+      "inclusao": "Discussão de regras, práticas ou limites democráticos.",
+      "exclusao": "Usar toda menção eleitoral como prova de discussão de democracia.",
+      "proximos_nao_sinonimos": [
+        "eleições"
+      ]
+    },
+    {
+      "id": "termo-wp-13",
+      "definicao": "Processo formal de responsabilização que pode levar à perda de cargo político.",
+      "inclusao": "O procedimento ou um episódio identificado é assunto do conteúdo.",
+      "exclusao": "Chamar qualquer destituição ou crítica institucional de impeachment.",
+      "proximos_nao_sinonimos": [
+        "responsabilização"
+      ]
+    },
+    {
+      "id": "termo-wp-3975",
+      "definicao": "Tradição de formação articulada em gramática, lógica e retórica.",
+      "inclusao": "Referência explícita à tradição, a seus componentes ou à série editorial identificada.",
+      "exclusao": "Atribuir a Luciano a criação do método.",
+      "proximos_nao_sinonimos": [
+        "Educação Clássica"
+      ]
+    },
+    {
+      "id": "termo-wp-956",
+      "definicao": "Disposição de admitir que outras pessoas defendam posições ou práticas diferentes.",
+      "inclusao": "Convivência com divergências aparece como valor ou problema.",
+      "exclusao": "Confundir tolerância com aprovação ou indiferença.",
+      "proximos_nao_sinonimos": [
+        "respeito"
+      ]
+    },
+    {
+      "id": "termo-wp-185",
+      "definicao": "Princípios ou prioridades que orientam julgamentos e condutas.",
+      "inclusao": "Valores discutidos como critérios de ação.",
+      "exclusao": "Valores numéricos ou monetários.",
+      "proximos_nao_sinonimos": [
+        "ética"
+      ]
+    },
+    {
+      "id": "termo-wp-2529",
+      "definicao": "Rótulo de debate sobre informações enganosas apresentadas como notícia.",
+      "inclusao": "O conteúdo examina veracidade, circulação ou uso do rótulo.",
+      "exclusao": "Assumir que toda opinião divergente é falsa.",
+      "proximos_nao_sinonimos": [
+        "desinformação"
+      ]
+    },
+    {
+      "id": "termo-wp-301",
+      "definicao": "Expressão editorial sobre converter intenção ou projeto em execução.",
+      "inclusao": "O texto desenvolve passagem da ideia à realização.",
+      "exclusao": "Atribuir ao autor a criação da expressão sem documentação.",
+      "proximos_nao_sinonimos": [
+        "acabativa"
+      ]
+    },
+    {
+      "id": "termo-wp-402",
+      "definicao": "Capacidade de dar acabamento e continuidade prática às iniciativas, no sentido discutido no acervo.",
+      "inclusao": "Há definição ou aplicação do termo acabativa; conservar o crédito ao texto de Stephen Kanitz.",
+      "exclusao": "Apresentar a palavra como criação de Luciano ou como sinônimo exato de iniciativa.",
+      "proximos_nao_sinonimos": [
+        "iniciativa"
+      ]
+    },
+    {
+      "id": "termo-wp-2842",
+      "definicao": "Expressão editorial empregada para caracterizar o exercício ou cultivo da capacidade de pensar.",
+      "inclusao": "Ocorrência explícita de Fitness Intelectual e descrição de seu uso na fonte.",
+      "exclusao": "Atribuir origem, autoria exclusiva ou método formal a partir da tag.",
+      "proximos_nao_sinonimos": [
+        "pensamento crítico"
+      ]
+    },
+    {
+      "id": "termo-wp-3391",
+      "definicao": "Expressão usada para discutir como críticas podem oferecer contribuição a quem as recebe.",
+      "inclusao": "O conteúdo utiliza o rótulo ou descreve critérios de feedback construtivo.",
+      "exclusao": "Declarar sinonímia universal ou criação exclusiva.",
+      "proximos_nao_sinonimos": [
+        "feedback"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "regra": "Confirma o papel no registro WordPress indicado. Validação de identidade global ou de episódios revisitados exige evidência adicional.",
+  "itens": [
+    {
+      "origem_id": "wp-cb-25679",
+      "nome": "Murilo Gun",
+      "url": "https://portal.lucianopires.com.br/lidercast-011-murilo-gun/",
+      "localizador": "Descrição: indica nominalmente o participante do episódio 011.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-47952",
+      "nome": "Alexandre Barroso",
+      "url": "https://portal.lucianopires.com.br/lidercast-070-alexandre-barroso/",
+      "localizador": "Descrição: indicação de com quem foi a conversa.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-59512",
+      "nome": "Romeo Busarello",
+      "url": "https://portal.lucianopires.com.br/lidercast-109-romeo-busarello/",
+      "localizador": "Descrição: indicação de com quem foi a conversa.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-85071",
+      "nome": "José Luiz Tejon",
+      "url": "https://portal.lucianopires.com.br/lidercast-257-jose-luiz-tejon/",
+      "localizador": "Descrição: apresentação nominal da pessoa trazida ao programa.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-86192",
+      "nome": "Alexandre Barroso",
+      "url": "https://portal.lucianopires.com.br/lidercast-70-alexandre-barroso-revisitado/",
+      "localizador": "Descrição: revisita à conversa com o participante.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-88994",
+      "nome": "William Borghetti",
+      "url": "https://portal.lucianopires.com.br/lidercast-314-william-borghetti/",
+      "localizador": "Início da descrição, identificado como convidado.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-93413",
+      "nome": "Romeo Busarello",
+      "url": "https://portal.lucianopires.com.br/lidercast-romeo-busarello-revisitado/",
+      "localizador": "Descrição: revisita à conversa de 2018.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-94789",
+      "nome": "William Borghetti",
+      "url": "https://portal.lucianopires.com.br/lidercast-william-borghetti-revisitado/",
+      "localizador": "Descrição: revisita ao episódio com o participante.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-95161",
+      "nome": "José Luiz Tejon Megido",
+      "url": "https://portal.lucianopires.com.br/lidercast-426-jose-luiz-tejon-megido-o-brasil-que-produz/",
+      "localizador": "Descrição: indicação de com quem é a conversa.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-95252",
+      "nome": "Antonio da Luz",
+      "url": "https://portal.lucianopires.com.br/lidercast-429-antonio-da-luz-economia-do-agronegocio/",
+      "localizador": "Descrição: nome da pessoa trazida para o episódio.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-95354",
+      "nome": "Renato Buranello",
+      "url": "https://portal.lucianopires.com.br/lidercast-432-especial-andav-renato-buranello-caminhos-para-financiar-o-agro/",
+      "localizador": "Descrição: convite explícito, no Especial Andav.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-95401",
+      "nome": "Joy Britts",
+      "url": "https://portal.lucianopires.com.br/lidercast-434-joy-britts-ciencia-comportamental/",
+      "localizador": "Início da descrição, identificada como pessoa recebida no episódio.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-95484",
+      "nome": "Marcelo Camargo",
+      "url": "https://portal.lucianopires.com.br/lidercast-436-marcelo-camargo-marketing-e-transformacao-digital/",
+      "localizador": "Início da descrição, identificado como convidado.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    },
+    {
+      "origem_id": "wp-cb-95508",
+      "nome": "Jessé Guimarães",
+      "url": "https://portal.lucianopires.com.br/lidercast-437-jesse-guimaraes-ia-para-eficiencia/",
+      "localizador": "Início da descrição, identificado como convidado.",
+      "nivel": "E3",
+      "papel": "convidado_no_registro"
+    }
+  ]
+}

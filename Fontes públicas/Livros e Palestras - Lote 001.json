@@ -1,0 +1,38 @@
+{
+  "itens": [
+    {
+      "id": "obra-diario-lider",
+      "titulo_original": "Diário de um líder",
+      "tipo": "livro",
+      "fonte": "https://lucianopires.com.br/quem-e-esse-cara/escritor/",
+      "edicao": null,
+      "isbn": null
+    },
+    {
+      "id": "obra-meu-everest",
+      "titulo_original": "Meu Everest",
+      "tipo": "livro",
+      "fonte": "https://lucianopires.com.br/publicacoes/",
+      "edicao": null,
+      "isbn": null
+    },
+    {
+      "id": "palestra-lideranca-nutritiva",
+      "titulo_original": "Liderança Nutritiva",
+      "tipo": "palestra",
+      "fonte": "https://lucianopires.com.br/palestras/lideranca-nutritiva/"
+    },
+    {
+      "id": "palestra-formula-inovacao",
+      "titulo_original": "A Fórmula da Inovação",
+      "tipo": "palestra",
+      "fonte": "https://lucianopires.com.br/palestras/a-formula-da-inovacao-2/?category=lideranca-e-inovacao"
+    },
+    {
+      "id": "palestra-lideranca-servico-publico",
+      "titulo_original": "Liderança e Transformação no Serviço Público",
+      "tipo": "palestra",
+      "fonte": "https://lucianopires.com.br/palestras/lideranca-e-transformacao-no-servico-publico/"
+    }
+  ]
+}

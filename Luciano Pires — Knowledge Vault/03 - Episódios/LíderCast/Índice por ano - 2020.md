@@ -1,0 +1,43 @@
+# LíderCast · 2020
+
+<!-- LOTE 009: inicio gerado -->
+[[03 - Episódios/LíderCast/Índice por ano|Voltar ao índice]]
+
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-ed5392d58da4853c|LíderCast 181 – Christian Gurtner]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-2b5319f97aeb13d0|LíderCast 182 – Alexis Fontaine]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-045d75bfa32d433f|LíderCast 183 – Antonio Mamede]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-2b3616fc5e462d31|LíderCast 184 – Michelle Susan]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-f0c13c17a1250fca|LíderCast 185 – Sérgio Victor]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-3a1e4e6acc816c6c|LíderCast 186 – Jorge Cury Neto]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-74a163b26b175bd3|LíderCast 187 – Rabino Ventura]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-f8d69427e0f9386d|LíderCast 188 – Emerson Muzeli]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-e019069323808a7a|LíderCast 189 – Deborah Alves]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-743eed585decddde|LíderCast 190 – Alcides Braga]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-7cd072e3fddb8311|LíderCast 191 – Giovani Colacicco]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-661b1055777abeb6|LíderCast 192 – Eduardo Villela]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-0ae61fe88e7c9c89|LíderCast 193 – Paulo Eduardo Martins]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-40fd62dceb174ae6|LíderCast 194 – Vitor Bastos]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-6827c9881e84772d|LíderCast 195 – Patrick Santos]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-caca4b054344cf94|LíderCast 196 – Rapha Avellar]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-78863be416410ad6|LíderCast 197 – Luciana Cardoso]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-2a6dc965e970edb4|LíderCast 198 – Hélio Contador.]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-1f295580eeac127c|LíderCast 199 – Ricardo Corrêa]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-cf5498c26941d1c9|LíderCast 200 – Marcio Ballas]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-50c15153f8d47b5c|LíderCast 201 – Marco Piquini]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-cf228a9553a05052|LíderCast 202 – Richard Vasconcelos]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-c3ef4838b3aa950b|LíderCast 203 – Marllon Gnocchi]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-http---lucianopire-29c7c06e3dd9d353|LíderCast 204 – Marco Bianchi]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-f58ed09e-d7e5-4172-8b31-ac5a013252de|LiderCast 205 - Lorenzo Ridolfi]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-b0fc020a-d47b-4003-b53a-ac5a01331ea8|LiderCast 206 – Alessandro Loiola]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-385ef5a2-426e-465e-bd61-ac6900cbcce6|LiderCast 207 - Danilo Balu]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-63924790-e26f-42ed-be31-ac7001322050|LiderCast 208 - Alon Lavi]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-66dfde91-0486-46c8-990b-ac77014254f8|LiderCast 209 - Gabriel Lima]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-8482279f-ccf8-42fa-923d-ac7e0160d703|LiderCast 210 - Sarah Rosa]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-d0276aa3-0cbe-49e6-a4b5-ac85011e3387|LiderCast 211 - Luis Grottera]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-4ed4506b-64f1-4341-8323-ac8b011faa7c|LiderCast 212 - Felipe Oliva]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-a9df442c-bbad-4843-9818-ac93012ff9b6|LiderCast 213 - Brunna Farizel e Lucas Moreira-adv]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-1f26e950-8739-4cd8-98fa-ac9a0165063f|LíderCast 214 - Bianca Oliveira]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-19cbfc13-1e1f-4922-8a4e-aca100fa8e67|LiderCast 215 - Marco Antonio Villa]]
+<!-- LOTE 009: fim gerado -->
+
+## Anotações pessoais

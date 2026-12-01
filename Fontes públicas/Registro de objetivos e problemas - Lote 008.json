@@ -1,0 +1,346 @@
+{
+  "objetivos": [
+    {
+      "id": "obj-008-001",
+      "tipo": "objetivo",
+      "rotulo": "Criar condições para o desenvolvimento da equipe",
+      "necessidade_id": "nec-001",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-002",
+      "tipo": "objetivo",
+      "rotulo": "Comunicar uma ideia de forma compreensível",
+      "necessidade_id": "nec-002",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-003",
+      "tipo": "objetivo",
+      "rotulo": "Examinar alegações antes de aceitá-las",
+      "necessidade_id": "nec-003",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-004",
+      "tipo": "objetivo",
+      "rotulo": "Concluir iniciativas",
+      "necessidade_id": "nec-004",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-005",
+      "tipo": "objetivo",
+      "rotulo": "Refletir sobre minha trajetória",
+      "necessidade_id": "nec-005",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-006",
+      "tipo": "objetivo",
+      "rotulo": "Investigar possibilidades para meu negócio",
+      "necessidade_id": "nec-006",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-007",
+      "tipo": "objetivo",
+      "rotulo": "Refletir sobre respostas à adversidade",
+      "necessidade_id": "nec-007",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-008",
+      "tipo": "objetivo",
+      "rotulo": "Comparar alternativas antes de decidir",
+      "necessidade_id": "nec-008",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-009",
+      "tipo": "objetivo",
+      "rotulo": "Ampliar meu repertório de leitura",
+      "necessidade_id": "nec-009",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-010",
+      "tipo": "objetivo",
+      "rotulo": "Entender fenômenos da vida pública",
+      "necessidade_id": "nec-010",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-011",
+      "tipo": "objetivo",
+      "rotulo": "Montar um plano em cenário incerto",
+      "necessidade_id": "nec-011",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-012",
+      "tipo": "objetivo",
+      "rotulo": "Dar críticas que ajudem a outra pessoa",
+      "necessidade_id": "nec-012",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-013",
+      "tipo": "objetivo",
+      "rotulo": "Explicitar critérios de conduta",
+      "necessidade_id": "nec-013",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-014",
+      "tipo": "objetivo",
+      "rotulo": "Usar melhor o próprio tempo",
+      "necessidade_id": "nec-014",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-015",
+      "tipo": "objetivo",
+      "rotulo": "Refletir sobre como reagir a uma mudança",
+      "necessidade_id": "nec-015",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-016",
+      "tipo": "objetivo",
+      "rotulo": "Refletir sobre a educação dos filhos",
+      "necessidade_id": "nec-016",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "obj-008-017",
+      "tipo": "objetivo",
+      "rotulo": "Refletir sobre sinais de maturidade",
+      "necessidade_id": "nec-017",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    }
+  ],
+  "problemas": [
+    {
+      "id": "prob-008-001",
+      "tipo": "problema",
+      "rotulo": "Equipe com poucas oportunidades de crescimento",
+      "necessidade_id": "nec-001",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-002",
+      "tipo": "problema",
+      "rotulo": "Ideias pouco claras para quem ouve",
+      "necessidade_id": "nec-002",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-003",
+      "tipo": "problema",
+      "rotulo": "Alegações circulam sem exame suficiente",
+      "necessidade_id": "nec-003",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-004",
+      "tipo": "problema",
+      "rotulo": "Projetos iniciados ficam inacabados",
+      "necessidade_id": "nec-004",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-005",
+      "tipo": "problema",
+      "rotulo": "Incerteza sobre rumo pessoal ou profissional",
+      "necessidade_id": "nec-005",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-006",
+      "tipo": "problema",
+      "rotulo": "Dúvidas sobre escolhas ao empreender",
+      "necessidade_id": "nec-006",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-007",
+      "tipo": "problema",
+      "rotulo": "Dificuldade para reagir diante da adversidade",
+      "necessidade_id": "nec-007",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-008",
+      "tipo": "problema",
+      "rotulo": "Critérios de escolha pouco claros",
+      "necessidade_id": "nec-008",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-009",
+      "tipo": "problema",
+      "rotulo": "Repertório de referências limitado",
+      "necessidade_id": "nec-009",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-010",
+      "tipo": "problema",
+      "rotulo": "Fenômenos sociais difíceis de contextualizar",
+      "necessidade_id": "nec-010",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-011",
+      "tipo": "problema",
+      "rotulo": "Futuro incerto dificulta o planejamento",
+      "necessidade_id": "nec-011",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-012",
+      "tipo": "problema",
+      "rotulo": "Feedback difícil pode gerar atrito",
+      "necessidade_id": "nec-012",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-013",
+      "tipo": "problema",
+      "rotulo": "Critérios de conduta em disputa",
+      "necessidade_id": "nec-013",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-014",
+      "tipo": "problema",
+      "rotulo": "Dificuldade para distribuir tempo entre compromissos",
+      "necessidade_id": "nec-014",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-015",
+      "tipo": "problema",
+      "rotulo": "Uma mudança em curso demanda adaptação",
+      "necessidade_id": "nec-015",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-016",
+      "tipo": "problema",
+      "rotulo": "Dúvidas sobre como apoiar o desenvolvimento dos filhos",
+      "necessidade_id": "nec-016",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    },
+    {
+      "id": "prob-008-017",
+      "tipo": "problema",
+      "rotulo": "Dificuldade de identificar o que caracteriza uma reação madura",
+      "necessidade_id": "nec-017",
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "origem": "curadoria_do_projeto",
+      "estado": "candidata",
+      "versao": "008.1"
+    }
+  ]
+}

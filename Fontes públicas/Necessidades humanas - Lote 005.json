@@ -1,0 +1,34 @@
+{
+  "base": "Mapa de necessidades - Lote 004.json",
+  "preserva_12_ids": [
+    "nec-001",
+    "nec-002",
+    "nec-003",
+    "nec-004",
+    "nec-005",
+    "nec-006",
+    "nec-007",
+    "nec-008",
+    "nec-009",
+    "nec-010",
+    "nec-011",
+    "nec-012"
+  ],
+  "novas_propostas": [
+    {
+      "id": "nec-013",
+      "rotulo": "Quero avaliar minhas decisões à luz de princípios éticos",
+      "tipo": "necessidade_humana_candidata",
+      "problema": "Dificuldade de avaliar decisões quando o critério de conduta está em disputa.",
+      "objetivo": "Explicitar critérios antes de julgar uma decisão.",
+      "competencia": "Argumentação ética",
+      "interesse": "Ética aplicada",
+      "contexto": "Decisões pessoais ou profissionais",
+      "percurso_candidato": null,
+      "estado": "pendente",
+      "tema_id": "tema-004",
+      "conteudo_id": "wp-cb-22544",
+      "fonte": "https://portal.lucianopires.com.br/o-eticometro/"
+    }
+  ]
+}

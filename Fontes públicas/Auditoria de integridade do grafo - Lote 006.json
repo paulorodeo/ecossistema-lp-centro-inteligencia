@@ -1,0 +1,2189 @@
+{
+  "nos_anteriores": 555,
+  "arestas_anteriores": 523,
+  "tipos_verificados": [
+    "aborda_candidato",
+    "aplicacao_candidata",
+    "broader",
+    "documenta_uso_ou_atribuicao",
+    "entrevista",
+    "menciona",
+    "narrower",
+    "possui_edicao",
+    "possui_oferta",
+    "related"
+  ],
+  "hierarquia": {
+    "areas": 5,
+    "macros": 10,
+    "termos": 131,
+    "erros": [],
+    "conflitos_broader_related": [],
+    "sem_superior": [
+      "lugar-001",
+      "termo-ambiguo-001",
+      "termo-wp-851",
+      "termo-wp-115",
+      "termo-wp-550",
+      "termo-wp-177",
+      "termo-wp-174",
+      "termo-wp-270",
+      "termo-wp-18",
+      "termo-wp-195",
+      "termo-wp-147",
+      "termo-wp-1248",
+      "termo-wp-791",
+      "termo-wp-4655",
+      "termo-wp-1204",
+      "termo-wp-4550",
+      "termo-wp-850",
+      "termo-wp-5310",
+      "termo-wp-15",
+      "termo-wp-829",
+      "termo-wp-4950",
+      "termo-wp-4399",
+      "termo-wp-956",
+      "termo-wp-951"
+    ]
+  },
+  "orfaos_anteriores": [
+    {
+      "id": "cbp-000002",
+      "tipo": "curso",
+      "rotulo": "Curso BRAINROT - O que está acontecendo com nosso cérebro?",
+      "fonte": "https://www.cafebrasilpremium.com.br/app",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "cbp-000016",
+      "tipo": "curso",
+      "rotulo": "Curso - Escreva e Publique seu Livro",
+      "fonte": "https://www.cafebrasilpremium.com.br/app",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-0125fe8d7a485f9257e1acec",
+      "tipo": "candidato_convidado",
+      "rotulo": "Sidney Del Gaudio",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-0a9db5d8bd2f207bc537c423",
+      "tipo": "candidato_convidado",
+      "rotulo": "Marcelo Schmid",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-0aee03363fc315d444feb9e6",
+      "tipo": "candidato_convidado",
+      "rotulo": "Marcelo Neri",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-0c121a132894b262d9282586",
+      "tipo": "candidato_conceito",
+      "rotulo": "Pensamento Crítico",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-0d95a3acf942153a4e0c4a1d",
+      "tipo": "candidato_conceito",
+      "rotulo": "Atenção",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-0e6948174b8b4ed9807e0b02",
+      "tipo": "candidato_convidado",
+      "rotulo": "Samer Agi",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-15a6b01c38b97aef83707716",
+      "tipo": "candidato_convidado",
+      "rotulo": "Leandro Narloch",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-1a5891e4353093184548d662",
+      "tipo": "candidato_convidado",
+      "rotulo": "Marcelo Simonato",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-1fd1730dac3ca6f971614104",
+      "tipo": "candidato_convidado",
+      "rotulo": "Reginaldo Ferreira",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-231afa0f0a1a7f6a4b629cb7",
+      "tipo": "candidato_convidado",
+      "rotulo": "Marcelo Pimenta",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-23ff231bc688125b29d850a3",
+      "tipo": "candidato_convidado",
+      "rotulo": "Luis Pedro Ferreira",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-2f4d2599954780339dd3a137",
+      "tipo": "candidato_convidado",
+      "rotulo": "Roberto Caruso",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-2fd753126b80446161c13e63",
+      "tipo": "candidato_convidado",
+      "rotulo": "Paula Esteves",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-31c812128ec92562a4174dd9",
+      "tipo": "candidato_convidado",
+      "rotulo": "Edu Camargo",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-37f242e60d2d82dc50af8d23",
+      "tipo": "candidato_convidado",
+      "rotulo": "Antonio da Luz",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-3885f0f4074d98b5ffe53252",
+      "tipo": "candidato_convidado",
+      "rotulo": "Arri Coser",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-3c006c7513d6060313b86735",
+      "tipo": "candidato_convidado",
+      "rotulo": "Paula Schmitt",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-46a3107019fa69ce03cb50d5",
+      "tipo": "candidato_convidado",
+      "rotulo": "Renata Rivetti",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-47dc6ad8a2edf0bffbe352b9",
+      "tipo": "candidato_convidado",
+      "rotulo": "Juliano Costa",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-4b0241779a3b39ad4c731bc5",
+      "tipo": "candidato_convidado",
+      "rotulo": "Renato Buranello",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-4c51fde4fc71f697889c6d49",
+      "tipo": "candidato_evento",
+      "rotulo": "Especial Andav",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-5054d6d61f80bfbdc03d4610",
+      "tipo": "candidato_convidado",
+      "rotulo": "Ewertton Gonzaga",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-506e5ef7413feec2bbd6b8af",
+      "tipo": "candidato_convidado",
+      "rotulo": "Edson Lopes",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-5a6b06a75982b54ddeb5fa5b",
+      "tipo": "candidato_convidado",
+      "rotulo": "Waldir Franzini",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-5b7beff87d890aa7df3dd435",
+      "tipo": "candidato_convidado",
+      "rotulo": "Ingo Plöger",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-5babff293f4489bdfffd32d8",
+      "tipo": "candidato_convidado",
+      "rotulo": "Antonio Beiram",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-5e38775cff8501f4a8c40cf5",
+      "tipo": "candidato_convidado",
+      "rotulo": "Fredy Machado",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-63b501dd9de324e5c8f5fbfa",
+      "tipo": "candidato_convidado",
+      "rotulo": "Christian Gurtner",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-642caec813587903cbc8a755",
+      "tipo": "candidato_conceito",
+      "rotulo": "Comunicação",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-65c8e6b347713972ffa65182",
+      "tipo": "candidato_convidado",
+      "rotulo": "Gustavo Maia",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-6cc5bff08311107878168648",
+      "tipo": "candidato_convidado",
+      "rotulo": "Mauricio de Cunto",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-6d305bc7e1cf839c326a82ef",
+      "tipo": "candidato_convidado",
+      "rotulo": "Leandro Bueno",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-6e41e6d29ecb7b66ace040ae",
+      "tipo": "candidato_referencia_musical",
+      "rotulo": "Marvio Ciribelli",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-7129ca1282caea94817f3d25",
+      "tipo": "candidato_convidado",
+      "rotulo": "Soraya Zanin",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-78a56c2f8510b64442588c99",
+      "tipo": "candidato_convidado",
+      "rotulo": "Renato Politi",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-819ad0750cbfcf709832239c",
+      "tipo": "candidato_convidado",
+      "rotulo": "Jessé Guimarães",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-81d4d2fbbdbfb19a1c6ac0f6",
+      "tipo": "candidato_conceito",
+      "rotulo": "Antifragilidade",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-82e2676f228edb462b4e3911",
+      "tipo": "candidato_convidado",
+      "rotulo": "Ricardo Bonacin",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-83984475d43409215a14b262",
+      "tipo": "candidato_convidado",
+      "rotulo": "Lilian Aliprandini",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-9039711407c2b3f81264ec50",
+      "tipo": "candidato_convidado",
+      "rotulo": "Henrique Prata",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-9a0ac72248d6232775282c60",
+      "tipo": "candidato_convidado",
+      "rotulo": "Anaclaudia Zani Ramos",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-9fb1682594b5a4c7e74b4ee9",
+      "tipo": "candidato_convidado",
+      "rotulo": "Joy Britts",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-a19bf23600e66c424065ff3f",
+      "tipo": "candidato_convidado",
+      "rotulo": "Gleiber Morato",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-a27e9dda35b2a1a9d1820292",
+      "tipo": "candidato_convidado",
+      "rotulo": "Marcelo Camargo",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-a6f2941e87ebfdec84ddbd84",
+      "tipo": "candidato_convidado",
+      "rotulo": "Rafael Barbosa",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-a823c958c92bfb3b73f93f42",
+      "tipo": "candidato_convidado",
+      "rotulo": "José Luiz Tejon Megido",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-a8fda55d92ea0bd319cd0c24",
+      "tipo": "candidato_convidado",
+      "rotulo": "Mércio Gomes",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-aac1692c988b43c5bcf1c627",
+      "tipo": "candidato_convidado",
+      "rotulo": "Juliana Brito",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-ab477ddb8f7a14e4361ec5c4",
+      "tipo": "candidato_conceito",
+      "rotulo": "Liderança",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-ac10f0bdb5e00a7bfa984277",
+      "tipo": "candidato_convidado",
+      "rotulo": "Cláudio Ribeiro de Jesus",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-b04f58b2ddedeafa67bc5419",
+      "tipo": "candidato_convidado",
+      "rotulo": "Epitácio Júnior",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-b8b72da746d6bd341b96a39c",
+      "tipo": "candidato_convidado",
+      "rotulo": "Flavia Oliveira",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-bcdf65e952eb3f5cdd6306dd",
+      "tipo": "candidato_conceito",
+      "rotulo": "Distração digital",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-c7f6bd390397d741f572b7cd",
+      "tipo": "candidato_convidado",
+      "rotulo": "Thiago Azevedo",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-c886b54fd5370635fda63179",
+      "tipo": "candidato_convidado",
+      "rotulo": "Artur Grymbaun",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-c96ac8888a923c42d9eac2f2",
+      "tipo": "candidato_convidado",
+      "rotulo": "Fábio Ota",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-caa41746f2c8198255597ef5",
+      "tipo": "candidato_convidado",
+      "rotulo": "Nuno Vancetto",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-caaa27e7b989e9b2e328d2ec",
+      "tipo": "candidato_convidado",
+      "rotulo": "A autoconfiança pela imagem",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-ce31daea236e487f3f2ecebb",
+      "tipo": "candidato_convidado",
+      "rotulo": "Lucas Souto Ribeiro",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-d308680b4b56cbd875e254dc",
+      "tipo": "candidato_convidado",
+      "rotulo": "Carla Nórcia",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-d66f42c588ce0ee3e1fa8e8b",
+      "tipo": "candidato_convidado",
+      "rotulo": "Karina Kapazi",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-d841e07c4f688103ae52da4f",
+      "tipo": "candidato_convidado",
+      "rotulo": "Alberto Yoshida",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-d973ac140544b475768decb6",
+      "tipo": "candidato_convidado",
+      "rotulo": "Rafael Soares",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-db464906c7b3abd450b73ee1",
+      "tipo": "candidato_convidado",
+      "rotulo": "Edrey Momo",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-dcbfcff554995dfcc9d2de76",
+      "tipo": "candidato_convidado",
+      "rotulo": "Amauri Gouveia",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-dd8ec049e6e935237328ea96",
+      "tipo": "candidato_convidado",
+      "rotulo": "Lilian Carvalho",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-e5f489aee4eabfb9e3b5e953",
+      "tipo": "candidato_convidado",
+      "rotulo": "Rafaela Provensi",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-ecbba3af95f9238e3efdec20",
+      "tipo": "candidato_conceito",
+      "rotulo": "Ética",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-ed1773c7ca5b6bebe95f9cf5",
+      "tipo": "candidato_convidado",
+      "rotulo": "Diogo Patoilo",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-eda568482d7a6c51018f2b6b",
+      "tipo": "candidato_convidado",
+      "rotulo": "Antonio Henrique",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-f1c415e3859ed8c4010cb823",
+      "tipo": "candidato_convidado",
+      "rotulo": "Bruno Musa",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-f59e9377c9afecefdda70793",
+      "tipo": "candidato_convidado",
+      "rotulo": "Bruno Portnoi",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-fa223d4c68f34042ed4fe1e8",
+      "tipo": "candidato_convidado",
+      "rotulo": "Luis Gonzalez",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-fe5addd72938bf2ca40c34f2",
+      "tipo": "candidato_convidado",
+      "rotulo": "Alon Lavi",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-fea110c421971f76da69634b",
+      "tipo": "candidato_conceito",
+      "rotulo": "Planejamento",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "ent-candidata-ffb2876bc1ec42445fa0828a",
+      "tipo": "candidato_convidado",
+      "rotulo": "Angelina Bejgrowicz",
+      "fonte": null,
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "nec-002",
+      "tipo": "necessidade",
+      "rotulo": "nec-002",
+      "fonte": "Mapa de necessidades - Lote 004.json",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "nec-004",
+      "tipo": "necessidade",
+      "rotulo": "nec-004",
+      "fonte": "Mapa de necessidades - Lote 004.json",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "nec-005",
+      "tipo": "necessidade",
+      "rotulo": "nec-005",
+      "fonte": "Mapa de necessidades - Lote 004.json",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "nec-006",
+      "tipo": "necessidade",
+      "rotulo": "nec-006",
+      "fonte": "Mapa de necessidades - Lote 004.json",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "nec-007",
+      "tipo": "necessidade",
+      "rotulo": "nec-007",
+      "fonte": "Mapa de necessidades - Lote 004.json",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "nec-009",
+      "tipo": "necessidade",
+      "rotulo": "nec-009",
+      "fonte": "Mapa de necessidades - Lote 004.json",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "nec-010",
+      "tipo": "necessidade",
+      "rotulo": "nec-010",
+      "fonte": "Mapa de necessidades - Lote 004.json",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "org-cafe-brasil-editorial",
+      "tipo": "organizacao",
+      "rotulo": "Café Brasil Editorial Ltda",
+      "fonte": "https://podcasts.apple.com/br/podcast/lidercast-caf%C3%A9-brasil/id1007913628",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "palestra-a-formula-da-inovacao",
+      "tipo": "palestra",
+      "rotulo": "Comunicação em Tempos de Cólera",
+      "fonte": "https://lucianopires.com.br/palestras/a-formula-da-inovacao/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "palestra-gente-nutritiva-vendedor-nutritivo",
+      "tipo": "palestra",
+      "rotulo": "Gente Nutritiva/Vendedor Nutritivo",
+      "fonte": "https://lucianopires.com.br/palestras/gente-nutritiva-vendedor-nutritivo/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "palestra-produtividade-antifragil",
+      "tipo": "palestra",
+      "rotulo": "Produtividade Antifrágil",
+      "fonte": "https://lucianopires.com.br/palestras/produtividade-antifragil/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "pessoa-luciano-pires",
+      "tipo": "pessoa",
+      "rotulo": "Luciano Pires",
+      "fonte": "https://lucianopires.com.br/quem-e-esse-cara/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "programa-rss-cb",
+      "tipo": "programa",
+      "rotulo": "Canal Café Brasil",
+      "fonte": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/d4cef5c8-cee0-4ac8-a2e5-b4010135e689/676eef67-39ad-4721-a8d2-b4010135e69d/podcast.rss",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "programa-rss-cl",
+      "tipo": "programa",
+      "rotulo": "Café com Leite",
+      "fonte": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/4bb8524e-9d5a-4c66-98a9-b4010134d6c9/7cd088e0-d2c7-483e-a1b5-b4010134d6d5/podcast.rss",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "programa-rss-cm",
+      "tipo": "programa",
+      "rotulo": "Café Brasil Musical",
+      "fonte": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/d4cef5c8-cee0-4ac8-a2e5-b4010135e689/51cae7d3-fa3c-4192-ba93-b405015927be/podcast.rss",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "programa-rss-cz",
+      "tipo": "programa",
+      "rotulo": "Cafezinho",
+      "fonte": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/65fc11a8-fe14-41ff-95da-b401013597b8/1d2138df-440b-4846-b037-b401013597c3/podcast.rss",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "programa-rss-lc",
+      "tipo": "programa",
+      "rotulo": "Lidercast Café Brasil",
+      "fonte": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/96b1993c-7047-47e4-a6db-b40101365c75/e1cf8bf6-ae5b-4ccc-9499-b40101365c7e/podcast.rss",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-0563430f-7ca4-42b1-b571-b0ad00ff972d",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 295 - Gustavo Cerbasi",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-295-gustavo-cerbasi",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-154fb97f-78cb-467a-b3e6-aef30147e4d1",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 835 - O cilindro de Ciro",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-835-o-cilindro-de-ciro",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-30db57f0-94b0-436a-a80e-adc501130dba",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 430 – A desigualdade nossa de cada dia",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-430-a-desigualdade-nossa-de-cada-dia",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/2nktin/LiderCast_183_-_Antonio_Mamede.m4a",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 183 – Antonio Mamede",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-183-antonio-mamede",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/2yh56u/Cafe_Brasil_029_-_Seu_Duarte_Dona_Dora.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 029 – Seu Duarte Dona Dora",
+      "fonte": "https://omny.fm/shows/cafe-brasil/029-seu-duarte-dona-dora",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/6hmru6/286-a-fantastica-fabrica-de-estupidez.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 286 – A fantástica fábrica de estupidez",
+      "fonte": "https://omny.fm/shows/cafe-brasil/286-a-fant-stica-f-brica-de-estupidez",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/7cqdd3/Cafe_Brasil_016_-_Natal.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 016 – Natal",
+      "fonte": "https://omny.fm/shows/cafe-brasil/016-natal",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/95e2i3/389-os-dois-deuses-do-brasil.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 389 – Os dois deuses do Brasil",
+      "fonte": "https://omny.fm/shows/cafe-brasil/389-os-dois-deuses-do-brasil",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/9qkcht/549-os-quatro-compromissos.m4a",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 549 – Os quatro compromissos",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-549-os-quatro-compromissos",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/izq3a4/495-crise-ou-transformacao.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 495 – Crise ou transformação",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-495-crise-ou-transforma-o",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/myuawy/Cafe_Brasil_629_-_Gramsci_e_os_cadernos_do_carcere.m4a",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 629 – Gramsci e os Cadernos do Cárcere",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-629-gramsci-e-os-cadernos-do-c-rcere",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/rv76sh/157-hinos-a-paisana.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 157 – Hinos a Paisana",
+      "fonte": "https://omny.fm/shows/cafe-brasil/157-hinos-a-paisana",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/uzi9ux/Cafe_Brasil_098_-_Resignado.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 098 – Resignando",
+      "fonte": "https://omny.fm/shows/cafe-brasil/098-resignando",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/waudjn/Cafe_Brasil_205_-_Nordestinadas.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 205 – Nordestinadas",
+      "fonte": "https://omny.fm/shows/cafe-brasil/205-nordestinadas",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/wr5y5s/Cafezinho_236_-_Farinha_Pouca.mp3",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 236 – Farinha Pouca",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-236-farinha-pouca",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cb-http://lucianopires.podbean.com/mf/feed/zhzesg/480-a-critica-nutritiva.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 480 – A crítica nutritiva",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-480-a-cr-tica-nutritiva",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-191d9f05-57ce-4bf8-8004-b06d00bd84b4",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite 56 -A_Lei",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-57-a-lei",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-2829ac5d-8340-45d3-9030-b0f0010526d0",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite 70 -Saci-Pererê",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-brasil-70-saci-perer",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-2f436439-38ae-4f1e-b340-b4fb010fd7ea",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite - Ulisses E O Canto Das Sereias",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-ulisses-e-o-canto-das-sereias",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-78eb6e5d-6c5b-4da3-9193-b21800134c74",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite Especial -A pedra e a areia",
+      "fonte": "https://omny.fm/shows/cafe-brasil/hist40-a-pedra-e-a-areia",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-7dbf38d4-eb39-4b5a-aa42-b05000eef049",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite 53 - O Minotauro",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-53-o-minotauro",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-887800e1-b84c-4abb-ac9e-b28d00d5d2cb",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite – O Nosso Hino- Revisitado",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-com-leite-o-nosso-hino-revisitado",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-9b4e979b-6de4-4805-a818-ae1900d77272",
+      "tipo": "podcast",
+      "rotulo": "Café com Leite - Episódio piloto",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/cafe-brasil-piloto-cafe-com-leite",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-a3092fba-4e67-41b6-a3b0-b3d1002ddaa1",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite Especial - Livros são convites",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-com-leite-especial-livros-s-o-convites",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-b2c65c49-d7ad-42ca-a6f5-b143015e3751",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite Especial - Tutu Marambá",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-especial-tutu-maramb",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-b58fc8a5-8b24-46d4-8cae-af2a00e3815e",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite 19 – O Nosso Hino",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-19-o-nosso-hino",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-d3289825-4ca9-4a9d-aa5d-aecb00bec6af",
+      "tipo": "podcast",
+      "rotulo": "Um convite para você",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/um-convite-para-voc",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-d3614b99-4fac-4140-85cf-afc2013e76fb",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite 37 - O ovo que você come",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-37-o-ovo-que-voc-come",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-e5bc9049-e7ee-43fd-a431-b38900e8b796",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite Especial - O Burro em pele de Leão",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-com-leite-especial-o-burro-em-pele-de-le-o",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-ee3d5bd2-6c68-40f3-af05-b34a0140b590",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite Especial -A Lenda da Ratoeira - A indiferença custa caro.",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-com-leite-especial-a-lenda-da-ratoeira-a-indiferen-a-custa-caro",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-faef7e2e-dbc4-4ba6-9366-b42400ce4b41",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite Especial - Mente e Corpo Juntos",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-com-leite-especial-mente-e-corpo-juntos",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cl-fd6b7153-1ca0-432a-8886-b4620154c6c2",
+      "tipo": "podcast",
+      "rotulo": "Café Com Leite Especial - O que é guerra",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-especial-o-que-guerra",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-046e0b3c-13ba-4b12-9c42-af7900d12e23",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 855 - Alguém me avisou",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-855-algu-m-me-avisou",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-79dc1800-9295-4531-a8bb-b071013feb02",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 726 - Gently Weeps",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-726-gently-weeps",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-9315413e-2350-4934-9244-adfe00cc1484",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 800 - The devil in my fingers",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafe-brasil-800-the-devil-in-my-fingers",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-f3a5379e-eb9a-465a-ae1a-af2a00dfc1a8",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 843 - O nosso hino",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-843-o-nosso-hino",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/42dgzy/306-chorei-chorei.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 306 – Chorei, chorei…",
+      "fonte": "https://omny.fm/shows/cafe-brasil/306-chorei-chorei",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/4esiu6/424-aos-vinte-e-sete.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 424 – Aos Vinte e Sete",
+      "fonte": "https://omny.fm/shows/cafe-brasil/424-aos-vinte-e-sete",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/awhsfv/Cafe_Brasil_106_-_Pinguinho_de_gente.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 106 – Pinguinho de Gente",
+      "fonte": "https://omny.fm/shows/cafe-brasil/106-pinguinho-de-gente",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/d2fytc/Cafe_Brasil_225_-_Especial_de_Natal.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 225 – Especial de Natal",
+      "fonte": "https://omny.fm/shows/cafe-brasil/225-especial-de-natal",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/pbmter/Cafe_Brasil_646_-_Harry_Nilsson.m4a",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 646 – Harry Nilsson",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-646-harry-nilsson",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/piagtw/275-bohemian-rhapsody.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 275 – Bohemian Rhapsody",
+      "fonte": "https://omny.fm/shows/cafe-brasil/275-bohemian-rhapsody",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/pypgkn/455-bohemian-rhapsody-revisitada.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 455 – Bohemian Rhapsody Revisitada",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-455-bohemian-rhapsody-revisitada",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/qfqmnk/Cafe_Brasil_587_-_Podres_de_mimados_1_.m4a",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 587 – Podres de Mimados",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-587-podres-de-mimados",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/uqxzw8/500-caleidoscopio.mp3",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 500 – Caleidoscópio",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-500-caleidosc-pio",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cm-http://lucianopires.podbean.com/mf/feed/x6ynkb/Cafe_Brasil_594_-_Sultans_of_swing.m4a",
+      "tipo": "podcast",
+      "rotulo": "Café Brasil 594 – Sultans of Swing",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-594-sultans-of-swing",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cz-01823ff9-c25d-48c6-a54f-ace201067e29",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 365 - (IN)segurança nacional",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-365-in-seguran-a-nacional",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cz-15780c37-ff3e-48da-8f39-b07001567692",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 583 - O Home Theater",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-583-o-home-theater",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cz-6efa6d64-de8c-430f-bd5b-ac4a0118c7f0",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 322 – O deleite",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-322-o-deleite",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cz-7634c308-5bcc-4a19-94ad-af90002f649e",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 555 - Pirataria ou democratização",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-555-pirataria-ou-democratiza-o",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cz-a9ffbafa-56e4-439c-b71d-ad9800f66db2",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 417 – We are the world",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-417-we-are-the-world",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cz-e5c5a8a2-3c28-4407-89f9-af2a010a5384",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 532 - Eu saí do armário político",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-532-eu-sa-do-arm-rio-pol-tico",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cz-e6591c34-32b5-4dbc-b494-af2700d8bf27",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 531 – O armário político",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-531-o-arm-rio-pol-tico",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cz-http://lucianopires.podbean.com/mf/feed/2bhvqg/Cafezinho_25_-_Podres_de_mimados_2.mp3",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 25 – Podres de mimados 2",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-25-podres-de-mimados-2",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cz-http://lucianopires.podbean.com/mf/feed/bvuea3/Cafezinho_58_-_Os_diferentes.mp3",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 58 – Os diferentes",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-58-os-diferentes",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cz-http://lucianopires.podbean.com/mf/feed/caxdtz/Cafezinho_240_-_O_Mentor.mp3",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 240 – O Mentor",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-240-o-mentor",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cz-http://lucianopires.podbean.com/mf/feed/i6eajz/Cafezinho_173_-_O_disjuntor.mp3",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 173 – O disjuntor",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-173-o-disjuntor",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-cz-http://lucianopires.podbean.com/mf/feed/k985dn/Cafezinho_32_-_Natal.mp3",
+      "tipo": "podcast",
+      "rotulo": "Cafezinho 32 – É Natal",
+      "fonte": "https://omny.fm/shows/cafe-brasil/cafezinho-32-natal",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-356da31f-d7d5-41ae-a36a-b2040136d6e8",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 341 - Especial Andav - Samanta Pineda",
+      "fonte": "https://omny.fm/shows/cafe-brasil/lidercast-341-samanta-pineda",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-642d1fb8-ba67-48f5-983c-acbd0121bdda",
+      "tipo": "podcast",
+      "rotulo": "LiderCast 217 - Amyr Klink",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-217-amyr-klink",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-7ffe02d9-c235-4ddf-a0bf-b3f300ee9c2e",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 403 - Flavia Oliveira - Medicina do estilo de vida",
+      "fonte": "https://omny.fm/shows/cafe-brasil/l-dercast-403-flavia-oliveira-medicina-do-estilo-de-vida",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-c51db364-1db3-4353-8abc-ae220153b1cf",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 221 - Aurelio Alfieri",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/221-lidercast-aurelio-alfieri",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/2rawt6/LiderCast_092_Viviane_Sedola.m4a",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 92 – Viviane Sedola",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-92-viviane-sedola",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/2vzapb/LiderCast_103_Ivan_Witti.m4a",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 103 – Ivan Witt",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-103-ivan-witt",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/7afpt8/LiderCast_160_-_Parker_Treacy.m4a",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 160 – Parker Treacy",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-160-parker-treacy",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/c8gkux/LiderCast_185_-_Sergio_Victor.m4a",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 185 – Sérgio Victor",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-185-sergio-victor",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/dwuzin/LiderCast_015_-_Mauricio_Pereira.mp3",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 015 – Mauricio Pereira",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-015-mauricio-pereira",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/h4i44s/LiderCast_037_-_Ricardo_Marques.mp3",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 037 – Ricardo Marques",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-037-ricardo-marques",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/ijcw36/LiderCast_024_-_Fernanda_Antonioli.mp3",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 024 – Fernanda Antonioli",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-024-fernanda-antonioli",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/n5hyav/LiderCast_144_Daniel_Arcoverde_e_Rafael_Belmonte.m4a",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 144 – Daniel Arcoverde e Rafael Belmonte",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-144-daniel-arcoverde-e-rafael-belmonte",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/v4vy5e/LiderCast_094_Marcelo_e_Evelyn_Barbisan.m4a",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 94 – Marcelo e Evelyn Barbisan",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-94-marcelo-e-evelyn-barbisan",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "rss-lc-http://lucianopires.podbean.com/mf/feed/xap6cd/LiderCast_047_Dado_Schneider.m4a",
+      "tipo": "podcast",
+      "rotulo": "LíderCast 047 – Dado Schneider",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-047-dado-schneider",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-115",
+      "tipo": "pessoa",
+      "rotulo": "Rubem Alves",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/rubem-alves/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-1204",
+      "tipo": "termo_ambiguo",
+      "rotulo": "conteúdo",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/conteudo/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-1248",
+      "tipo": "pessoa",
+      "rotulo": "Tom Coelho",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/tom-coelho/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-147",
+      "tipo": "pessoa",
+      "rotulo": "Paulo Cesar Pinheiro",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/paulo-cesar-pinheiro/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-15",
+      "tipo": "programa",
+      "rotulo": "lídercast",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/lidercast-2/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-174",
+      "tipo": "termo_ambiguo",
+      "rotulo": "direita",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/direita/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-177",
+      "tipo": "termo_ambiguo",
+      "rotulo": "esquerda",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/esquerda/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-18",
+      "tipo": "pessoa",
+      "rotulo": "Caetano Veloso",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/caetano-veloso/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-195",
+      "tipo": "pessoa",
+      "rotulo": "Gilberto Gil.",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/gilberto-gil/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-270",
+      "tipo": "publico",
+      "rotulo": "crianças",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/criancas/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-4399",
+      "tipo": "referencia_temporal",
+      "rotulo": "pandemia",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/pandemia/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-4550",
+      "tipo": "termo_ambiguo",
+      "rotulo": "agro",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/agro/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-4655",
+      "tipo": "grupo_de_pessoas",
+      "rotulo": "influencers",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/influencers/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-4950",
+      "tipo": "programa",
+      "rotulo": "café com leite",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/cafe-com-leite/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-5310",
+      "tipo": "termo_ambiguo",
+      "rotulo": "IA",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/ia/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-550",
+      "tipo": "termo_ambiguo",
+      "rotulo": "estado",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/estado/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-791",
+      "tipo": "formato",
+      "rotulo": "podcast",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/podcast/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-829",
+      "tipo": "termo_ambiguo",
+      "rotulo": "café brasil",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/cafe-brasil/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-850",
+      "tipo": "termo_ambiguo",
+      "rotulo": "crise",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/crise/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "termo-wp-851",
+      "tipo": "termo_ambiguo",
+      "rotulo": "desenvolvimento",
+      "fonte": [
+        "https://portal.lucianopires.com.br/tags/desenvolvimento/"
+      ],
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-18028",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 080 – As Entrouxadoras",
+      "fonte": "https://portal.lucianopires.com.br/as-entrouxadoras/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-18102",
+      "tipo": "wordpress",
+      "rotulo": "As Tiriricas",
+      "fonte": "https://portal.lucianopires.com.br/as-tiriricas/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-18164",
+      "tipo": "wordpress",
+      "rotulo": "A Desculpa",
+      "fonte": "https://portal.lucianopires.com.br/a-desculpa/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-19288",
+      "tipo": "wordpress",
+      "rotulo": "Benito Di Paula",
+      "fonte": "https://portal.lucianopires.com.br/benito-di-paula/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-22671",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 223 – Sobre relevância e perspectivas",
+      "fonte": "https://portal.lucianopires.com.br/sobre-relevancia-e-perspectivas/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-22811",
+      "tipo": "wordpress",
+      "rotulo": "011 – O homem medíocre",
+      "fonte": "https://portal.lucianopires.com.br/011-o-homem-mediocre/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-26813",
+      "tipo": "wordpress",
+      "rotulo": "Confraria – Primeiro Post",
+      "fonte": "https://portal.lucianopires.com.br/confraria-primeiro-post/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-33928",
+      "tipo": "wordpress",
+      "rotulo": "Promoção Combo Café Brasil 10 anos.",
+      "fonte": "https://portal.lucianopires.com.br/promocao-combo-cafe-brasil-10-anos/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-48184",
+      "tipo": "wordpress",
+      "rotulo": "Videocast Nakata T02 08",
+      "fonte": "https://portal.lucianopires.com.br/videocast-nakata-t02-08/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-59393",
+      "tipo": "wordpress",
+      "rotulo": "Síntese de indicadores sociais 2016 do IBGE",
+      "fonte": "https://portal.lucianopires.com.br/59393-2/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-59971",
+      "tipo": "wordpress",
+      "rotulo": "Cafezinho 89 – Manifesto",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-89-manifesto/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-68312",
+      "tipo": "wordpress",
+      "rotulo": "LìderCast 143 – Doug Alvoroçado",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-143-doug-alvorocado/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-71395",
+      "tipo": "wordpress",
+      "rotulo": "Bolsonaro errou, mas nem tanto",
+      "fonte": "https://portal.lucianopires.com.br/bolsonaro-errou-mas-nem-tanto/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-72885",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 675 – Homem na lua",
+      "fonte": "https://portal.lucianopires.com.br/675-homem-na-lua/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-76100",
+      "tipo": "wordpress",
+      "rotulo": "Palestra O Meu Everest",
+      "fonte": "https://portal.lucianopires.com.br/palestra-o-meu-everest/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-76129",
+      "tipo": "wordpress",
+      "rotulo": "LíderCast 173 – Henrique Prata",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-173-henrique-prata/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-76441",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 695 – Fake news, mentira e crime",
+      "fonte": "https://portal.lucianopires.com.br/695-fake-news-mentira-e-crime/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-77975",
+      "tipo": "wordpress",
+      "rotulo": "Comunicado sobre o LíderCast",
+      "fonte": "https://portal.lucianopires.com.br/comunicado-sobre-o-lidercast/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-78707",
+      "tipo": "wordpress",
+      "rotulo": "Comunicado Café Brasil e Omnystudio",
+      "fonte": "https://portal.lucianopires.com.br/comunicado-cafe-brasil-e-omnystudio/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-82021",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 785 – LíderCast Leandro Bueno",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-785-lidercast-leandro-bueno/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-82353",
+      "tipo": "wordpress",
+      "rotulo": "Trivium: Capítulo 5 – Proposições e sua Expressão Gramatical (parte 1)",
+      "fonte": "https://portal.lucianopires.com.br/trivium-capitulo-4-proposicoes-e-sua-expressao-gramatical-parte-8/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-82660",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 799 – Essa tal meritocracia",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-799-essa-tal-meritocracia/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-82802",
+      "tipo": "wordpress",
+      "rotulo": "Playlist Café Brasil No Spotify",
+      "fonte": "https://portal.lucianopires.com.br/playlist-cafe-brasil-no-spotify/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-82894",
+      "tipo": "wordpress",
+      "rotulo": "Expectativas em relação à China",
+      "fonte": "https://portal.lucianopires.com.br/expectativas-em-relacao-a-china/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-82926",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 805 – O Estupro da Mente",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-805-o-estupro-da-mente/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-84957",
+      "tipo": "wordpress",
+      "rotulo": "O seu café coado da semana!",
+      "fonte": "https://portal.lucianopires.com.br/o-seu-cafe-coado-da-semana-7/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-85214",
+      "tipo": "wordpress",
+      "rotulo": "O seu café coado semanal",
+      "fonte": "https://portal.lucianopires.com.br/o-seu-cafe-coado-semanal-2/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-88691",
+      "tipo": "wordpress",
+      "rotulo": "Café Com Leite Especial – A Lenda dos Tambores Africanos",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-especial-a-lenda-dos-tambores-africanos/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-91106",
+      "tipo": "wordpress",
+      "rotulo": "LíderCast 347 – Especial Andav – Roberta Alves e Antonio Neto",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-347-especial-andav-roberta-alves-e-antonio-neto/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-91364",
+      "tipo": "wordpress",
+      "rotulo": "Cafezinho 657 – O que eu fiz com o seu dinheiro",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-657-o-que-eu-fiz-com-o-seu-dinheiro/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-91466",
+      "tipo": "wordpress",
+      "rotulo": "Café Com Leite Especial – O Padre na enchente",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-especial-o-padre-na-enchente/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-91617",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 967 – Educação de jovens e revolução tecnológica  ",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-967-educacao-de-jovens-e-revolucao-tecnologica/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-91676",
+      "tipo": "wordpress",
+      "rotulo": "Café Com Leite 50 – O lobisomem – revisitado",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-50-o-lobisomem-revisitado/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-91753",
+      "tipo": "wordpress",
+      "rotulo": "LíderCast 361 – Ana Paula Salmaso",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-361-ana-paula-salmaso/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-91811",
+      "tipo": "wordpress",
+      "rotulo": "Cafezinho 669 – Sexo por Wifi",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-669-sexo-por-wifi/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-91873",
+      "tipo": "wordpress",
+      "rotulo": "Cafezinho 671 – O banco que virou Apple",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-671-o-banco-que-virou-apple/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-91970",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 977 – Reconhecendo Padrões",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-977-reconhecendo-padroes/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-91992",
+      "tipo": "wordpress",
+      "rotulo": "LíderCast 367 – A autoconfiança pela imagem – Adriana Oliveira",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-367-a-autoconfianca-pela-imagem-adriana-oliveira/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-92182",
+      "tipo": "wordpress",
+      "rotulo": "Café Com Leite 99 – O que é um professor",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-99-o-que-e-um-professor/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-92270",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 987 – Sonata para um homem bom – sobre a urgência de resgatar o humano",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-987-sonata-para-um-homem-bom/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-92327",
+      "tipo": "wordpress",
+      "rotulo": "A Coragem de Recomeçar aos 52",
+      "fonte": "https://portal.lucianopires.com.br/a-coragem-de-recomecar-aos-52/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-92361",
+      "tipo": "wordpress",
+      "rotulo": "Café Com Leite 100 – O Segredo da Babica",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-100-o-segredo-da-babica/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-92401",
+      "tipo": "wordpress",
+      "rotulo": "Café Com Leite Especial – As Moedas da Viúva – uma lição sobre generosidade e humildade",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-especial-as-moedas-da-viuva-uma-licao-sobre-generosidade-e-humildade/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-92434",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 992 – A era da ansiedade. Bote a vida real na agenda",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-992-a-era-da-ansiedade-bote-a-vida-real-na-agenda/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-92481",
+      "tipo": "wordpress",
+      "rotulo": "LíderCast 382 – Daniel Dias – Superação de Ouro",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-382-daniel-dias-superacao-de-ouro/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-92604",
+      "tipo": "wordpress",
+      "rotulo": "Isca Intelectual – O voo que virou tragédia",
+      "fonte": "https://portal.lucianopires.com.br/isca-intelectual-o-voo-que-virou-tragedia/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-92663",
+      "tipo": "wordpress",
+      "rotulo": "Cafezinho 696 – Não é luxo. É dignidade. Uma reflexão sobre natural x artificial.",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-696-nao-e-luxo-e-dignidade-uma-reflexao-sobre-natural-x-artificial/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-92700",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 1000 – Orgulho de ser brasileiro.",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-1000-orgulho-de-ser-brasileiro/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-92820",
+      "tipo": "wordpress",
+      "rotulo": "Isca Intelectual – O Almirante Negro",
+      "fonte": "https://portal.lucianopires.com.br/isca-intelectual-o-almirante-negro/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-92918",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil 1005 – Guerra cultural – A disputa por hegemonia",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-1005-guerra-cultural-a-disputa-por-hegemonia/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-93018",
+      "tipo": "wordpress",
+      "rotulo": "Café com Leite – A menina que amava livros",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-a-menina-que-amava-livros/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-93120",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil – Comunicado de final de ano",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-comunicado-de-final-de-ano/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-93140",
+      "tipo": "wordpress",
+      "rotulo": "Cafezinho 707 – Caiu de Maduro.",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-707-caiu-de-maduro/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-93282",
+      "tipo": "wordpress",
+      "rotulo": "O que aprendi em vinte anos como podcaster",
+      "fonte": "https://portal.lucianopires.com.br/o-que-aprendi-em-vinte-anos-como-podcaster/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-93320",
+      "tipo": "wordpress",
+      "rotulo": "Cafezinho 715 – O celular se foi. Silêncio.",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-715-o-celular-se-foi-silencio/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-94687",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil Expresso 1028 – Reduflação Cognitiva",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1028-reduflacao-cognitiva/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-94769",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil Expresso 1031 – A ditadura da interpretação",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-1031-a-ditadura-da-interpretacao/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-94792",
+      "tipo": "wordpress",
+      "rotulo": "Isca Intelectual – A memória compartilhada",
+      "fonte": "https://portal.lucianopires.com.br/isca-intelectual-a-memoria-compartilhada/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-94841",
+      "tipo": "wordpress",
+      "rotulo": "Café Com Leite Especial – O que é guerra",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-especial-o-que-e-guerra/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-94849",
+      "tipo": "wordpress",
+      "rotulo": "LíderCast 415 – Bruno Musa – Repensando o Brasil",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-415-bruno-musa-repensando-o-brasil/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-94934",
+      "tipo": "wordpress",
+      "rotulo": "LíderCast 417 – Marcelo Schmid – Floresta em pé vale mais",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-417-marcelo-schmid-floresta-em-pe-vale-mais/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-94937",
+      "tipo": "wordpress",
+      "rotulo": "Cafezinho 733 – O advogado do diabo",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-733-o-advogado-do-diabo/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-94950",
+      "tipo": "wordpress",
+      "rotulo": "Café com Leite – Nossos cinco dedos",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-nossos-cinco-dedos/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-95187",
+      "tipo": "wordpress",
+      "rotulo": "Café Brasil Expresso 1045 – A lei de Say e a Caxirola",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-expresso-a-lei-de-say-e-a-caxirola/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-95196",
+      "tipo": "wordpress",
+      "rotulo": "Uma Trilogia Científica sobre Fractais, Cidades e Mente Humana.",
+      "fonte": "https://portal.lucianopires.com.br/uma-trilogia-cientifica-sobre-fractais-cidades-e-mente-humana/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-95303",
+      "tipo": "wordpress",
+      "rotulo": "Cafezinho 746 – Ouse saber",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-746-ouse-saber/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-95324",
+      "tipo": "wordpress",
+      "rotulo": "LíderCast 431 – Especial Andav – Ricardo Bonacin – Como sobreviver e crescer no agro",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-431-especial-andav-ricardo-bonacin-como-sobreviver-e-crescer-no-agro/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-95376",
+      "tipo": "wordpress",
+      "rotulo": "Café Com Leite Especial -A Fontana de Trevi",
+      "fonte": "https://portal.lucianopires.com.br/cafe-com-leite-especial-a-fontana-de-trevi/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-cb-95562",
+      "tipo": "wordpress",
+      "rotulo": "LíderCast 439 – Luis Pedro Ferreira – A IA e nós",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-439-luis-pedro-ferreira-a-ia-e-nos/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-lp-produto-1042",
+      "tipo": "oferta",
+      "rotulo": "CD Brasil Hinos à Paisana",
+      "fonte": "https://lucianopires.com.br/produto/audio-brasil-hinos-a-paisana/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-lp-produto-1218",
+      "tipo": "oferta",
+      "rotulo": "Assinatura do Café Brasil Premium",
+      "fonte": "https://lucianopires.com.br/produto/assinatura-do-cafe-brasil-premium/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-lp-produto-1428",
+      "tipo": "oferta",
+      "rotulo": "PAI – Plano de Ação Imediata",
+      "fonte": "https://lucianopires.com.br/produto/pai-plano-de-acao-imediata/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-lp-produto-17070",
+      "tipo": "oferta",
+      "rotulo": "Camisetas e Canecas",
+      "fonte": "https://lucianopires.com.br/produto/camisetas-e-canecas/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-lp-produto-18991",
+      "tipo": "oferta",
+      "rotulo": "Curso Merdades e Ventiras",
+      "fonte": "https://lucianopires.com.br/produto/combo-curso-merdades-e-ventiras/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-lp-produto-20111",
+      "tipo": "oferta",
+      "rotulo": "Mastermind MLA 5.0",
+      "fonte": "https://lucianopires.com.br/produto/mla-5-0-copia/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    },
+    {
+      "id": "wp-lp-produto-20270",
+      "tipo": "oferta",
+      "rotulo": "LíderCast Business",
+      "fonte": "https://lucianopires.com.br/produto/lidercast-business/",
+      "motivo": "Sem aresta no recorte anterior; preservar para revisão."
+    }
+  ],
+  "orfaos_apos_revisao": [
+    "cbp-000002",
+    "cbp-000016",
+    "ent-candidata-0125fe8d7a485f9257e1acec",
+    "ent-candidata-0a9db5d8bd2f207bc537c423",
+    "ent-candidata-0aee03363fc315d444feb9e6",
+    "ent-candidata-0c121a132894b262d9282586",
+    "ent-candidata-0d95a3acf942153a4e0c4a1d",
+    "ent-candidata-0e6948174b8b4ed9807e0b02",
+    "ent-candidata-15a6b01c38b97aef83707716",
+    "ent-candidata-1a5891e4353093184548d662",
+    "ent-candidata-1fd1730dac3ca6f971614104",
+    "ent-candidata-231afa0f0a1a7f6a4b629cb7",
+    "ent-candidata-23ff231bc688125b29d850a3",
+    "ent-candidata-2f4d2599954780339dd3a137",
+    "ent-candidata-2fd753126b80446161c13e63",
+    "ent-candidata-31c812128ec92562a4174dd9",
+    "ent-candidata-37f242e60d2d82dc50af8d23",
+    "ent-candidata-3885f0f4074d98b5ffe53252",
+    "ent-candidata-3c006c7513d6060313b86735",
+    "ent-candidata-46a3107019fa69ce03cb50d5",
+    "ent-candidata-47dc6ad8a2edf0bffbe352b9",
+    "ent-candidata-4b0241779a3b39ad4c731bc5",
+    "ent-candidata-4c51fde4fc71f697889c6d49",
+    "ent-candidata-5054d6d61f80bfbdc03d4610",
+    "ent-candidata-506e5ef7413feec2bbd6b8af",
+    "ent-candidata-5a6b06a75982b54ddeb5fa5b",
+    "ent-candidata-5b7beff87d890aa7df3dd435",
+    "ent-candidata-5babff293f4489bdfffd32d8",
+    "ent-candidata-5e38775cff8501f4a8c40cf5",
+    "ent-candidata-63b501dd9de324e5c8f5fbfa",
+    "ent-candidata-642caec813587903cbc8a755",
+    "ent-candidata-65c8e6b347713972ffa65182",
+    "ent-candidata-6cc5bff08311107878168648",
+    "ent-candidata-6d305bc7e1cf839c326a82ef",
+    "ent-candidata-6e41e6d29ecb7b66ace040ae",
+    "ent-candidata-7129ca1282caea94817f3d25",
+    "ent-candidata-78a56c2f8510b64442588c99",
+    "ent-candidata-819ad0750cbfcf709832239c",
+    "ent-candidata-81d4d2fbbdbfb19a1c6ac0f6",
+    "ent-candidata-82e2676f228edb462b4e3911",
+    "ent-candidata-83984475d43409215a14b262",
+    "ent-candidata-9039711407c2b3f81264ec50",
+    "ent-candidata-9a0ac72248d6232775282c60",
+    "ent-candidata-9fb1682594b5a4c7e74b4ee9",
+    "ent-candidata-a19bf23600e66c424065ff3f",
+    "ent-candidata-a27e9dda35b2a1a9d1820292",
+    "ent-candidata-a6f2941e87ebfdec84ddbd84",
+    "ent-candidata-a823c958c92bfb3b73f93f42",
+    "ent-candidata-a8fda55d92ea0bd319cd0c24",
+    "ent-candidata-aac1692c988b43c5bcf1c627",
+    "ent-candidata-ab477ddb8f7a14e4361ec5c4",
+    "ent-candidata-ac10f0bdb5e00a7bfa984277",
+    "ent-candidata-b04f58b2ddedeafa67bc5419",
+    "ent-candidata-b8b72da746d6bd341b96a39c",
+    "ent-candidata-bcdf65e952eb3f5cdd6306dd",
+    "ent-candidata-c7f6bd390397d741f572b7cd",
+    "ent-candidata-c886b54fd5370635fda63179",
+    "ent-candidata-c96ac8888a923c42d9eac2f2",
+    "ent-candidata-caa41746f2c8198255597ef5",
+    "ent-candidata-caaa27e7b989e9b2e328d2ec",
+    "ent-candidata-ce31daea236e487f3f2ecebb",
+    "ent-candidata-d308680b4b56cbd875e254dc",
+    "ent-candidata-d66f42c588ce0ee3e1fa8e8b",
+    "ent-candidata-d841e07c4f688103ae52da4f",
+    "ent-candidata-d973ac140544b475768decb6",
+    "ent-candidata-db464906c7b3abd450b73ee1",
+    "ent-candidata-dcbfcff554995dfcc9d2de76",
+    "ent-candidata-dd8ec049e6e935237328ea96",
+    "ent-candidata-e5f489aee4eabfb9e3b5e953",
+    "ent-candidata-ecbba3af95f9238e3efdec20",
+    "ent-candidata-ed1773c7ca5b6bebe95f9cf5",
+    "ent-candidata-eda568482d7a6c51018f2b6b",
+    "ent-candidata-f1c415e3859ed8c4010cb823",
+    "ent-candidata-f59e9377c9afecefdda70793",
+    "ent-candidata-fa223d4c68f34042ed4fe1e8",
+    "ent-candidata-fe5addd72938bf2ca40c34f2",
+    "ent-candidata-fea110c421971f76da69634b",
+    "ent-candidata-ffb2876bc1ec42445fa0828a",
+    "formulacao-preparo-contextual-006",
+    "nec-002",
+    "nec-004",
+    "nec-005",
+    "nec-006",
+    "nec-007",
+    "nec-009",
+    "nec-010",
+    "org-cafe-brasil-editorial",
+    "palestra-a-formula-da-inovacao",
+    "palestra-gente-nutritiva-vendedor-nutritivo",
+    "palestra-produtividade-antifragil",
+    "pessoa-luciano-pires",
+    "programa-rss-cb",
+    "programa-rss-cl",
+    "programa-rss-cm",
+    "programa-rss-cz",
+    "rss-cb-0563430f-7ca4-42b1-b571-b0ad00ff972d",
+    "rss-cb-154fb97f-78cb-467a-b3e6-aef30147e4d1",
+    "rss-cb-30db57f0-94b0-436a-a80e-adc501130dba",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/2nktin/LiderCast_183_-_Antonio_Mamede.m4a",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/2yh56u/Cafe_Brasil_029_-_Seu_Duarte_Dona_Dora.mp3",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/6hmru6/286-a-fantastica-fabrica-de-estupidez.mp3",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/7cqdd3/Cafe_Brasil_016_-_Natal.mp3",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/95e2i3/389-os-dois-deuses-do-brasil.mp3",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/9qkcht/549-os-quatro-compromissos.m4a",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/izq3a4/495-crise-ou-transformacao.mp3",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/myuawy/Cafe_Brasil_629_-_Gramsci_e_os_cadernos_do_carcere.m4a",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/rv76sh/157-hinos-a-paisana.mp3",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/uzi9ux/Cafe_Brasil_098_-_Resignado.mp3",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/waudjn/Cafe_Brasil_205_-_Nordestinadas.mp3",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/wr5y5s/Cafezinho_236_-_Farinha_Pouca.mp3",
+    "rss-cb-http://lucianopires.podbean.com/mf/feed/zhzesg/480-a-critica-nutritiva.mp3",
+    "rss-cl-191d9f05-57ce-4bf8-8004-b06d00bd84b4",
+    "rss-cl-2829ac5d-8340-45d3-9030-b0f0010526d0",
+    "rss-cl-2f436439-38ae-4f1e-b340-b4fb010fd7ea",
+    "rss-cl-78eb6e5d-6c5b-4da3-9193-b21800134c74",
+    "rss-cl-7dbf38d4-eb39-4b5a-aa42-b05000eef049",
+    "rss-cl-887800e1-b84c-4abb-ac9e-b28d00d5d2cb",
+    "rss-cl-9b4e979b-6de4-4805-a818-ae1900d77272",
+    "rss-cl-a3092fba-4e67-41b6-a3b0-b3d1002ddaa1",
+    "rss-cl-b2c65c49-d7ad-42ca-a6f5-b143015e3751",
+    "rss-cl-b58fc8a5-8b24-46d4-8cae-af2a00e3815e",
+    "rss-cl-d3289825-4ca9-4a9d-aa5d-aecb00bec6af",
+    "rss-cl-d3614b99-4fac-4140-85cf-afc2013e76fb",
+    "rss-cl-e5bc9049-e7ee-43fd-a431-b38900e8b796",
+    "rss-cl-ee3d5bd2-6c68-40f3-af05-b34a0140b590",
+    "rss-cl-faef7e2e-dbc4-4ba6-9366-b42400ce4b41",
+    "rss-cl-fd6b7153-1ca0-432a-8886-b4620154c6c2",
+    "rss-cm-046e0b3c-13ba-4b12-9c42-af7900d12e23",
+    "rss-cm-79dc1800-9295-4531-a8bb-b071013feb02",
+    "rss-cm-9315413e-2350-4934-9244-adfe00cc1484",
+    "rss-cm-f3a5379e-eb9a-465a-ae1a-af2a00dfc1a8",
+    "rss-cm-http://lucianopires.podbean.com/mf/feed/42dgzy/306-chorei-chorei.mp3",
+    "rss-cm-http://lucianopires.podbean.com/mf/feed/4esiu6/424-aos-vinte-e-sete.mp3",
+    "rss-cm-http://lucianopires.podbean.com/mf/feed/awhsfv/Cafe_Brasil_106_-_Pinguinho_de_gente.mp3",
+    "rss-cm-http://lucianopires.podbean.com/mf/feed/d2fytc/Cafe_Brasil_225_-_Especial_de_Natal.mp3",
+    "rss-cm-http://lucianopires.podbean.com/mf/feed/pbmter/Cafe_Brasil_646_-_Harry_Nilsson.m4a",
+    "rss-cm-http://lucianopires.podbean.com/mf/feed/piagtw/275-bohemian-rhapsody.mp3",
+    "rss-cm-http://lucianopires.podbean.com/mf/feed/pypgkn/455-bohemian-rhapsody-revisitada.mp3",
+    "rss-cm-http://lucianopires.podbean.com/mf/feed/qfqmnk/Cafe_Brasil_587_-_Podres_de_mimados_1_.m4a",
+    "rss-cm-http://lucianopires.podbean.com/mf/feed/uqxzw8/500-caleidoscopio.mp3",
+    "rss-cm-http://lucianopires.podbean.com/mf/feed/x6ynkb/Cafe_Brasil_594_-_Sultans_of_swing.m4a",
+    "rss-cz-01823ff9-c25d-48c6-a54f-ace201067e29",
+    "rss-cz-15780c37-ff3e-48da-8f39-b07001567692",
+    "rss-cz-6efa6d64-de8c-430f-bd5b-ac4a0118c7f0",
+    "rss-cz-7634c308-5bcc-4a19-94ad-af90002f649e",
+    "rss-cz-a9ffbafa-56e4-439c-b71d-ad9800f66db2",
+    "rss-cz-e5c5a8a2-3c28-4407-89f9-af2a010a5384",
+    "rss-cz-e6591c34-32b5-4dbc-b494-af2700d8bf27",
+    "rss-cz-http://lucianopires.podbean.com/mf/feed/2bhvqg/Cafezinho_25_-_Podres_de_mimados_2.mp3",
+    "rss-cz-http://lucianopires.podbean.com/mf/feed/bvuea3/Cafezinho_58_-_Os_diferentes.mp3",
+    "rss-cz-http://lucianopires.podbean.com/mf/feed/caxdtz/Cafezinho_240_-_O_Mentor.mp3",
+    "rss-cz-http://lucianopires.podbean.com/mf/feed/i6eajz/Cafezinho_173_-_O_disjuntor.mp3",
+    "rss-cz-http://lucianopires.podbean.com/mf/feed/k985dn/Cafezinho_32_-_Natal.mp3",
+    "termo-wp-115",
+    "termo-wp-1204",
+    "termo-wp-1248",
+    "termo-wp-147",
+    "termo-wp-15",
+    "termo-wp-174",
+    "termo-wp-177",
+    "termo-wp-18",
+    "termo-wp-195",
+    "termo-wp-270",
+    "termo-wp-4399",
+    "termo-wp-4550",
+    "termo-wp-4655",
+    "termo-wp-4950",
+    "termo-wp-5310",
+    "termo-wp-550",
+    "termo-wp-791",
+    "termo-wp-829",
+    "termo-wp-850",
+    "termo-wp-851",
+    "wp-cb-18028",
+    "wp-cb-18102",
+    "wp-cb-18164",
+    "wp-cb-19288",
+    "wp-cb-22671",
+    "wp-cb-22811",
+    "wp-cb-26813",
+    "wp-cb-33928",
+    "wp-cb-48184",
+    "wp-cb-59393",
+    "wp-cb-59971",
+    "wp-cb-68312",
+    "wp-cb-71395",
+    "wp-cb-72885",
+    "wp-cb-76100",
+    "wp-cb-76129",
+    "wp-cb-76441",
+    "wp-cb-77975",
+    "wp-cb-78707",
+    "wp-cb-82021",
+    "wp-cb-82353",
+    "wp-cb-82660",
+    "wp-cb-82802",
+    "wp-cb-82894",
+    "wp-cb-82926",
+    "wp-cb-84957",
+    "wp-cb-85214",
+    "wp-cb-88691",
+    "wp-cb-91106",
+    "wp-cb-91364",
+    "wp-cb-91466",
+    "wp-cb-91617",
+    "wp-cb-91676",
+    "wp-cb-91753",
+    "wp-cb-91811",
+    "wp-cb-91873",
+    "wp-cb-91970",
+    "wp-cb-91992",
+    "wp-cb-92182",
+    "wp-cb-92270",
+    "wp-cb-92327",
+    "wp-cb-92361",
+    "wp-cb-92401",
+    "wp-cb-92434",
+    "wp-cb-92481",
+    "wp-cb-92604",
+    "wp-cb-92663",
+    "wp-cb-92700",
+    "wp-cb-92820",
+    "wp-cb-92918",
+    "wp-cb-93018",
+    "wp-cb-93120",
+    "wp-cb-93140",
+    "wp-cb-93282",
+    "wp-cb-93320",
+    "wp-cb-94687",
+    "wp-cb-94769",
+    "wp-cb-94792",
+    "wp-cb-94841",
+    "wp-cb-94849",
+    "wp-cb-94934",
+    "wp-cb-94937",
+    "wp-cb-94950",
+    "wp-cb-95187",
+    "wp-cb-95196",
+    "wp-cb-95303",
+    "wp-cb-95324",
+    "wp-cb-95376",
+    "wp-cb-95562",
+    "wp-lp-produto-1042",
+    "wp-lp-produto-1218",
+    "wp-lp-produto-1428",
+    "wp-lp-produto-17070",
+    "wp-lp-produto-18991",
+    "wp-lp-produto-20111",
+    "wp-lp-produto-20270"
+  ],
+  "total_final": {
+    "nos": 1444,
+    "relacoes": 1431
+  },
+  "teste_estrutural": "passou",
+  "regra": "A ausência de aresta não invalida a fonte. Tipos e direções verificados não demonstram verdade semântica."
+}

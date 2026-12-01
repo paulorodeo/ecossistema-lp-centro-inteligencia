@@ -1,0 +1,184 @@
+{
+  "versao": "0.2.0",
+  "estado": "candidato_flexivel",
+  "macrocategorias": [
+    {
+      "id": "macro-001",
+      "preferencial": "Liderança e Gestão",
+      "sinonimos": [
+        "liderança e gestão organizacional"
+      ],
+      "definicao": "Condução de pessoas, equipes ou organizações.",
+      "uso": "Usar quando decisões, coordenação ou desenvolvimento de equipes forem centrais."
+    },
+    {
+      "id": "macro-002",
+      "preferencial": "Comportamento Humano",
+      "sinonimos": [
+        "comportamento individual e social"
+      ],
+      "definicao": "Processos de atenção, decisão, motivação, hábitos e interação humana.",
+      "uso": "Usar quando a explicação do comportamento for central."
+    },
+    {
+      "id": "macro-003",
+      "preferencial": "Filosofia e Pensamento Crítico",
+      "sinonimos": [],
+      "definicao": "Reflexão filosófica, avaliação de argumentos e fundamentos de valores.",
+      "uso": "Usar quando o conteúdo desenvolve reflexão conceitual ou critérios de julgamento."
+    },
+    {
+      "id": "macro-004",
+      "preferencial": "Sociedade e Cultura",
+      "sinonimos": [],
+      "definicao": "Instituições, fenômenos coletivos, mídia e produção cultural.",
+      "uso": "Usar quando o fenômeno social ou cultural for o objeto principal."
+    },
+    {
+      "id": "macro-005",
+      "preferencial": "Educação e Desenvolvimento",
+      "sinonimos": [
+        "educação e desenvolvimento de competências"
+      ],
+      "definicao": "Aprendizagem, ensino e formação de competências.",
+      "uso": "Usar quando aprendizagem ou desenvolvimento forem o assunto, independentemente do formato."
+    },
+    {
+      "id": "macro-006",
+      "preferencial": "Empreendedorismo e Negócios",
+      "sinonimos": [],
+      "definicao": "Criação e operação de negócios, mercados e modelos econômicos de organizações.",
+      "uso": "Usar quando atividade empresarial, estratégia de negócio ou mercado forem centrais."
+    },
+    {
+      "id": "macro-007",
+      "preferencial": "Tecnologia e Transformação",
+      "sinonimos": [],
+      "definicao": "Tecnologias e mudanças em práticas, sistemas e organizações associadas a elas.",
+      "uso": "Usar quando a tecnologia ou a mudança que produz for objeto de análise."
+    },
+    {
+      "id": "macro-008",
+      "preferencial": "Vida, Propósito e Experiências",
+      "sinonimos": [],
+      "definicao": "Trajetórias, escolhas pessoais, experiências e construção de sentido.",
+      "uso": "Usar quando a experiência vivida ou o propósito de vida organizarem a reflexão."
+    }
+  ],
+  "temas": [
+    {
+      "id": "tema-001",
+      "preferencial": "Liderança",
+      "sinonimos": [
+        "ato de liderar"
+      ],
+      "macro_sugerida": "macro-001",
+      "definicao": "Influência e responsabilidade na condução de pessoas.",
+      "uso": "Aplicar quando a prática ou o conceito de liderança for desenvolvido."
+    },
+    {
+      "id": "tema-002",
+      "preferencial": "Planejamento",
+      "sinonimos": [
+        "elaboração de planos"
+      ],
+      "macro_sugerida": null,
+      "definicao": "Definição de objetivos, caminhos, recursos ou etapas de execução.",
+      "uso": "Identificar no conteúdo se o domínio é pessoal, educacional, empresarial ou organizacional."
+    },
+    {
+      "id": "tema-003",
+      "preferencial": "Antifragilidade",
+      "sinonimos": [
+        "antifrágil"
+      ],
+      "macro_sugerida": null,
+      "definicao": "Propriedade de se beneficiar de variação, choques ou incerteza.",
+      "uso": "Confirmar que o conceito é desenvolvido. Termo no título é evidência de candidatura."
+    },
+    {
+      "id": "tema-004",
+      "preferencial": "Ética",
+      "sinonimos": [],
+      "macro_sugerida": "macro-003",
+      "definicao": "Reflexão sobre critérios, princípios e justificativas de conduta.",
+      "uso": "Registrar aplicações organizacionais em eixo temático adicional quando justificadas."
+    },
+    {
+      "id": "tema-005",
+      "preferencial": "Comunicação",
+      "sinonimos": [],
+      "macro_sugerida": null,
+      "definicao": "Produção, transmissão e interpretação de mensagens.",
+      "uso": "Confirmar o domínio pelo conteúdo, como comunicação interpessoal ou institucional."
+    },
+    {
+      "id": "tema-006",
+      "preferencial": "Atenção",
+      "sinonimos": [
+        "processos atencionais"
+      ],
+      "macro_sugerida": "macro-002",
+      "definicao": "Seleção e manutenção do foco sobre estímulos ou tarefas.",
+      "uso": "Aplicar quando o conteúdo tratar de atenção de forma identificável."
+    },
+    {
+      "id": "tema-007",
+      "preferencial": "Pensamento Crítico",
+      "sinonimos": [
+        "avaliação crítica de argumentos"
+      ],
+      "macro_sugerida": "macro-003",
+      "definicao": "Exame de argumentos, pressupostos e evidências para formular julgamentos.",
+      "uso": "Aplicar quando o conteúdo desenvolver critérios ou práticas de avaliação."
+    },
+    {
+      "id": "subtema-001",
+      "preferencial": "Distração digital",
+      "sinonimos": [
+        "distrações em ambientes digitais"
+      ],
+      "tema_pai": "tema-006",
+      "definicao": "Desvio da atenção por estímulos ou práticas em ambientes digitais.",
+      "uso": "Exigir evidência simultânea de atenção e de contexto digital."
+    }
+  ],
+  "estados_validacao": [
+    "verificado",
+    "inferido",
+    "pendente",
+    "revisao_necessaria"
+  ],
+  "perfil_referencia_historica": {
+    "status_documental": "referencia_historica",
+    "oficial": false,
+    "vigente": false,
+    "finalidade": "consulta",
+    "publicacao_autorizada": false,
+    "elegivel_rag_publico": false,
+    "elegivel_rag_interno": "sujeito_a_autorizacao"
+  },
+  "metodo": "Reavaliar os termos conforme ocorrências sustentadas pelo acervo. Os termos da versão anterior são hipóteses iniciais.",
+  "observacoes": [
+    {
+      "termo_id": "tema-001",
+      "evidencia_id": "ev-cbp-000006",
+      "estado": "inferido"
+    },
+    {
+      "termo_id": "tema-002",
+      "evidencia_id": "ev-cbp-000005",
+      "estado": "inferido"
+    },
+    {
+      "termo_id": "tema-003",
+      "evidencia_id": "ev-cbp-000005",
+      "estado": "inferido"
+    }
+  ],
+  "tesauro": {
+    "equivalencia": "sinonimos",
+    "hierarquia": "tema_pai",
+    "termos_associados": []
+  }
+}

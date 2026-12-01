@@ -1,0 +1,1094 @@
+{
+  "versao": "008.1",
+  "necessidades": [
+    {
+      "id": "nec-001",
+      "nome_preferencial": "Liderança de equipes",
+      "formulacao_natural": "Quero liderar melhor minha equipe",
+      "aliases": [
+        "Quero aprender a desenvolver minha equipe"
+      ],
+      "tipo_intencao": "necessidade_humana",
+      "interesse": "Desenvolvimento de pessoas",
+      "descricao_operacional": "Criar condições para o desenvolvimento da equipe",
+      "transformacao_pretendida": "Criar condições para o desenvolvimento da equipe",
+      "conhecimento_procurado": [
+        "Liderança",
+        "Liderança Nutritiva"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para criar condições para o desenvolvimento da equipe.",
+      "facetas_ids": {
+        "problema": "prob-008-001",
+        "objetivo": "obj-008-001",
+        "competencia": "comp-008-001",
+        "contexto": "ctx-008-001"
+      },
+      "areas_ids": [
+        "area-organizacoes"
+      ],
+      "macrocategorias_ids": [
+        "macro-001"
+      ],
+      "termos_relacionados_ids": [
+        "tema-001",
+        "conceito-001"
+      ],
+      "vinculos_ids": [
+        "vinc-008-395d0af12e1daec12949",
+        "vinc-008-e08a3d6837934dc1d473",
+        "vinc-008-55cee9c45aef47bbd288",
+        "vinc-008-1a8168c5cf84406c5363"
+      ],
+      "conteudos_candidatos_ids": [
+        "palestra-lideranca-nutritiva",
+        "wp-cb-18312",
+        "wp-cb-94871",
+        "palestra-lideranca-servico-publico"
+      ],
+      "evidencias_ids": [
+        "vinc-008-395d0af12e1daec12949-ev",
+        "vinc-008-e08a3d6837934dc1d473-ev",
+        "vinc-008-55cee9c45aef47bbd288-ev",
+        "vinc-008-1a8168c5cf84406c5363-ev"
+      ],
+      "fonte": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+      "estado_original": "exemplo_de_intencao",
+      "registro_historico": {
+        "arquivo": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+        "registro": {
+          "id": "nec-001",
+          "tema_exemplo": "Liderança",
+          "necessidade": "Quero liderar melhor minha equipe",
+          "tema_id_sugerido": "tema-001",
+          "contexto_sugerido": "profissional",
+          "status": "exemplo_de_intencao"
+        },
+        "formula": "Quero liderar melhor minha equipe",
+        "estado": "exemplo_de_intencao"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-002",
+      "nome_preferencial": "Comunicação de ideias",
+      "formulacao_natural": "Quero aprender a comunicar minhas ideias",
+      "aliases": [
+        "Quero melhorar minha comunicação"
+      ],
+      "tipo_intencao": "competencia",
+      "interesse": "Clareza na expressão",
+      "descricao_operacional": "Comunicar uma ideia de forma compreensível",
+      "transformacao_pretendida": "Comunicar uma ideia de forma compreensível",
+      "conhecimento_procurado": [
+        "Comunicação"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para comunicar uma ideia de forma compreensível.",
+      "facetas_ids": {
+        "problema": "prob-008-002",
+        "objetivo": "obj-008-002",
+        "competencia": "comp-008-002",
+        "contexto": "ctx-008-002"
+      },
+      "areas_ids": [
+        "area-comunicacao"
+      ],
+      "macrocategorias_ids": [
+        "macro-midias"
+      ],
+      "termos_relacionados_ids": [
+        "tema-005"
+      ],
+      "vinculos_ids": [
+        "vinc-008-9a32a1fccd7284567554",
+        "vinc-008-ab6f87a2d0e3ba24a895"
+      ],
+      "conteudos_candidatos_ids": [
+        "palestra-a-formula-da-inovacao",
+        "rss-cb-8813fcae-1a2f-47e0-9e4b-b42000d9e4aa"
+      ],
+      "evidencias_ids": [
+        "vinc-008-9a32a1fccd7284567554-ev",
+        "vinc-008-ab6f87a2d0e3ba24a895-ev"
+      ],
+      "fonte": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+      "estado_original": "exemplo_de_intencao",
+      "registro_historico": {
+        "arquivo": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+        "registro": {
+          "id": "nec-002",
+          "tema_exemplo": "Comunicação",
+          "necessidade": "Quero aprender a comunicar minhas ideias",
+          "tema_id_sugerido": "tema-005",
+          "contexto_sugerido": null,
+          "status": "exemplo_de_intencao"
+        },
+        "formula": "Quero aprender a comunicar minhas ideias",
+        "estado": "exemplo_de_intencao"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-003",
+      "nome_preferencial": "Pensamento crítico",
+      "formulacao_natural": "Quero desenvolver meu senso crítico",
+      "aliases": [
+        "Quero desenvolver meu pensamento crítico"
+      ],
+      "tipo_intencao": "competencia",
+      "interesse": "Exame de argumentos",
+      "descricao_operacional": "Examinar alegações antes de aceitá-las",
+      "transformacao_pretendida": "Examinar alegações antes de aceitá-las",
+      "conhecimento_procurado": [
+        "Pensamento Crítico"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para examinar alegações antes de aceitá-las.",
+      "facetas_ids": {
+        "problema": "prob-008-003",
+        "objetivo": "obj-008-003",
+        "competencia": "comp-008-003",
+        "contexto": "ctx-008-003"
+      },
+      "areas_ids": [
+        "area-aprendizagem"
+      ],
+      "macrocategorias_ids": [
+        "macro-003"
+      ],
+      "termos_relacionados_ids": [
+        "tema-007"
+      ],
+      "vinculos_ids": [
+        "vinc-008-c49b7c3d60b366854b26"
+      ],
+      "conteudos_candidatos_ids": [
+        "rss-cb-3fed0a74-fea5-4f6a-8fa8-b1cb0112e82f"
+      ],
+      "evidencias_ids": [
+        "vinc-008-c49b7c3d60b366854b26-ev"
+      ],
+      "fonte": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+      "estado_original": "exemplo_de_intencao",
+      "registro_historico": {
+        "arquivo": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+        "registro": {
+          "id": "nec-003",
+          "tema_exemplo": "Pensamento crítico",
+          "necessidade": "Quero desenvolver meu senso crítico",
+          "tema_id_sugerido": "tema-007",
+          "contexto_sugerido": null,
+          "status": "exemplo_de_intencao"
+        },
+        "formula": "Quero desenvolver meu senso crítico",
+        "estado": "exemplo_de_intencao"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-004",
+      "nome_preferencial": "Execução de iniciativas",
+      "formulacao_natural": "Quero melhorar minha execução",
+      "aliases": [
+        "Quero transformar minhas ideias em ação"
+      ],
+      "tipo_intencao": "objetivo",
+      "interesse": "Realização de iniciativas",
+      "descricao_operacional": "Concluir iniciativas",
+      "transformacao_pretendida": "Concluir iniciativas",
+      "conhecimento_procurado": [
+        "acabativa"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para concluir iniciativas.",
+      "facetas_ids": {
+        "problema": "prob-008-004",
+        "objetivo": "obj-008-004",
+        "competencia": "comp-008-004",
+        "contexto": "ctx-008-004"
+      },
+      "areas_ids": [
+        "area-organizacoes"
+      ],
+      "macrocategorias_ids": [
+        "macro-001"
+      ],
+      "termos_relacionados_ids": [
+        "tema-019",
+        "termo-wp-402"
+      ],
+      "vinculos_ids": [
+        "vinc-008-e20c14c9a99e70feca3d",
+        "vinc-008-2b22a178e33e15d3b076"
+      ],
+      "conteudos_candidatos_ids": [
+        "wp-cb-17862",
+        "wp-cb-34514"
+      ],
+      "evidencias_ids": [
+        "vinc-008-e20c14c9a99e70feca3d-ev",
+        "vinc-008-2b22a178e33e15d3b076-ev"
+      ],
+      "fonte": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+      "estado_original": "exemplo_de_intencao",
+      "registro_historico": {
+        "arquivo": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+        "registro": {
+          "id": "nec-004",
+          "tema_exemplo": "Produtividade",
+          "necessidade": "Quero melhorar minha execução",
+          "tema_id_sugerido": null,
+          "contexto_sugerido": null,
+          "status": "exemplo_de_intencao"
+        },
+        "formula": "Quero melhorar minha execução",
+        "estado": "exemplo_de_intencao"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-005",
+      "nome_preferencial": "Reflexão sobre a trajetória",
+      "formulacao_natural": "Quero refletir sobre minha trajetória",
+      "aliases": [
+        "Quero repensar meu propósito"
+      ],
+      "tipo_intencao": "interesse",
+      "interesse": "Trajetória e propósito",
+      "descricao_operacional": "Refletir sobre minha trajetória",
+      "transformacao_pretendida": "Refletir sobre minha trajetória",
+      "conhecimento_procurado": [
+        "Propósito",
+        "carreira"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para refletir sobre minha trajetória.",
+      "facetas_ids": {
+        "problema": "prob-008-005",
+        "objetivo": "obj-008-005",
+        "competencia": "comp-008-005",
+        "contexto": "ctx-008-005"
+      },
+      "areas_ids": [
+        "area-aprendizagem",
+        "area-organizacoes"
+      ],
+      "macrocategorias_ids": [
+        "macro-001",
+        "macro-comportamento"
+      ],
+      "termos_relacionados_ids": [
+        "termo-wp-16",
+        "termo-wp-856"
+      ],
+      "vinculos_ids": [
+        "vinc-008-8284e4b47dc1b5af8908",
+        "vinc-008-4725f27ec9f05f9c66a4"
+      ],
+      "conteudos_candidatos_ids": [
+        "wp-cb-92485",
+        "wp-cb-23105"
+      ],
+      "evidencias_ids": [
+        "vinc-008-8284e4b47dc1b5af8908-ev",
+        "vinc-008-4725f27ec9f05f9c66a4-ev"
+      ],
+      "fonte": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+      "estado_original": "exemplo_de_intencao",
+      "registro_historico": {
+        "arquivo": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+        "registro": {
+          "id": "nec-005",
+          "tema_exemplo": "Propósito",
+          "necessidade": "Quero refletir sobre minha trajetória",
+          "tema_id_sugerido": null,
+          "contexto_sugerido": "pessoal",
+          "status": "exemplo_de_intencao"
+        },
+        "formula": "Quero refletir sobre minha trajetória",
+        "estado": "exemplo_de_intencao"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-006",
+      "nome_preferencial": "Desenvolvimento de negócio",
+      "formulacao_natural": "Quero desenvolver meu negócio",
+      "aliases": [
+        "Quero desenvolver minha empresa"
+      ],
+      "tipo_intencao": "objetivo",
+      "interesse": "Empreender",
+      "descricao_operacional": "Investigar possibilidades para meu negócio",
+      "transformacao_pretendida": "Investigar possibilidades para meu negócio",
+      "conhecimento_procurado": [
+        "Empreendedorismo"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para investigar possibilidades para meu negócio.",
+      "facetas_ids": {
+        "problema": "prob-008-006",
+        "objetivo": "obj-008-006",
+        "competencia": "comp-008-006",
+        "contexto": "ctx-008-006"
+      },
+      "areas_ids": [
+        "area-organizacoes"
+      ],
+      "macrocategorias_ids": [
+        "macro-006"
+      ],
+      "termos_relacionados_ids": [
+        "tema-009"
+      ],
+      "vinculos_ids": [
+        "vinc-008-d49eb1e5b20012df664e",
+        "vinc-008-790dbd5aa8314b3d3ea8",
+        "vinc-008-a9288229e5968e1c169e"
+      ],
+      "conteudos_candidatos_ids": [
+        "wp-cb-25938",
+        "rss-cb-a78519da-2a19-4216-9550-b2e200ff527a",
+        "wp-cb-25585"
+      ],
+      "evidencias_ids": [
+        "vinc-008-d49eb1e5b20012df664e-ev",
+        "vinc-008-790dbd5aa8314b3d3ea8-ev",
+        "vinc-008-a9288229e5968e1c169e-ev"
+      ],
+      "fonte": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+      "estado_original": "exemplo_de_intencao",
+      "registro_historico": {
+        "arquivo": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+        "registro": {
+          "id": "nec-006",
+          "tema_exemplo": "Empreendedorismo",
+          "necessidade": "Quero desenvolver meu negócio",
+          "tema_id_sugerido": null,
+          "contexto_sugerido": "empresarial",
+          "status": "exemplo_de_intencao"
+        },
+        "formula": "Quero desenvolver meu negócio",
+        "estado": "exemplo_de_intencao"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-007",
+      "nome_preferencial": "Enfrentamento de adversidades",
+      "formulacao_natural": "Quero aprender a enfrentar adversidades",
+      "aliases": [
+        "Quero aprender a lidar com adversidades"
+      ],
+      "tipo_intencao": "necessidade_humana",
+      "interesse": "Respostas à adversidade",
+      "descricao_operacional": "Refletir sobre respostas à adversidade",
+      "transformacao_pretendida": "Refletir sobre respostas à adversidade",
+      "conhecimento_procurado": [
+        "resiliência",
+        "Antifragilidade"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para refletir sobre respostas à adversidade.",
+      "facetas_ids": {
+        "problema": "prob-008-007",
+        "objetivo": "obj-008-007",
+        "competencia": "comp-008-007",
+        "contexto": "ctx-008-007"
+      },
+      "areas_ids": [
+        "area-aprendizagem"
+      ],
+      "macrocategorias_ids": [
+        "macro-comportamento"
+      ],
+      "termos_relacionados_ids": [
+        "termo-wp-805",
+        "tema-003"
+      ],
+      "vinculos_ids": [
+        "vinc-008-311a06fc33f51505ba69",
+        "vinc-008-de0522c6dda77f48d542"
+      ],
+      "conteudos_candidatos_ids": [
+        "wp-cb-39928",
+        "rss-cb-http://lucianopires.podbean.com/mf/feed/5dbm5j/Cafe_Brasil_671_-_Antifragil.m4a"
+      ],
+      "evidencias_ids": [
+        "vinc-008-311a06fc33f51505ba69-ev",
+        "vinc-008-de0522c6dda77f48d542-ev"
+      ],
+      "fonte": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+      "estado_original": "exemplo_de_intencao",
+      "registro_historico": {
+        "arquivo": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+        "registro": {
+          "id": "nec-007",
+          "tema_exemplo": "Resiliência",
+          "necessidade": "Quero aprender a enfrentar adversidades",
+          "tema_id_sugerido": null,
+          "contexto_sugerido": null,
+          "status": "exemplo_de_intencao"
+        },
+        "formula": "Quero aprender a enfrentar adversidades",
+        "estado": "exemplo_de_intencao"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-008",
+      "nome_preferencial": "Tomada de decisões",
+      "formulacao_natural": "Quero melhorar minhas escolhas",
+      "aliases": [
+        "Quero tomar decisões melhores"
+      ],
+      "tipo_intencao": "competencia",
+      "interesse": "Critérios de escolha",
+      "descricao_operacional": "Comparar alternativas antes de decidir",
+      "transformacao_pretendida": "Comparar alternativas antes de decidir",
+      "conhecimento_procurado": [
+        "Tomada de decisão"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para comparar alternativas antes de decidir.",
+      "facetas_ids": {
+        "problema": "prob-008-008",
+        "objetivo": "obj-008-008",
+        "competencia": "comp-008-008",
+        "contexto": "ctx-008-008"
+      },
+      "areas_ids": [
+        "area-aprendizagem",
+        "area-organizacoes"
+      ],
+      "macrocategorias_ids": [
+        "macro-001",
+        "macro-comportamento"
+      ],
+      "termos_relacionados_ids": [
+        "tema-016"
+      ],
+      "vinculos_ids": [
+        "vinc-008-cf32de5dc0efda238ed3"
+      ],
+      "conteudos_candidatos_ids": [
+        "rss-cb-9410fb49-3b2e-4c18-b889-b4f100ee533b"
+      ],
+      "evidencias_ids": [
+        "vinc-008-cf32de5dc0efda238ed3-ev"
+      ],
+      "fonte": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+      "estado_original": "exemplo_de_intencao",
+      "registro_historico": {
+        "arquivo": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+        "registro": {
+          "id": "nec-008",
+          "tema_exemplo": "Tomada de decisão",
+          "necessidade": "Quero melhorar minhas escolhas",
+          "tema_id_sugerido": null,
+          "contexto_sugerido": null,
+          "status": "exemplo_de_intencao"
+        },
+        "formula": "Quero melhorar minhas escolhas",
+        "estado": "exemplo_de_intencao"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-009",
+      "nome_preferencial": "Ampliação de repertório",
+      "formulacao_natural": "Quero ampliar meu repertório",
+      "aliases": [
+        "Quero ampliar minhas referências"
+      ],
+      "tipo_intencao": "objetivo",
+      "interesse": "Referências para aprender",
+      "descricao_operacional": "Ampliar meu repertório de leitura",
+      "transformacao_pretendida": "Ampliar meu repertório de leitura",
+      "conhecimento_procurado": [
+        "repertório"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para ampliar meu repertório de leitura.",
+      "facetas_ids": {
+        "problema": "prob-008-009",
+        "objetivo": "obj-008-009",
+        "competencia": "comp-008-009",
+        "contexto": "ctx-008-009"
+      },
+      "areas_ids": [
+        "area-aprendizagem"
+      ],
+      "macrocategorias_ids": [
+        "macro-005"
+      ],
+      "termos_relacionados_ids": [
+        "termo-wp-3171",
+        "tema-010"
+      ],
+      "vinculos_ids": [
+        "vinc-008-7b119139db733eb364b1"
+      ],
+      "conteudos_candidatos_ids": [
+        "wp-cb-86280"
+      ],
+      "evidencias_ids": [
+        "vinc-008-7b119139db733eb364b1-ev"
+      ],
+      "fonte": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+      "estado_original": "exemplo_de_intencao",
+      "registro_historico": {
+        "arquivo": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+        "registro": {
+          "id": "nec-009",
+          "tema_exemplo": "Educação",
+          "necessidade": "Quero ampliar meu repertório",
+          "tema_id_sugerido": null,
+          "contexto_sugerido": null,
+          "status": "exemplo_de_intencao"
+        },
+        "formula": "Quero ampliar meu repertório",
+        "estado": "exemplo_de_intencao"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-010",
+      "nome_preferencial": "Compreensão da vida em sociedade",
+      "formulacao_natural": "Quero compreender melhor o mundo",
+      "aliases": [
+        "Quero compreender melhor a sociedade"
+      ],
+      "tipo_intencao": "interesse",
+      "interesse": "Vida em sociedade",
+      "descricao_operacional": "Entender fenômenos da vida pública",
+      "transformacao_pretendida": "Entender fenômenos da vida pública",
+      "conhecimento_procurado": [
+        "democracia",
+        "economia"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para entender fenômenos da vida pública.",
+      "facetas_ids": {
+        "problema": "prob-008-010",
+        "objetivo": "obj-008-010",
+        "competencia": "comp-008-010",
+        "contexto": "ctx-008-010"
+      },
+      "areas_ids": [
+        "area-publica"
+      ],
+      "macrocategorias_ids": [
+        "macro-economia",
+        "macro-politica"
+      ],
+      "termos_relacionados_ids": [
+        "termo-wp-869",
+        "termo-wp-816",
+        "termo-wp-179"
+      ],
+      "vinculos_ids": [
+        "vinc-008-8df9a97a88da7b8232a6",
+        "vinc-008-19f1c44ebdba59479c72",
+        "vinc-008-4d058c0039edfdce78bd"
+      ],
+      "conteudos_candidatos_ids": [
+        "wp-cb-90240",
+        "wp-cb-83546",
+        "rss-cb-0fa31820-9cf5-4aa3-a1eb-b0a100e31733"
+      ],
+      "evidencias_ids": [
+        "vinc-008-8df9a97a88da7b8232a6-ev",
+        "vinc-008-19f1c44ebdba59479c72-ev",
+        "vinc-008-4d058c0039edfdce78bd-ev"
+      ],
+      "fonte": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+      "estado_original": "exemplo_de_intencao",
+      "registro_historico": {
+        "arquivo": "13 - Necessidades e Objetivos/Vocabulário de necessidades.json",
+        "registro": {
+          "id": "nec-010",
+          "tema_exemplo": "Cultura e sociedade",
+          "necessidade": "Quero compreender melhor o mundo",
+          "tema_id_sugerido": null,
+          "contexto_sugerido": null,
+          "status": "exemplo_de_intencao"
+        },
+        "formula": "Quero compreender melhor o mundo",
+        "estado": "exemplo_de_intencao"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-011",
+      "nome_preferencial": "Planejamento sob incerteza",
+      "formulacao_natural": "Quero montar um plano em meio à incerteza",
+      "aliases": [
+        "Quero planejar em um cenário incerto"
+      ],
+      "tipo_intencao": "problema",
+      "interesse": "Antecipação de cenários",
+      "descricao_operacional": "Montar um plano em cenário incerto",
+      "transformacao_pretendida": "Montar um plano em cenário incerto",
+      "conhecimento_procurado": [
+        "Planejamento Antifrágil"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para montar um plano em cenário incerto.",
+      "facetas_ids": {
+        "problema": "prob-008-011",
+        "objetivo": "obj-008-011",
+        "competencia": "comp-008-011",
+        "contexto": "ctx-008-011"
+      },
+      "areas_ids": [
+        "area-organizacoes"
+      ],
+      "macrocategorias_ids": [
+        "macro-001"
+      ],
+      "termos_relacionados_ids": [
+        "metodo-001",
+        "tema-002"
+      ],
+      "vinculos_ids": [
+        "vinc-008-ab3dcf01e82ea9f7e7c4",
+        "vinc-008-995c43f3c7d0ed47c592"
+      ],
+      "conteudos_candidatos_ids": [
+        "wp-cb-88468",
+        "palestra-planejamento-antifragil-2"
+      ],
+      "evidencias_ids": [
+        "vinc-008-ab3dcf01e82ea9f7e7c4-ev",
+        "vinc-008-995c43f3c7d0ed47c592-ev"
+      ],
+      "fonte": "Mapa de necessidades - Lote 004.json",
+      "estado_original": "pendente",
+      "registro_historico": {
+        "arquivo": "Mapa de necessidades - Lote 004.json",
+        "registro": {
+          "necessidade_id": "nec-011",
+          "tema_id": "metodo-001",
+          "problema_objetivo": "Planejar quando os cenários futuros são incertos",
+          "contexto": "Planejamento profissional",
+          "conteudo_id": "wp-cb-88468",
+          "rotulo": "Quero montar um plano em meio à incerteza",
+          "evidencia": {
+            "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+            "resumo": "A descrição da palestra associa planejamento à incerteza."
+          },
+          "natureza": "sugestao_editorial",
+          "estado": "pendente",
+          "validacao_pedagogica": "nao_avaliada"
+        },
+        "formula": "Quero montar um plano em meio à incerteza",
+        "estado": "pendente"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-012",
+      "nome_preferencial": "Crítica construtiva",
+      "formulacao_natural": "Quero dar críticas construtivas",
+      "aliases": [
+        "Quero aprender a dar feedback construtivo"
+      ],
+      "tipo_intencao": "competencia",
+      "interesse": "Feedback",
+      "descricao_operacional": "Dar críticas que ajudem a outra pessoa",
+      "transformacao_pretendida": "Dar críticas que ajudem a outra pessoa",
+      "conhecimento_procurado": [
+        "Comunicação"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para dar críticas que ajudem a outra pessoa.",
+      "facetas_ids": {
+        "problema": "prob-008-012",
+        "objetivo": "obj-008-012",
+        "competencia": "comp-008-012",
+        "contexto": "ctx-008-012"
+      },
+      "areas_ids": [
+        "area-comunicacao"
+      ],
+      "macrocategorias_ids": [
+        "macro-midias"
+      ],
+      "termos_relacionados_ids": [
+        "tema-005",
+        "termo-wp-3391"
+      ],
+      "vinculos_ids": [
+        "vinc-008-e34e028a0db4b169a7e1"
+      ],
+      "conteudos_candidatos_ids": [
+        "rss-cb-http://lucianopires.podbean.com/mf/feed/9mthpm/Cafezinho_39_-_Como_fazer_cr_ticas_nutritivas.mp3"
+      ],
+      "evidencias_ids": [
+        "vinc-008-e34e028a0db4b169a7e1-ev"
+      ],
+      "fonte": "Mapa de necessidades - Lote 004.json",
+      "estado_original": "pendente",
+      "registro_historico": {
+        "arquivo": "Mapa de necessidades - Lote 004.json",
+        "registro": {
+          "necessidade_id": "nec-012",
+          "tema_id": "tema-005",
+          "problema_objetivo": "Formular críticas que ajudem a outra pessoa",
+          "contexto": "Feedback e convivência",
+          "conteudo_id": "wp-cb-59390",
+          "rotulo": "Quero dar críticas construtivas",
+          "evidencia": {
+            "url": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/",
+            "resumo": "Título e descrição indicam dicas de crítica, usando a expressão críticas nutritivas."
+          },
+          "natureza": "sugestao_editorial",
+          "estado": "pendente",
+          "validacao_pedagogica": "nao_avaliada"
+        },
+        "formula": "Quero dar críticas construtivas",
+        "estado": "pendente"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-013",
+      "nome_preferencial": "Critérios éticos em decisões",
+      "formulacao_natural": "Quero avaliar minhas decisões à luz de princípios éticos",
+      "aliases": [
+        "Quero avaliar minhas escolhas por critérios éticos"
+      ],
+      "tipo_intencao": "objetivo",
+      "interesse": "Ética aplicada",
+      "descricao_operacional": "Explicitar critérios de conduta",
+      "transformacao_pretendida": "Explicitar critérios de conduta",
+      "conhecimento_procurado": [
+        "Ética"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para explicitar critérios de conduta.",
+      "facetas_ids": {
+        "problema": "prob-008-013",
+        "objetivo": "obj-008-013",
+        "competencia": "comp-008-013",
+        "contexto": "ctx-008-013"
+      },
+      "areas_ids": [
+        "area-aprendizagem"
+      ],
+      "macrocategorias_ids": [
+        "macro-003"
+      ],
+      "termos_relacionados_ids": [
+        "tema-004"
+      ],
+      "vinculos_ids": [
+        "vinc-008-7f2855ea23d8a9c3e2be"
+      ],
+      "conteudos_candidatos_ids": [
+        "rss-cb-http://lucianopires.podbean.com/mf/feed/7gx6mw/Cafe_Brasil_118_-_O_eticometro.mp3"
+      ],
+      "evidencias_ids": [
+        "vinc-008-7f2855ea23d8a9c3e2be-ev"
+      ],
+      "fonte": "Necessidades humanas - Lote 005.json",
+      "estado_original": "pendente",
+      "registro_historico": {
+        "arquivo": "Necessidades humanas - Lote 005.json",
+        "registro": {
+          "id": "nec-013",
+          "rotulo": "Quero avaliar minhas decisões à luz de princípios éticos",
+          "tipo": "necessidade_humana_candidata",
+          "problema": "Dificuldade de avaliar decisões quando o critério de conduta está em disputa.",
+          "objetivo": "Explicitar critérios antes de julgar uma decisão.",
+          "competencia": "Argumentação ética",
+          "interesse": "Ética aplicada",
+          "contexto": "Decisões pessoais ou profissionais",
+          "percurso_candidato": null,
+          "estado": "pendente",
+          "tema_id": "tema-004",
+          "conteudo_id": "wp-cb-22544",
+          "fonte": "https://portal.lucianopires.com.br/o-eticometro/"
+        },
+        "formula": "Quero avaliar minhas decisões à luz de princípios éticos",
+        "estado": "pendente"
+      },
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-014",
+      "nome_preferencial": "Gestão do tempo",
+      "formulacao_natural": "Quero administrar melhor meu tempo",
+      "aliases": [
+        "Quero usar melhor meu tempo"
+      ],
+      "tipo_intencao": "competencia",
+      "interesse": "Distribuição do tempo",
+      "descricao_operacional": "Usar melhor o próprio tempo",
+      "transformacao_pretendida": "Usar melhor o próprio tempo",
+      "conhecimento_procurado": [
+        "Produtividade"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para usar melhor o próprio tempo.",
+      "facetas_ids": {
+        "problema": "prob-008-014",
+        "objetivo": "obj-008-014",
+        "competencia": "comp-008-014",
+        "contexto": "ctx-008-014"
+      },
+      "areas_ids": [
+        "area-organizacoes"
+      ],
+      "macrocategorias_ids": [
+        "macro-001"
+      ],
+      "termos_relacionados_ids": [
+        "termo-wp-1581",
+        "tema-019"
+      ],
+      "vinculos_ids": [
+        "vinc-008-9c69b2981d92044b67d9"
+      ],
+      "conteudos_candidatos_ids": [
+        "palestra-temponomia-como-entender-e-usar-melhor-o-seu-tempo"
+      ],
+      "evidencias_ids": [
+        "vinc-008-9c69b2981d92044b67d9-ev"
+      ],
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "estado_original": null,
+      "registro_historico": null,
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-015",
+      "nome_preferencial": "Adaptação a mudanças",
+      "formulacao_natural": "Quero lidar melhor com mudanças",
+      "aliases": [
+        "Quero me adaptar melhor a mudanças"
+      ],
+      "tipo_intencao": "necessidade_humana",
+      "interesse": "Reação a uma mudança em curso",
+      "descricao_operacional": "Refletir sobre como reagir a uma mudança",
+      "transformacao_pretendida": "Refletir sobre como reagir a uma mudança",
+      "conhecimento_procurado": [
+        "mudança"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para refletir sobre como reagir a uma mudança.",
+      "facetas_ids": {
+        "problema": "prob-008-015",
+        "objetivo": "obj-008-015",
+        "competencia": "comp-008-015",
+        "contexto": "ctx-008-015"
+      },
+      "areas_ids": [
+        "area-organizacoes"
+      ],
+      "macrocategorias_ids": [
+        "macro-001"
+      ],
+      "termos_relacionados_ids": [
+        "termo-wp-1897"
+      ],
+      "vinculos_ids": [
+        "vinc-008-6dfffe6fc00a24c5f34e"
+      ],
+      "conteudos_candidatos_ids": [
+        "wp-cb-27200"
+      ],
+      "evidencias_ids": [
+        "vinc-008-6dfffe6fc00a24c5f34e-ev"
+      ],
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "estado_original": null,
+      "registro_historico": null,
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-016",
+      "nome_preferencial": "Educação dos filhos",
+      "formulacao_natural": "Quero educar melhor meus filhos",
+      "aliases": [
+        "Quero refletir sobre como educo meus filhos"
+      ],
+      "tipo_intencao": "objetivo",
+      "interesse": "Educação em família",
+      "descricao_operacional": "Refletir sobre a educação dos filhos",
+      "transformacao_pretendida": "Refletir sobre a educação dos filhos",
+      "conhecimento_procurado": [
+        "Educação"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para refletir sobre a educação dos filhos.",
+      "facetas_ids": {
+        "problema": "prob-008-016",
+        "objetivo": "obj-008-016",
+        "competencia": "comp-008-016",
+        "contexto": "ctx-008-016"
+      },
+      "areas_ids": [
+        "area-aprendizagem"
+      ],
+      "macrocategorias_ids": [
+        "macro-005"
+      ],
+      "termos_relacionados_ids": [
+        "tema-010",
+        "termo-wp-1253"
+      ],
+      "vinculos_ids": [
+        "vinc-008-cd2ccd825fef5b2237a3",
+        "vinc-008-aee66619ac6363e2e587"
+      ],
+      "conteudos_candidatos_ids": [
+        "rss-cb-e861a440-8361-4935-9d45-b1d2014eaf4f",
+        "rss-cb-830027ec-b123-4c3b-a340-b44d00ff3754"
+      ],
+      "evidencias_ids": [
+        "vinc-008-cd2ccd825fef5b2237a3-ev",
+        "vinc-008-aee66619ac6363e2e587-ev"
+      ],
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "estado_original": null,
+      "registro_historico": null,
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    },
+    {
+      "id": "nec-017",
+      "nome_preferencial": "Desenvolvimento da maturidade",
+      "formulacao_natural": "Quero desenvolver minha maturidade",
+      "aliases": [
+        "Quero amadurecer minhas reações"
+      ],
+      "tipo_intencao": "objetivo",
+      "interesse": "Conduta e maturidade",
+      "descricao_operacional": "Refletir sobre sinais de maturidade",
+      "transformacao_pretendida": "Refletir sobre sinais de maturidade",
+      "conhecimento_procurado": [
+        "maturidade"
+      ],
+      "possivel_aplicacao": "Consultar os candidatos para refletir sobre sinais de maturidade.",
+      "facetas_ids": {
+        "problema": "prob-008-017",
+        "objetivo": "obj-008-017",
+        "competencia": "comp-008-017",
+        "contexto": "ctx-008-017"
+      },
+      "areas_ids": [
+        "area-aprendizagem"
+      ],
+      "macrocategorias_ids": [
+        "macro-comportamento"
+      ],
+      "termos_relacionados_ids": [
+        "termo-wp-2075"
+      ],
+      "vinculos_ids": [
+        "vinc-008-97c8641e06b6a3a2b9c3",
+        "vinc-008-f560d8865034c7508fd5"
+      ],
+      "conteudos_candidatos_ids": [
+        "wp-cb-27025",
+        "rss-cb-7c1b11be-4b2c-41b9-a34b-af4d014d1484"
+      ],
+      "evidencias_ids": [
+        "vinc-008-97c8641e06b6a3a2b9c3-ev",
+        "vinc-008-f560d8865034c7508fd5-ev"
+      ],
+      "fonte": "Curadoria de aplicação - Lote 008.yaml",
+      "estado_original": null,
+      "registro_historico": null,
+      "estado_validacao": "modelagem_candidata",
+      "confianca": "curadoria_contextual_sem_validacao_humana",
+      "limites": [
+        "Formulação e facetas editoriais do projeto.",
+        "Aplicação pedagógica pendente."
+      ],
+      "versao": "008.1"
+    }
+  ]
+}

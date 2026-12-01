@@ -1,0 +1,450 @@
+{
+  "lote004": {
+    "areas": 5,
+    "macros": 6,
+    "termos": 26,
+    "erros": [],
+    "conflitos_broader_related": [
+      [
+        "tema-001",
+        "conceito-001"
+      ]
+    ],
+    "sem_superior": [
+      "tema-003",
+      "tema-006",
+      "conceito-002",
+      "lugar-001",
+      "termo-ambiguo-001"
+    ]
+  },
+  "lote005": {
+    "areas": 5,
+    "macros": 10,
+    "termos": 131,
+    "erros": [],
+    "conflitos_broader_related": [],
+    "sem_superior": [
+      "lugar-001",
+      "termo-ambiguo-001",
+      "termo-wp-851",
+      "termo-wp-115",
+      "termo-wp-550",
+      "termo-wp-177",
+      "termo-wp-174",
+      "termo-wp-270",
+      "termo-wp-18",
+      "termo-wp-195",
+      "termo-wp-147",
+      "termo-wp-1248",
+      "termo-wp-791",
+      "termo-wp-4655",
+      "termo-wp-1204",
+      "termo-wp-4550",
+      "termo-wp-850",
+      "termo-wp-5310",
+      "termo-wp-15",
+      "termo-wp-829",
+      "termo-wp-4950",
+      "termo-wp-4399",
+      "termo-wp-956",
+      "termo-wp-951"
+    ]
+  },
+  "associacoes_retiradas_apenas_na_v1_1": [
+    {
+      "origem": "tema-001",
+      "destino": "conceito-001",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        50,
+        6011,
+        2,
+        0.057378
+      ],
+      "motivo": "related sobrepõe broader na V1. A evidência de coocorrência é preservada."
+    }
+  ],
+  "validacao_18_fichas": [
+    {
+      "id": "wp-cb-62371",
+      "fonte": "https://portal.lucianopires.com.br/a-escatologia-no-jogo-politico/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-008"
+      ],
+      "principal_revisto": null,
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "wp-cb-95515",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1056-lidando-com-extremistas/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-008",
+        "tema-007"
+      ],
+      "principal_revisto": null,
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "wp-cb-95525",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-005",
+        "tema-013",
+        "tema-014"
+      ],
+      "principal_revisto": null,
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "wp-cb-95460",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-016",
+        "tema-001"
+      ],
+      "principal_revisto": null,
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "wp-cb-86284",
+      "fonte": "https://portal.lucianopires.com.br/trivium-capitulo-7-utilidade-ou-valor-do-silogismo-parte-8/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-020"
+      ],
+      "principal_revisto": "termo-wp-3975",
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "wp-cb-89864",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-939-pensamento-critico/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-007",
+        "tema-016"
+      ],
+      "principal_revisto": "tema-007",
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "wp-cb-88468",
+      "fonte": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-002",
+        "tema-003",
+        "metodo-001"
+      ],
+      "principal_revisto": "metodo-001",
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "wp-cb-59390",
+      "fonte": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-005"
+      ],
+      "principal_revisto": null,
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "wp-cb-22444",
+      "fonte": "https://portal.lucianopires.com.br/quando-o-morro-descer-e-nao-for-carnaval/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-018"
+      ],
+      "principal_revisto": null,
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "wp-cb-94871",
+      "fonte": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "conceito-001"
+      ],
+      "principal_revisto": null,
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "rss-lc-fc778d0b-e836-4de5-bef5-b4c000d20635",
+      "fonte": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-429-antonio-da-luz-economia-do-agroneg-cio",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-015"
+      ],
+      "principal_revisto": null,
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "rss-cz-3d7ebed9-ca8e-4080-84f8-b501015b79f8",
+      "fonte": "https://omny.fm/shows/cafezinho/cafezinho-753-quando-a-intelig-ncia-est-na-ferramenta",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-017"
+      ],
+      "principal_revisto": "termo-wp-2794",
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "rss-cl-2f436439-38ae-4f1e-b340-b4fb010fd7ea",
+      "fonte": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-ulisses-e-o-canto-das-sereias",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [],
+      "principal_revisto": null,
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "pendencias": [
+        "Consultar descrição ou conteúdo autorizado antes de classificar."
+      ]
+    },
+    {
+      "id": "rss-cm-6a57ef56-cde6-49de-96be-b0dc00bb8725",
+      "fonte": "https://omny.fm/shows/cafe-brasil/caf-brasil-905-music-and-me",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-018"
+      ],
+      "principal_revisto": null,
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "obra-diario-lider",
+      "fonte": "https://lucianopires.com.br/quem-e-esse-cara/escritor/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-001"
+      ],
+      "principal_revisto": null,
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "obra-meu-everest",
+      "fonte": "https://lucianopires.com.br/publicacoes/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [],
+      "principal_revisto": null,
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "sem_evidencia_suficiente",
+      "pendencias": [
+        "Consultar descrição ou conteúdo autorizado antes de classificar."
+      ]
+    },
+    {
+      "id": "palestra-lideranca-nutritiva",
+      "fonte": "https://lucianopires.com.br/palestras/lideranca-nutritiva/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-001",
+        "conceito-001"
+      ],
+      "principal_revisto": "conceito-001",
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    },
+    {
+      "id": "palestra-planejamento-antifragil-2",
+      "fonte": "https://lucianopires.com.br/palestras/planejamento-antifragil-2/",
+      "identidade_titulo_url": "confirmada_no_inventario",
+      "termos_anteriores": [
+        "tema-002",
+        "tema-003",
+        "metodo-001"
+      ],
+      "principal_revisto": "metodo-001",
+      "aprovacao_metodologica": "aprovacao_metodologica_lote_004_prova_de_conceito",
+      "validacao_estrutural": "ok",
+      "validacao_semantica": "provisoria",
+      "pendencias": [
+        "Confirmar peso temático no conteúdo e validar atribuições."
+      ]
+    }
+  ],
+  "sem_superior_justificados": [
+    {
+      "id": "lugar-001",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-ambiguo-001",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-851",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-115",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-550",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-177",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-174",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-270",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-18",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-195",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-147",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-1248",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-791",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-4655",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-1204",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-4550",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-850",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-5310",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-15",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-829",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-4950",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-4399",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-956",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    },
+    {
+      "id": "termo-wp-951",
+      "motivo": "Entidade, formato ou expressão transversal mantida em seu tipo; fixar tema pai exige evidência adicional."
+    }
+  ],
+  "reservas": {
+    "metodo": "Hash estável estratificado. A reserva não participa da construção nem recebe rótulos neste lote. Os agregados e vocabulário da V1 já existiam; a reserva não é teste cego em relação à V1.",
+    "quantidade": 47,
+    "sem_manifestacoes_duplicadas": true
+  }
+}

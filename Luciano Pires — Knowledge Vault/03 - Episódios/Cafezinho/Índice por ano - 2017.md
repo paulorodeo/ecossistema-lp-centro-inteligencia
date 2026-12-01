@@ -1,0 +1,41 @@
+# Cafezinho · 2017
+
+<!-- LOTE 009: inicio gerado -->
+[[03 - Episódios/Cafezinho/Índice por ano|Voltar ao índice]]
+
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-5371e1f1c9105622|Cafezinho 1 – Sobre falar bobagens]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-221fc665f42139f9|Cafezinho 10 – Legítima defesa]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-866f6d328555cbd3|Cafezinho 11 – Vergulho e Orgonha]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-13906c750e31c4c2|Cafezinho 12 – Os tortos e os direitos]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-526452363e5cca3b|Cafezinho 13 – A sociedade da confiança]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-c90c604800eca46a|Cafezinho 14 – A sala, o piano e a partitura]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-b397032274209e5b|Cafezinho 15 – Geração T]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-f914be2ca3110654|Cafezinho 16 -Voto Nulo]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-ea8b9df59df51ca0|Cafezinho 17 – Oportunismo disciplinado]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-cb39381bb2d77b63|Cafezinho 18 – Indicativa x Impositiva]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-6a0034882cc11795|Cafezinho 19 – Mia Couto]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-3dec7de93023f4ac|Cafezinho 2 – O bobageiro]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-384072c71e22c58d|Cafezinho 20 – A professora]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-e1cf2fe791dc4c71|Cafezinho 21 – Perguntas difíceis]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-03c72ebf837969e8|Cafezinho 22 – O efeito pedagógico]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-c63e22500a5982d4|Cafezinho 23 – Podres de mimados]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-f32842d041251d32|Cafezinho 24 – Não brinco mais]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-cec3a335d48e71aa|Cafezinho 25 – Podres de mimados 2]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-985a86d16699523d|Cafezinho 26 – Brasil Futebol Clube]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-fef9c22f96a67674|Cafezinho 27 – Planos ou esperanças]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-81601af9bb88282a|Cafezinho 28 – No grito]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-79be66a185fa6d80|Cafezinho 29 – O menos ruim]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-861d9036a6a822e0|Cafezinho 3 – A inércia]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-715c174a4bedfb66|Cafezinho 30 – A zona da indiferença]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-a01e5bf8efe9df56|Cafezinho 31 – Feliz Natal]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-5f367e5e9fe4e18e|Cafezinho 32 – É Natal]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-18f78e55c4206a56|Cafezinho 33 – O capital social]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-884e0cdd9f2f6af4|Cafezinho 4 – A intolerância]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-f3cc4a464756d55e|Cafezinho 5 – Pimenta Azteca]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-f17b5067dae3e75d|Cafezinho 6 – Celebrando o fracasso]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-d0f4b1a9dec0d36b|Cafezinho 7 – Polícia Federal – O filme]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-fefce9ca281104b1|Cafezinho 8 – Deslulifique-se]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-3e080814ecf3b905|Cafezinho 9 – Sobre canários e sabiás]]
+<!-- LOTE 009: fim gerado -->
+
+## Anotações pessoais

@@ -1,0 +1,43 @@
+# Edições e ofertas
+
+<!-- LOTE 009: inicio gerado -->
+[[00 - Meu Acervo]]
+
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1218|Assinatura do Café Brasil Premium]]
+- [[04 - Livros e Obras/Edições/isbn-9788587537737|Brasileiros Pocotó · 9788587537737]]
+- [[04 - Livros e Obras/Edições/isbn-9788589821018|Brasileiros Pocotó · 9788589821018]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-17070|Camisetas e Canecas]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1042|CD Brasil Hinos à Paisana]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1110|Combo Café Brasil – 10 Anos]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-11412|Combo Cafezinho – Livro + E-book]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1140|Combo Me Engana Que Eu Gosto]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-18991|Curso Merdades e Ventiras]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1085|E-book Brasileiros Pocotó]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1087|E-book Café Brasil 10 Anos]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1244|E-book Cafezinho]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1088|E-book Diário De Um Líder]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1116|E-book Leadership Diaries]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1034|E-book Me Engana Que Eu Gosto]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1081|E-book Meu Everest]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1097|E-book NÓIS – Qui Invertemo As Coisa]]
+- [[04 - Livros e Obras/Edições/isbn-9786550070137|Edição · 9786550070137]]
+- [[04 - Livros e Obras/Edições/isbn-9788562900099|Edição · 9788562900099]]
+- [[04 - Livros e Obras/Edições/isbn-9788563249715|Edição · 9788563249715]]
+- [[04 - Livros e Obras/Edições/isbn-9788566293067|Edição · 9788566293067]]
+- [[04 - Livros e Obras/Edições/isbn-9788575090527|Edição · 9788575090527]]
+- [[04 - Livros e Obras/Edições/isbn-9788578551445|Edição · 9788578551445]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-20295|Kit 25 exemplares Meu Everest]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-20270|LíderCast Business]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1049|Livro Brasileiros Pocotó]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1055|Livro Diário de um líder]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1125|Livro Reflexões sobre o Podcast]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-20111|Mastermind MLA 5.0]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-18981|Merdades e Ventiras – Capa Dura]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-18985|Merdades e Ventiras – E-book]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1428|PAI – Plano de Ação Imediata]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1077|Podbook Café Brasil 10 anos]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1076|Podbook Diário De Um Líder]]
+- [[04 - Livros e Obras/Ofertas/wp-lp-produto-1075|Podbook Me Engana Que Eu Gosto]]
+<!-- LOTE 009: fim gerado -->
+
+## Anotações pessoais

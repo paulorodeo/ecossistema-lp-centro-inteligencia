@@ -1,0 +1,156 @@
+{
+  "base": "Registro inicial de entidades - Lote 003.json",
+  "estado": "adendos_de_evidencia_sem_fusao",
+  "adendos": [
+    {
+      "id": "ent-candidata-1b582052bb2ff378bd237912",
+      "nome": "Caio Tulio Costa",
+      "papel": "convidado",
+      "registro_id": "wp-cb-95525",
+      "estado": "papel_confirmado_no_registro",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/",
+      "evidencia": "Identificado nominalmente como convidado no resumo editorial."
+    },
+    {
+      "id": "ent-candidata-08ca682ede6c37cec5679501",
+      "nome": "Ricardo Voltan",
+      "papel": "convidado",
+      "registro_id": "wp-cb-95460",
+      "estado": "papel_confirmado_no_registro",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+      "evidencia": "Identificado nominalmente como convidado no resumo editorial."
+    },
+    {
+      "id": "ent-org-004-01",
+      "nome": "Folha de São Paulo",
+      "tipo": "organizacao",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-95525",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "id": "ent-org-004-02",
+      "nome": "UOL",
+      "tipo": "organizacao",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-95525",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "id": "ent-org-004-03",
+      "nome": "iG",
+      "tipo": "organizacao",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-95525",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "id": "ent-org-004-04",
+      "nome": "Torabit",
+      "tipo": "organizacao",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-95525",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "id": "ent-org-004-05",
+      "nome": "ESPM",
+      "tipo": "organizacao",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-95525",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "id": "ent-pessoa-004-01",
+      "nome": "Derek Black",
+      "tipo": "pessoa",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-95515",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1056-lidando-com-extremistas/"
+    },
+    {
+      "id": "ent-pessoa-004-02",
+      "nome": "Nelson Mandela",
+      "tipo": "pessoa",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-94871",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/"
+    },
+    {
+      "id": "ent-pessoa-004-03",
+      "nome": "Stevie Wonder",
+      "tipo": "pessoa",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-94871",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/"
+    },
+    {
+      "id": "ent-pessoa-004-04",
+      "nome": "Tracy Chapman",
+      "tipo": "pessoa",
+      "papel": "mencionada",
+      "registro_id": "wp-cb-94871",
+      "estado": "mencao_confirmada_identidade_global_pendente",
+      "fonte": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/"
+    }
+  ],
+  "revisao": [
+    {
+      "caso": "LíderCast 433",
+      "estado": "revisao_necessaria",
+      "fonte": "Matriz de conflitos - Lote 003.json",
+      "evidencia": "O corpo do Portal usa as duas grafias. A divergência permanece documentada."
+    },
+    {
+      "caso": "Tom Coelho",
+      "tag_id": 1248,
+      "estado": "identidade_e_papel_pendentes",
+      "evidencia": "A tag de pessoa não comprova autoria."
+    },
+    {
+      "caso": "Paulo Cesar Pinheiro",
+      "tag_id": 147,
+      "estado": "identidade_e_papel_pendentes",
+      "evidencia": "O rótulo aponta para pessoa candidata, sem confirmação da função na publicação."
+    }
+  ],
+  "bibliografia": [
+    {
+      "obra_id": "obra-meu-everest",
+      "edicoes_ids": [
+        "isbn-9788575090527",
+        "isbn-9788578551445",
+        "isbn-9786550070137"
+      ],
+      "ofertas_ids": [
+        "wp-lp-produto-1081",
+        "wp-lp-produto-20295"
+      ],
+      "estado": "edicoes_e_ofertas_separadas",
+      "evidencia": "Três ISBNs documentados; o e-book e o kit não têm ISBN comprovado nas fichas da loja."
+    },
+    {
+      "obra_id": "obra-diario-lider",
+      "outra_obra_id": "obra-leadership-diaries",
+      "estado": "traducao_em_revisao",
+      "evidencia": "A semelhança do título e a listagem em inglês não comprovam tradução editorial."
+    },
+    {
+      "obra_id": "obra-brasileiros-pocoto",
+      "edicoes_ids": [
+        "isbn-9788587537737",
+        "isbn-9788589821018"
+      ],
+      "estado": "metadados_divergentes_preservados",
+      "evidencia": "Manter registros separados e confirmar numeração e editora."
+    }
+  ]
+}

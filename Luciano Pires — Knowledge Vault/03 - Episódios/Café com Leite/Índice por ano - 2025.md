@@ -1,0 +1,40 @@
+# Café com Leite · 2025
+
+<!-- LOTE 009: inicio gerado -->
+[[03 - Episódios/Café com Leite/Índice por ano|Voltar ao índice]]
+
+- [[03 - Episódios/Café com Leite/2025/rss-cb-598ebe8e-99bd-43c9-9aae-b3280156337c|Café Com Leite 100 - O Segredo da Babica]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-526c89d4-accf-49b7-b7fa-b29400cc972a|Café Com Leite 50 - O lobisomem - revisitado]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-70380f8c-2f82-4d44-a9b7-b37c012e4bac|Café Com Leite 57 - O Lápis - Revisitado]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-48b602a3-4e5f-448b-990b-b270012d260e|Café Com Leite 94-O Burro de Buridan]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-8646df31-97b5-4a19-881e-b2be00c4a8ad|Café Com Leite 95 ¦ Com Medo de Ficar Sem Celular? A Nomofobia]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-487b3b36-3d8b-43e2-8a0b-b2da00e9a602|Café Com Leite 96 - Quem Inventou o Trabalho - Uma forma de cuidar e amar.]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-55dfa0ac-5656-434c-b328-b2e700d99267|Café Com Leite 97 - Liberdade de Expressão - Essencial para combater injustiças]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-7f658e20-4e45-4c80-bfc8-b38f00d303b3|Café Com Leite Especial - A Coruja e o Gafanhoto. Uma fábula sobre elogios.]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-a3cbb095-3d5f-4dae-af5a-b3ac00dc2fc7|Café Com Leite Especial - A menina que amava livros]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-c033d48c-be47-4455-8bb7-b2c30160b44c|Café Com Leite Especial - A Verdade e a Mentira]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-757a0358-f194-4194-a3a9-b32f00e3829f|Café Com Leite Especial - As Moedas da Viúva - uma lição sobre generosidade e humildade]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-72e434df-692e-42df-a07a-b33500e1ef36|Café Com Leite Especial - Cada um com seu valor]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-76cbdc4f-37c0-4ed7-8ae5-b36e016ef290|Café Com Leite Especial - O Anel de Giges]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-e5bc9049-e7ee-43fd-a431-b38900e8b796|Café Com Leite Especial - O Burro em pele de Leão]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-8e80cb29-e6eb-46cb-ac74-b27800dec01d|Café Com Leite Especial - O Burro O Tigre e o Leão]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-0ec27dc5-cf64-40f7-aa56-b2fd00eee413|Café Com Leite Especial - O Dilema do Porco-Espinho]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-734bc6dd-64ac-4b46-89d3-b36601381b48|Café Com Leite Especial - O Mendigo Ingrato]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-64352789-516a-4285-8b98-b30c016e4091|Café Com Leite Especial - O Mico e o Cérebro Podre]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-5fe17079-8b29-4a36-afdf-b29c00dde49c|Café Com Leite Especial - O Mito De Sísifo]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-8172b85d-ff06-4ea2-a719-b3b900f7a76d|Café Com Leite Especial - O presente verdadeiro de Natal]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-d243ec8f-d9f8-4027-85b2-b2e1013e7747|Café Com Leite Especial - O Tigre E A Senhora - Cuidar de quem se ama]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-356e1c83-90ae-45e8-98e0-b3b301012308|Café Com Leite Especial - O Vento Norte e o Sol]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-8bdf38b5-3b12-40f4-bc0d-b3c200db6f09|Café Com Leite Especial - Tradições de Ano Novo]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-ee3d5bd2-6c68-40f3-af05-b34a0140b590|Café Com Leite Especial -A Lenda da Ratoeira - A indiferença custa caro.]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-cf5b57af-944f-4c5f-b77b-b319012cfb2a|Café Com Leite Especial -Ivan e o Lobo Cinzento - sobre coragem, sabedoria, inveja e gratidão]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-65ce7cb5-f879-4c9a-a209-b39700e86257|Café com Leite Especial – O Lobo, a Garça e o Valor da Gratidão]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-9dc3a054-f4fa-4608-8e53-b26a00d71833|Café Com Leite Especial – O Padre na enchente]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-9ef611ce-4c55-4dec-8a07-b2b7015b6d46|Café com Leite ¦ O Ciclo da Vida. Por que os Animais se Alimentam uns dos Outros?]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-658b8cc1-a631-4c8a-8aca-b25c00d0035f|Café Com Leite ¦ O Idiota da Vila ¦ Como a Simplicidade Pode Ser uma Estratégia Inteligente]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-04407060-cd29-49d4-9293-b2850101bd26|Café Com Leite ¦ O Professor e os Balões ¦ Lições de Felicidade e Empatia]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-887800e1-b84c-4abb-ac9e-b28d00d5d2cb|Café Com Leite – O Nosso Hino- Revisitado]]
+- [[03 - Episódios/Café com Leite/2025/rss-cb-19353046-32a2-471c-831f-b27d00c55d02|Café Com Leite¦ O manto de Penélope]]
+<!-- LOTE 009: fim gerado -->
+
+## Anotações pessoais

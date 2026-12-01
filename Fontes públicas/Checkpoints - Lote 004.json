@@ -1,0 +1,25 @@
+{
+  "lote": "004",
+  "data": "2026-12-01",
+  "estado": "piloto_aguardando_validacao",
+  "baselines": [
+    "Checkpoints - Lote 003.json",
+    "Checkpoints - Lote 002.json",
+    "Checkpoints.json",
+    "../FONTES.json"
+  ],
+  "totais": {
+    "termos_originais_mapeados": 6499,
+    "pares_coocorrencia": 37398,
+    "divergencias_wordpress_preservadas": 5193,
+    "termos_semanticos": 26,
+    "tipificacoes_candidatas": 28,
+    "agrupamentos_candidatos": 8,
+    "amostra": 18,
+    "adendos_de_entidades": 11,
+    "propostas_de_necessidade_novas": 2
+  },
+  "checkpoint_premium": "sem alteração",
+  "checkpoint_youtube": "sem alteração",
+  "proxima_operacao": "Validar piloto, distinções semânticas e pendências em comitê editorial ou com o responsável antes de ampliar o enriquecimento."
+}

@@ -1,0 +1,78 @@
+{
+  "lote": "007",
+  "modelo": "007.1",
+  "data": "2026-12-01",
+  "estado": "processamento_concluido_com_curadoria_pendente",
+  "baseline": {
+    "hierarquia": "Taxonomia Semântica V1.1 - Lote 005.json",
+    "vocabulario": "Vocabulário operacional - Lote 006.json",
+    "areas": 5,
+    "macrocategorias": 10,
+    "termos": 131
+  },
+  "totais": {
+    "processados": 11192,
+    "classificados_semanticamente_verificados": 0,
+    "temas_candidatos": 2792,
+    "tema_principal_candidato": 320,
+    "sem_evidencia_suficiente": 8303,
+    "catalogados_por_natureza": 97,
+    "ambiguidades": 5775,
+    "erros": 0,
+    "manifestacoes": 14731,
+    "propostas_sem_admissao": 6,
+    "blocos": 23,
+    "registros_na_fila": 9704,
+    "nos": 8025,
+    "arestas": 10205,
+    "novas_arestas": 8747,
+    "novas_temas": 5208
+  },
+  "arquivos": [
+    "Matriz semântica em escala - Lote 007.jsonl",
+    "Índices semânticos - Lote 007.json",
+    "Knowledge Graph lógico - Lote 007.json",
+    "Propostas de termos - Lote 007.json",
+    "Ambiguidades e pendências - Lote 007.json",
+    "Indicadores de cobertura - Lote 007.json",
+    "Processamento e equivalências - Lote 007.json",
+    "Verificação final - Lote 007.json",
+    "Diretrizes de classificação - Lote 007.json",
+    "Sinais de descrições - Lote 007.json",
+    "Checkpoint descrições - Lote 007.sqlite"
+  ],
+  "scripts": [
+    "coletar_sinais_lote_007.py",
+    "classificar_lote_007.py",
+    "publicar_indicadores_lote_007.py",
+    "verificar_lote_007.py"
+  ],
+  "cobertura": "Recorte já inventariado. Candidatos derivados de metadados, taxonomias editoriais, descrições públicas e interpretação contextual seletiva.",
+  "validacao_semantica": "curadoria humana pendente",
+  "fontes_com_falha_na_descricao": {},
+  "checkpoints_anteriores": {
+    "Checkpoints.json": "c41930ecb9430ff6c83cc847e0cf1f348af066393516e0a932599fe96dfa8bb8",
+    "Checkpoints - Lote 002.json": "e309fb24900e75cad1cf14fb31b4e73398ee66f015be9190f5cdd1a8982c233f",
+    "Checkpoints - Lote 003.json": "4caf62d32731ecc26b290613665d9b6db469f9ac3dbcafabfd0d53fdc1466c89",
+    "Checkpoints - Lote 004.json": "f0c3f10455515b8dcb8aaa5cc07bb7420c4fb473fc38e6e723ee0c5d2bc3d663",
+    "Checkpoints - Lote 005.json": "c78d3687eaab125ff3f0a6e61cd4577b1959334881775977adf78752b8e3e803",
+    "Checkpoints - Lote 006.json": "8b069b53b42b8b1366faf9e1a67cda22f5ffff3c587e263c5f97164ff47c0555"
+  },
+  "premium": {
+    "checkpoint": "Checkpoints.json#premium",
+    "estado": "aguarda_sessao_autorizada_na_V3"
+  },
+  "youtube": {
+    "checkpoint": "Checkpoints.json#youtube",
+    "estado": "aguarda_api_autorizada_na_V3"
+  },
+  "vault": "../Luciano Pires — Knowledge Vault/15 - Mapas de Conhecimento/Classificação semântica em escala — Lote 007.md",
+  "retomada": {
+    "diretorio": "Classificação em escala - Lote 007",
+    "manifesto": "Processamento e equivalências - Lote 007.json",
+    "ultimo_bloco": 23,
+    "proximo_registro_lote_007": null,
+    "nota": "Retomada local verificada com os 23 blocos existentes, sem nova coleta."
+  },
+  "proxima_operacao": "008 — Necessidades humanas e relações de aplicação"
+}

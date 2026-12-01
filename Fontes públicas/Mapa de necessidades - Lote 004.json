@@ -1,0 +1,91 @@
+{
+  "preserva_ids_anteriores": [
+    "nec-001",
+    "nec-002",
+    "nec-003",
+    "nec-004",
+    "nec-005",
+    "nec-006",
+    "nec-007",
+    "nec-008",
+    "nec-009",
+    "nec-010"
+  ],
+  "vinculos": [
+    {
+      "necessidade_id": "nec-001",
+      "tema_id": "tema-001",
+      "problema_objetivo": "Conduzir e desenvolver uma equipe",
+      "contexto": "Liderança no trabalho",
+      "conteudo_id": "palestra-lideranca-nutritiva",
+      "rotulo": null,
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/lideranca-nutritiva/",
+        "resumo": "Título e listagem oficial sustentam o termo como candidato."
+      },
+      "natureza": "sugestao_editorial",
+      "estado": "pendente",
+      "validacao_pedagogica": "nao_avaliada"
+    },
+    {
+      "necessidade_id": "nec-003",
+      "tema_id": "tema-007",
+      "problema_objetivo": "Avaliar alegações em contexto de pós-verdade",
+      "contexto": "Leitura de mídia",
+      "conteudo_id": "wp-cb-89864",
+      "rotulo": null,
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-939-pensamento-critico/",
+        "resumo": "Título explicita pensamento crítico. A associação com decisão é candidata pela tag."
+      },
+      "natureza": "sugestao_editorial",
+      "estado": "pendente",
+      "validacao_pedagogica": "nao_avaliada"
+    },
+    {
+      "necessidade_id": "nec-008",
+      "tema_id": "tema-016",
+      "problema_objetivo": "Comparar alternativas sob complexidade organizacional",
+      "contexto": "Empresa em crescimento",
+      "conteudo_id": "wp-cb-95460",
+      "rotulo": null,
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+        "resumo": "Título indica decisão e organização; descrição indica complexidade de crescimento empresarial."
+      },
+      "natureza": "sugestao_editorial",
+      "estado": "pendente",
+      "validacao_pedagogica": "nao_avaliada"
+    },
+    {
+      "necessidade_id": "nec-011",
+      "tema_id": "metodo-001",
+      "problema_objetivo": "Planejar quando os cenários futuros são incertos",
+      "contexto": "Planejamento profissional",
+      "conteudo_id": "wp-cb-88468",
+      "rotulo": "Quero montar um plano em meio à incerteza",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+        "resumo": "A descrição da palestra associa planejamento à incerteza."
+      },
+      "natureza": "sugestao_editorial",
+      "estado": "pendente",
+      "validacao_pedagogica": "nao_avaliada"
+    },
+    {
+      "necessidade_id": "nec-012",
+      "tema_id": "tema-005",
+      "problema_objetivo": "Formular críticas que ajudem a outra pessoa",
+      "contexto": "Feedback e convivência",
+      "conteudo_id": "wp-cb-59390",
+      "rotulo": "Quero dar críticas construtivas",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/",
+        "resumo": "Título e descrição indicam dicas de crítica, usando a expressão críticas nutritivas."
+      },
+      "natureza": "sugestao_editorial",
+      "estado": "pendente",
+      "validacao_pedagogica": "nao_avaliada"
+    }
+  ]
+}

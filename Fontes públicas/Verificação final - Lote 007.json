@@ -1,0 +1,17 @@
+{
+  "resultado": "aprovado_em_testes_estruturais",
+  "blocos_verificados": 23,
+  "unidades": 11192,
+  "manifestacoes": 14731,
+  "piloto_preservado": 263,
+  "reserva_preservada": 47,
+  "lidercast_433": "versoes_separadas_e_marcadas",
+  "referencias_audiovisuais_no_inventario_original": 5406,
+  "referencias_a_ids_de_video_na_matriz": 4864,
+  "referencias_a_outras_superficies_no_inventario_original": 542,
+  "referencias_documentais_locais": 8,
+  "nos": 8025,
+  "arestas": 10205,
+  "wikilinks_conferidos": 52,
+  "classificacao_semantica_humana": "pendente"
+}

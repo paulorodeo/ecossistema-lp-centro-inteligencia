@@ -1,0 +1,47 @@
+# Conteúdos candidatos · fake news
+
+<!-- LOTE 009: inicio gerado -->
+Classificações temáticas candidatas com curadoria pendente.
+[[09 - Temas e Subtemas/Vocabulário/termo-wp-2529|Voltar ao índice]]
+
+- [[03 - Episódios/Canal Café Brasil/2018/rss-cb-http---lucianopire-bfbbe8dd6be9edcb|Café Brasil 615 – Fake News? Procure o viés]]
+- [[03 - Episódios/Canal Café Brasil/2019/rss-cb-http---lucianopire-d9abf327722a2ede|Café Brasil 695 – Fake news, mentira e crime]]
+- [[05 - Artigos e Reflexões/2020/wp-cb-80410|Café Brasil 741 – A cascata de disponibilidade]]
+- [[03 - Episódios/Canal Café Brasil/2022/rss-cb-1cb85f36-8308-4b53-8155-ae5800dd23f2|Café Brasil 813 - No creo en brujas]]
+- [[03 - Episódios/Canal Café Brasil/2022/rss-cb-23ef35a3-ee3b-495e-83ea-af1600cd1059|Café Brasil 840 - O poder de contar historias]]
+- [[03 - Episódios/Canal Café Brasil/2022/rss-cb-78c50329-ccad-4fc6-bb5e-af380154e665|Café Brasil 845 - Merdades e Ventiras-live]]
+- [[05 - Artigos e Reflexões/2022/wp-cb-83387|Café Com Leite 1 – Chicken Little]]
+- [[05 - Artigos e Reflexões/2024/wp-cb-89696|Café Com Leite – Chicken Little – Revisitado]]
+- [[03 - Episódios/Cafezinho/2018/rss-cb-http---lucianopire-bc0ab511f4442a8f|Cafezinho 101 – A Janela de Overton]]
+- [[03 - Episódios/Cafezinho/2018/rss-cb-http---lucianopire-404bcc78f2dc9662|Cafezinho 106 – Sobre fake news]]
+- [[03 - Episódios/Cafezinho/2018/rss-cb-http---lucianopire-7342e717165fdda2|Cafezinho 113 – Merdades e Ventiras]]
+- [[03 - Episódios/Cafezinho/2018/rss-cb-http---lucianopire-b675de07748a82a4|Cafezinho 125 – O chute]]
+- [[03 - Episódios/Cafezinho/2019/rss-cb-http---lucianopire-bfb3fe9f41a3704b|Cafezinho 222 – Sobre princípios e pragmatismo]]
+- [[03 - Episódios/Cafezinho/2020/rss-cb-4537bf35-acd0-4bbc-af74-ac1900ecbc31|Cafezinho 308 – O Crachá do Bozó]]
+- [[03 - Episódios/Cafezinho/2020/rss-cb-1377a877-f168-483e-a367-ac2e010a9a8a|Cafezinho 314 – Punguistas intelectuais]]
+- [[03 - Episódios/Cafezinho/2020/rss-cb-10b44721-0fde-4387-844a-ac5100f27bdb|Cafezinho 324- A regra das 48 horas]]
+- [[03 - Episódios/Cafezinho/2020/rss-cb-a11ebc87-ab30-43c1-84b9-ac5a0127277d|Cafezinho 327 – A cascata da disponibilidade]]
+- [[03 - Episódios/Cafezinho/2022/rss-cb-c95a7d61-706b-4e1c-8d5b-ae230169c5c2|Cafezinho 457 – Eu não sabia]]
+- [[03 - Episódios/Cafezinho/2022/rss-cb-0eb13df7-e6cf-4407-922c-ae4e00d00716|Cafezinho 469 – O idoso]]
+- [[03 - Episódios/Cafezinho/2022/rss-cb-ebac13da-6bed-42df-b64e-ae6600b90794|Cafezinho 476 – Deixe de ser um obeso intelectual]]
+- [[03 - Episódios/Cafezinho/2022/rss-cb-1ce7dbb5-04b5-4971-9ec6-af0701062058|Cafezinho 522 – Merdades e Ventiras]]
+- [[03 - Episódios/Cafezinho/2022/rss-cb-7b0cb356-a0ba-45e1-ad6d-af1500f4541f|Cafezinho 526 - Os loucos nos extremos]]
+- [[03 - Episódios/Cafezinho/2022/rss-cb-b1a7191d-9321-41c2-a313-af2e0105fb07|Cafezinho 533 - Gente demais falando merda]]
+- [[03 - Episódios/Cafezinho/2023/rss-cb-dc8ce55b-ef55-454b-b41b-afe2010d2fee|Cafezinho 567 – O caso Escola Base]]
+- [[03 - Episódios/Cafezinho/2023/rss-cb-abab5fc5-bec2-4e55-9e27-aff100e0208e|Cafezinho 569 - Liberdade custa caro]]
+- [[03 - Episódios/Cafezinho/2024/rss-cb-68383cea-58f0-403b-80ac-b17a00fe63e8|Cafezinho 625 - Fake News que matam]]
+- [[03 - Episódios/Cafezinho/2025/rss-cb-b522b47a-0d1c-4ab8-8381-b26100ed076d|Cafézinho 658 ¦ Cachorro Azul Não Voa! Desenvolvendo um Pensamento Crítico em Tempos de Fake News]]
+- [[05 - Artigos e Reflexões/2025/wp-cb-91411|Cafezinho 658 – Cachorro azul não voa]]
+- [[03 - Episódios/Cafezinho/2025/rss-cb-7159061f-0f9a-4ba9-9f52-b2a000d3c005|Cafezinho 667 ¦ Como Sobreviver à Tempestade Informativa]]
+- [[03 - Episódios/Cafezinho/2018/rss-cb-http---lucianopire-c258078dcc146167|Cafezinho 72 – Fake News 1]]
+- [[05 - Artigos e Reflexões/2017/wp-cb-49941|Como não saber pela imprensa o que acontece na política]]
+- [[03 - Episódios/Canal Café Brasil/2021/rss-cb-6ca2fda4-d5c7-455f-9494-ad0d00ed6fdd|Convite para três encontros]]
+- [[05 - Artigos e Reflexões/2018/wp-cb-59782|Fact Check? Procure o viés.]]
+- [[05 - Artigos e Reflexões/2017/wp-cb-45979|Fake News]]
+- [[05 - Artigos e Reflexões/2023/wp-cb-85706|George Orwell e o Brasil]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-f58ed09e-d7e5-4172-8b31-ac5a013252de|LiderCast 205 - Lorenzo Ridolfi]]
+- [[03 - Episódios/LíderCast/2020/rss-cb-b0fc020a-d47b-4003-b53a-ac5a01331ea8|LiderCast 206 – Alessandro Loiola]]
+- [[05 - Artigos e Reflexões/2018/wp-cb-62511|Os 7 erros da Folha de São Paulo sobre o “escândalo do Fake News”.]]
+<!-- LOTE 009: fim gerado -->
+
+## Anotações pessoais

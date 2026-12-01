@@ -1,0 +1,58 @@
+---
+# LOTE 009: inicio propriedades
+id: "rss-cb-http://lucianopires.podbean.com/mf/feed/n5545p/Cafezinho_183_-_Ostracismo_social.mp3"
+titulo_original: "Cafezinho 183 – Ostracismo social"
+titulo_exibicao: "Cafezinho 183 – Ostracismo social"
+aliases: ["Cafezinho 183 – Ostracismo social"]
+natureza_editorial: "episodio_podcast"
+programas_ids: ["programa-rss-cb", "programa-rss-cz"]
+serie_ou_colecao: null
+publicado_em: "2019-06-07"
+autor: null
+url_original: "https://omny.fm/shows/cafe-brasil/cafezinho-183-ostracismo-social"
+manifestacoes_ids: ["rss-cb-http://lucianopires.podbean.com/mf/feed/n5545p/Cafezinho_183_-_Ostracismo_social.mp3", "rss-cz-http://lucianopires.podbean.com/mf/feed/n5545p/Cafezinho_183_-_Ostracismo_social.mp3", "wp-cb-71723"]
+areas_candidatas_ids: ["area-aprendizagem", "area-publica"]
+macrocategorias_candidatas_ids: ["macro-005", "macro-politica"]
+tema_principal_candidato_id: null
+temas_secundarios_candidatos_ids: ["tema-008", "tema-010", "termo-wp-654"]
+evidencia_niveis: ["E0", "E1", "E2", "E3"]
+estado_classificacao: "candidata"
+curadoria: "pendente"
+acesso: "fonte_no_recorte"
+reutilizacao: "nao_confirmada"
+proveniencia: "Fontes públicas/RSS programas - Lote 002.json"
+data_coleta: "2026-11-30"
+versao_ficha: "V2-L009"
+# LOTE 009: fim propriedades
+---
+<!-- LOTE 009: ficha -->
+
+# Cafezinho 183 – Ostracismo social
+
+<!-- LOTE 009: inicio gerado -->
+## Ficha do inventário
+
+`rss-cb-http://lucianopires.podbean.com/mf/feed/n5545p/Cafezinho_183_-_Ostracismo_social.mp3` · episodio podcast · [Abrir fonte original](<https://omny.fm/shows/cafe-brasil/cafezinho-183-ostracismo-social>)
+
+- **Publicação:** 2019-06-07
+- **Autor documentado:** Não informado no inventário
+- **Classificação:** candidata · curadoria pendente
+- **Evidência:** E0, E1, E2, E3
+- **Acesso:** fonte no recorte · reutilização nao confirmada
+- **Proveniência:** `Fontes públicas/RSS programas - Lote 002.json` · coleta 2026-11-30
+- **Programas:** [[02 - Programas/Canal Café Brasil|Canal Café Brasil]], [[02 - Programas/Cafezinho|Cafezinho]]
+- **Áreas candidatas:** [[09 - Temas e Subtemas/Vocabulário/area-aprendizagem|Aprendizagem, pensamento e conduta]], [[09 - Temas e Subtemas/Vocabulário/area-publica|Vida pública e cidadania]]
+- **Macrocategorias candidatas:** [[09 - Temas e Subtemas/Vocabulário/macro-005|Educação e Desenvolvimento]], [[09 - Temas e Subtemas/Vocabulário/macro-politica|Política e Cidadania]]
+- **Temas e termos candidatos:** [[09 - Temas e Subtemas/Vocabulário/tema-008|Política]], [[09 - Temas e Subtemas/Vocabulário/tema-010|Educação]], [[09 - Temas e Subtemas/Vocabulário/termo-wp-654|cidadania]]
+- **Pendências:** centralidade sem distincao
+
+### Manifestações de origem
+
+- [Cafezinho 183 – Ostracismo social](<https://omny.fm/shows/cafe-brasil/cafezinho-183-ostracismo-social>) · `rss-cb-http://lucianopires.podbean.com/mf/feed/n5545p/Cafezinho_183_-_Ostracismo_social.mp3` · GUID `http://lucianopires.podbean.com/mf/feed/n5545p/Cafezinho_183_-_Ostracismo_social.mp3` · Fri, 07 Jun 2019 00:01:00 +0000
+- [Cafezinho 183 – Ostracismo social](<https://omny.fm/shows/cafe-brasil/cafezinho-183-ostracismo-social>) · `rss-cz-http://lucianopires.podbean.com/mf/feed/n5545p/Cafezinho_183_-_Ostracismo_social.mp3` · GUID `http://lucianopires.podbean.com/mf/feed/n5545p/Cafezinho_183_-_Ostracismo_social.mp3` · Fri, 07 Jun 2019 00:01:00 +0000
+- [Cafezinho 183 – Ostracismo social](<https://portal.lucianopires.com.br/cafezinho-183-ostracismo-social/>) · `wp-cb-71723` · 2019-06-07T00:01:56
+  - Categorias: [[09 - Temas e Subtemas/Categorias e assuntos originais - 001#categories-36-89d131bc86784787|Cafezinho]]
+  - Tags: cidadania (`654`), educação (`42`), ministério da educação (`3894`), ostracismo social (`761`), política (`40`)
+<!-- LOTE 009: fim gerado -->
+
+## Anotações pessoais

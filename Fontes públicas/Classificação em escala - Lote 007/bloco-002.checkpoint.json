@@ -1,0 +1,17 @@
+{
+  "bloco": 2,
+  "primeiro": "rss-cb-504e6592-9f0d-443e-80b1-b3d800d050fe",
+  "ultimo": "rss-cb-b0b058b6-fe03-446d-a412-b1c001199f03",
+  "proximo": "rss-cb-b0fc020a-d47b-4003-b53a-ac5a01331ea8",
+  "processados": 500,
+  "classificados_semanticamente_verificados": 0,
+  "temas_candidatos": 353,
+  "catalogados_por_natureza": 0,
+  "tema_principal_candidato": 27,
+  "sem_evidencia_suficiente": 147,
+  "ambiguidades": 231,
+  "erros": 0,
+  "propostas_de_termos": 1,
+  "fingerprint": "4fa0a61fcdbd9863bd6291f138ea39f7fab0a9724a16041f48045eae17356267",
+  "sha256_jsonl": "becb181f1f261e3a98e18b136dbeee036b1110a5729d440ec722920479857fa1"
+}

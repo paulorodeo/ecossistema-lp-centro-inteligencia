@@ -1,0 +1,17 @@
+{
+  "bloco": 1,
+  "primeiro": "cbp-000001",
+  "ultimo": "rss-cb-501f4d39-a3a4-4728-88be-b085012e1b5c",
+  "proximo": "rss-cb-504e6592-9f0d-443e-80b1-b3d800d050fe",
+  "processados": 500,
+  "classificados_semanticamente_verificados": 0,
+  "temas_candidatos": 282,
+  "catalogados_por_natureza": 90,
+  "tema_principal_candidato": 26,
+  "sem_evidencia_suficiente": 128,
+  "ambiguidades": 212,
+  "erros": 0,
+  "propostas_de_termos": 5,
+  "fingerprint": "4fa0a61fcdbd9863bd6291f138ea39f7fab0a9724a16041f48045eae17356267",
+  "sha256_jsonl": "c13dc657a2b16f52b51875899f3815b2a00da2e7097b4a2166c6229f8e53de00"
+}

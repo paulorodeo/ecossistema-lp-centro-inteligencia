@@ -1,0 +1,169 @@
+{
+  "coleta": "2026-12-01",
+  "wordpress": {
+    "total_api": 6430,
+    "total_paginas": 65,
+    "erros": {},
+    "ids_auditados": 6430,
+    "estado": "completo_no_recorte"
+  },
+  "erros_rss": {},
+  "por_fonte_programa_ou_tipo": [
+    {
+      "fonte": "rss",
+      "programa_ou_tipo": "cb",
+      "registros": 2440,
+      "descricao_publica": 2440,
+      "sem_descricao_publica": 0,
+      "link_transcricao_anunciado": 0,
+      "link_capitulos_anunciado": 0,
+      "roteiro_nao_verificado": 2440
+    },
+    {
+      "fonte": "rss",
+      "programa_ou_tipo": "cl",
+      "registros": 164,
+      "descricao_publica": 164,
+      "sem_descricao_publica": 0,
+      "link_transcricao_anunciado": 0,
+      "link_capitulos_anunciado": 0,
+      "roteiro_nao_verificado": 164
+    },
+    {
+      "fonte": "rss",
+      "programa_ou_tipo": "cm",
+      "registros": 63,
+      "descricao_publica": 63,
+      "sem_descricao_publica": 0,
+      "link_transcricao_anunciado": 0,
+      "link_capitulos_anunciado": 0,
+      "roteiro_nao_verificado": 63
+    },
+    {
+      "fonte": "rss",
+      "programa_ou_tipo": "cz",
+      "registros": 755,
+      "descricao_publica": 755,
+      "sem_descricao_publica": 0,
+      "link_transcricao_anunciado": 0,
+      "link_capitulos_anunciado": 0,
+      "roteiro_nao_verificado": 755
+    },
+    {
+      "fonte": "rss",
+      "programa_ou_tipo": "lc",
+      "registros": 465,
+      "descricao_publica": 465,
+      "sem_descricao_publica": 0,
+      "link_transcricao_anunciado": 0,
+      "link_capitulos_anunciado": 0,
+      "roteiro_nao_verificado": 465
+    },
+    {
+      "fonte": "wordpress",
+      "programa_ou_tipo": "Artigos",
+      "registros": 752,
+      "descricao_publica": 746,
+      "sem_descricao_publica": 6,
+      "corpo_protegido": 0,
+      "integral_nao_verificado": 752
+    },
+    {
+      "fonte": "wordpress",
+      "programa_ou_tipo": "Cafezinho",
+      "registros": 752,
+      "descricao_publica": 752,
+      "sem_descricao_publica": 0,
+      "corpo_protegido": 0,
+      "integral_nao_verificado": 752
+    },
+    {
+      "fonte": "wordpress",
+      "programa_ou_tipo": "Café Brasil",
+      "registros": 1095,
+      "descricao_publica": 1095,
+      "sem_descricao_publica": 0,
+      "corpo_protegido": 0,
+      "integral_nao_verificado": 1095
+    },
+    {
+      "fonte": "wordpress",
+      "programa_ou_tipo": "Café com Leite",
+      "registros": 247,
+      "descricao_publica": 247,
+      "sem_descricao_publica": 0,
+      "corpo_protegido": 0,
+      "integral_nao_verificado": 247
+    },
+    {
+      "fonte": "wordpress",
+      "programa_ou_tipo": "Iscas Intelectuais",
+      "registros": 1081,
+      "descricao_publica": 1081,
+      "sem_descricao_publica": 0,
+      "corpo_protegido": 0,
+      "integral_nao_verificado": 1081
+    },
+    {
+      "fonte": "wordpress",
+      "programa_ou_tipo": "LíderCast",
+      "registros": 463,
+      "descricao_publica": 463,
+      "sem_descricao_publica": 0,
+      "corpo_protegido": 0,
+      "integral_nao_verificado": 463
+    },
+    {
+      "fonte": "wordpress",
+      "programa_ou_tipo": "Outros posts",
+      "registros": 2047,
+      "descricao_publica": 2046,
+      "sem_descricao_publica": 1,
+      "corpo_protegido": 0,
+      "integral_nao_verificado": 2047
+    },
+    {
+      "fonte": "wordpress",
+      "programa_ou_tipo": "Palestras",
+      "registros": 6,
+      "descricao_publica": 6,
+      "sem_descricao_publica": 0,
+      "corpo_protegido": 0,
+      "integral_nao_verificado": 6
+    }
+  ],
+  "classes": [
+    {
+      "classe": "texto_integral_artigo",
+      "estado": "nao_comprovado_por_metadados"
+    },
+    {
+      "classe": "roteiro_ou_transcricao",
+      "estado": "nao_comprovado_por_html_amplo"
+    },
+    {
+      "classe": "descricao_sinopse_promocional",
+      "estado": "disponivel_quando_excerpt_ou_description_presentes",
+      "nota": "Tipo editorial específico exige revisão do item."
+    },
+    {
+      "classe": "capitulos_e_material_complementar",
+      "estado": "registrar_anuncio_estruturado_em_rss_quando_presente; PDF e HTML ainda em revisão"
+    },
+    {
+      "classe": "conteudo_restrito",
+      "estado": "flag protected observada quando presente; Premium continua condicionado a sessão"
+    }
+  ],
+  "evidencias_por_nivel": {
+    "E0": "ID e URL",
+    "E1": "Título",
+    "E2": "Metadados editoriais",
+    "E3": "Descrição ou sinopse",
+    "E4": "Passagem textual localizada",
+    "E5": "Texto integral efetivamente analisado",
+    "E6": "Transcrição efetivamente analisada",
+    "E7": "Curadoria humana"
+  },
+  "limite": "REST consultada com content.protected e excerpt.rendered. O campo content.rendered consta do coletor legado, mas não foi solicitado novamente. Nenhum texto integral, áudio ou transcrição foi analisado."
+}

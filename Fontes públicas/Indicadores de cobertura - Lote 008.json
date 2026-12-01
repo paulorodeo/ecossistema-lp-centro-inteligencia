@@ -1,0 +1,47 @@
+{
+  "baseline_unidades": 11192,
+  "baseline_manifestacoes": 14731,
+  "pool_tematico_consultado": 2792,
+  "pool_tema_principal_consultado": 320,
+  "unidades_sem_evidencia_preservadas": 8303,
+  "necessidades_preservadas": 13,
+  "necessidades_novas_candidatas": 4,
+  "pares_tema": 28,
+  "pares_triagem": 86,
+  "vinculos_candidatos": 31,
+  "vinculos_validados_humanamente": 0,
+  "vinculos_historicos_com_adendo": 6,
+  "unidades_vinculadas": 31,
+  "fila": 55,
+  "por_motivo_de_revisao": {
+    "restrito_e_limitado_a_vitrine": 2,
+    "aguarda_leitura_contextual": 49,
+    "divergencia_editorial": 4
+  },
+  "por_formato": {
+    "palestra": 5,
+    "publicacao_wordpress": 15,
+    "episodio_podcast": 11
+  },
+  "por_nivel": {
+    "E2": 3,
+    "E4": 4,
+    "E1": 21,
+    "E3": 3
+  },
+  "por_tipo": {
+    "aplicacao_candidata": 6,
+    "introduz_conceito": 3,
+    "explica_conceito": 1,
+    "contextualiza_problema": 6,
+    "aborda_necessidade": 7,
+    "propoe_reflexao": 7,
+    "apresenta_metodologia": 1
+  },
+  "por_acesso": {
+    "publico_no_recorte_inventariado": 31
+  },
+  "nos": 8114,
+  "arestas": 10336,
+  "proxima_operacao": "009 — Consolidação e entrega do Obsidian"
+}

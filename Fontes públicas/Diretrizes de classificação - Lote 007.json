@@ -1,0 +1,241 @@
+{
+  "versao": "007.1",
+  "taxonomia": "V1.1 — 131 IDs operacionais do Lote 006",
+  "assuntos_para_area": {
+    "5860": "area-tecnologia",
+    "5861": "area-comunicacao",
+    "5862": "area-organizacoes",
+    "5863": "area-aprendizagem",
+    "5864": "area-publica",
+    "5865": "area-aprendizagem",
+    "5866": "area-organizacoes"
+  },
+  "palestra_contexto": {
+    "Liderança e Inovação": [
+      "macro-001",
+      "macro-007"
+    ],
+    "Produtividade": [
+      "macro-001"
+    ],
+    "Comunicação, marketing e vendas": [
+      "macro-midias",
+      "macro-006"
+    ],
+    "Valores e Atitudes": [
+      "macro-003",
+      "macro-comportamento"
+    ]
+  },
+  "interpretacoes": [
+    {
+      "id": "cbp-000017",
+      "termo": "tema-009",
+      "associados": [],
+      "nivel": "E1",
+      "justificativa": "MEI identifica uma estrutura de trabalho empreendedor. Decisão não está comprovada pelo título.",
+      "principal": false,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "cbp-000018",
+      "termo": "tema-011",
+      "associados": [
+        "termo-wp-1275"
+      ],
+      "nivel": "E1",
+      "justificativa": "A relação entre gestão e inovação é explícita no título. O conteúdo interno da jornada não foi consultado.",
+      "principal": false,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "cbp-000021",
+      "termo": "termo-wp-1897",
+      "associados": [
+        "termo-wp-1275"
+      ],
+      "nivel": "E1",
+      "justificativa": "O título trata gestão como forma de lidar com mudanças; falta evidência do escopo.",
+      "principal": false,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "cbp-000012",
+      "termo": "tema-011",
+      "associados": [],
+      "nivel": "E1",
+      "justificativa": "A fórmula da inovação aparece como tópico do encontro. A equivalência com a palestra requer evidência.",
+      "principal": false,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "cbp-000033",
+      "termo": "tema-008",
+      "associados": [],
+      "nivel": "E1",
+      "justificativa": "Desobediência civil é um tema político e cívico; o título indica o objeto do resumo, sem evidência de abordagem.",
+      "principal": false,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "cbp-000016",
+      "termo": "tema-005",
+      "associados": [],
+      "nivel": "E1",
+      "justificativa": "Escrita e publicação são práticas de comunicação. O rótulo amplo não resolve os objetivos da formação.",
+      "principal": false,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "palestra-assedio-moral-no-trabalho",
+      "termo": "termo-wp-737",
+      "associados": [
+        "tema-004"
+      ],
+      "nivel": "E2",
+      "justificativa": "A listagem situa o assédio no âmbito laboral e sob valores e atitudes; a ética segue como enquadramento candidato.",
+      "principal": true,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "palestra-a-formula-da-inovacao",
+      "termo": "tema-005",
+      "associados": [],
+      "nivel": "E2",
+      "justificativa": "O título do cartão é Comunicação em Tempos de Cólera e a categoria é Comunicação, marketing e vendas. O slug é divergente.",
+      "principal": true,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "palestra-lideranca-servico-publico",
+      "termo": "tema-001",
+      "associados": [],
+      "nivel": "E2",
+      "justificativa": "O cartão situa a liderança no setor público. A palavra transformação não basta para inferir tecnologia.",
+      "principal": true,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "palestra-merdades-e-ventiras",
+      "termo": "tema-014",
+      "associados": [
+        "tema-005"
+      ],
+      "nivel": "E2",
+      "justificativa": "O título da listagem trata de mídia e está na categoria de comunicação. O slug não caracteriza a palestra.",
+      "principal": true,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "palestra-temponomia-como-entender-e-usar-melhor-o-seu-tempo",
+      "termo": "tema-019",
+      "associados": [],
+      "nivel": "E2",
+      "justificativa": "O cartão une uso do tempo e categoria de produtividade. O termo Echronomia é proposta de revisão, não autoria comprovada.",
+      "principal": true,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "palestra-mallory-everest-sonho-e-tragedia",
+      "termo": "tema-017",
+      "associados": [],
+      "nivel": "E2",
+      "justificativa": "A expressão era da IA situa o título no contexto tecnológico; fator humano sugere um eixo transversal, com centralidade ainda aberta.",
+      "principal": false,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "yt-QdU-4H8GaWQ",
+      "termo": "tema-011",
+      "associados": [],
+      "nivel": "E3",
+      "justificativa": "A descrição pública indexada apresenta inovação como objeto da reflexão sobre um banco. A afiliação do vídeo ao canal continua pendente.",
+      "principal": false,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "yt-leyeWUZRV0E",
+      "termo": "tema-001",
+      "associados": [],
+      "nivel": "E3",
+      "justificativa": "A descrição indica divulgação de Diário de um líder; liderança é tema da obra referida, sem demonstração de centralidade neste vídeo.",
+      "principal": false,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "yt-dIaHG7HWYVM",
+      "termo": "tema-010",
+      "associados": [],
+      "nivel": "E1",
+      "justificativa": "O título aproxima educação e solução; o escopo da entrevista permanece por verificar.",
+      "principal": false,
+      "metodo": "interpretacao_contextual_do_agente"
+    },
+    {
+      "id": "obra-brasileiros-pocoto",
+      "termo": "termo-wp-869",
+      "associados": [],
+      "nivel": "E3",
+      "justificativa": "A sinopse livreira descreve reflexões sobre atitudes e mediocridade no Brasil. O país é contexto e não tema por si só.",
+      "principal": true,
+      "metodo": "interpretacao_contextual_do_agente",
+      "fonte": "https://www.travessa.com.br/brasileiros-pocoto-reflexoes-sobre-a-mediocridade-que-assola-o-brasil/artigo/adc5b317-4e9d-41b3-9cd3-4c9f5345782b"
+    }
+  ],
+  "propostas": [
+    {
+      "id": "prop-007-desobediencia-civil",
+      "preferencial": "Desobediência civil",
+      "tipo": "tema",
+      "registro_id": "cbp-000033",
+      "nivel": "E1",
+      "justificativa": "Subtema de cidadania com expressão explícita no cartão; conferir a obra de referência.",
+      "estado": "proposta_sem_admissao"
+    },
+    {
+      "id": "prop-007-assedio-no-trabalho",
+      "preferencial": "Assédio no trabalho",
+      "tipo": "tema",
+      "registro_id": "palestra-assedio-moral-no-trabalho",
+      "nivel": "E2",
+      "justificativa": "Distinguir de ética genérica e de simples menção a trabalho.",
+      "estado": "proposta_sem_admissao"
+    },
+    {
+      "id": "prop-007-echronomia",
+      "preferencial": "Echronomia",
+      "tipo": "expressao_ou_metodologia_candidata",
+      "registro_id": "palestra-temponomia-como-entender-e-usar-melhor-o-seu-tempo",
+      "nivel": "E2",
+      "justificativa": "Termo editorial no cartão da palestra; definição e atribuição ainda precisam de fonte.",
+      "estado": "proposta_sem_admissao"
+    },
+    {
+      "id": "prop-007-financiamento-do-agronegocio",
+      "preferencial": "Financiamento do agronegócio",
+      "tipo": "subtema",
+      "registro_id": "wp-cb-95354",
+      "nivel": "E3",
+      "justificativa": "A descrição documenta especialista em direito do agronegócio e o título especifica financiamento. Distinguir de finanças em geral.",
+      "estado": "proposta_sem_admissao"
+    },
+    {
+      "id": "prop-007-meritocracia",
+      "preferencial": "Meritocracia",
+      "tipo": "conceito",
+      "registro_id": "palestra-quanto-voce-vale",
+      "nivel": "E2",
+      "justificativa": "Tema declarado no subtítulo. Conferir emprego e definição antes de promover ao vocabulário.",
+      "estado": "proposta_sem_admissao"
+    },
+    {
+      "id": "prop-007-gestao-da-mudanca",
+      "preferencial": "Gestão da mudança",
+      "tipo": "subtema",
+      "registro_id": "cbp-000021",
+      "nivel": "E1",
+      "justificativa": "O título identifica a combinação dos temas existentes, ainda por verificar como subtema editorial.",
+      "estado": "proposta_sem_admissao"
+    }
+  ]
+}

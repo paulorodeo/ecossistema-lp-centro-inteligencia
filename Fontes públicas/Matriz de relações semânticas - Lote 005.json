@@ -1,0 +1,5365 @@
+{
+  "tipos": {
+    "broader": 118,
+    "narrower": 118,
+    "related": 22,
+    "aborda_candidato": 209,
+    "aplicacao_candidata": 6,
+    "entrevista": 2,
+    "menciona": 9,
+    "documenta_uso_ou_atribuicao": 11,
+    "possui_edicao": 8,
+    "possui_oferta": 20
+  },
+  "relacoes": [
+    {
+      "origem_id": "macro-001",
+      "destino_id": "area-organizacoes",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "area-organizacoes",
+      "destino_id": "macro-001",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-006",
+      "destino_id": "area-organizacoes",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "area-organizacoes",
+      "destino_id": "macro-006",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "area-publica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "area-publica",
+      "destino_id": "macro-politica",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-003",
+      "destino_id": "area-aprendizagem",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "area-aprendizagem",
+      "destino_id": "macro-003",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-005",
+      "destino_id": "area-aprendizagem",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "area-aprendizagem",
+      "destino_id": "macro-005",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-007",
+      "destino_id": "area-tecnologia",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "area-tecnologia",
+      "destino_id": "macro-007",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "area-aprendizagem",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "area-aprendizagem",
+      "destino_id": "macro-comportamento",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-cultura",
+      "destino_id": "area-comunicacao",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "area-comunicacao",
+      "destino_id": "macro-cultura",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-midias",
+      "destino_id": "area-comunicacao",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "area-comunicacao",
+      "destino_id": "macro-midias",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-economia",
+      "destino_id": "area-publica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "area-publica",
+      "destino_id": "macro-economia",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-001",
+      "destino_id": "macro-001",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-001",
+      "destino_id": "tema-001",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-002",
+      "destino_id": "macro-001",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-001",
+      "destino_id": "tema-002",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-003",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "tema-003",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-004",
+      "destino_id": "macro-003",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-003",
+      "destino_id": "tema-004",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-005",
+      "destino_id": "macro-midias",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-midias",
+      "destino_id": "tema-005",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-006",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "tema-006",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-007",
+      "destino_id": "macro-003",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-003",
+      "destino_id": "tema-007",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "subtema-001",
+      "destino_id": "tema-006",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-006",
+      "destino_id": "subtema-001",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-008",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "tema-008",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-009",
+      "destino_id": "macro-006",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-006",
+      "destino_id": "tema-009",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-010",
+      "destino_id": "macro-005",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-005",
+      "destino_id": "tema-010",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-011",
+      "destino_id": "macro-007",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-007",
+      "destino_id": "tema-011",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-012",
+      "destino_id": "macro-003",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-003",
+      "destino_id": "tema-012",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-013",
+      "destino_id": "tema-005",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-005",
+      "destino_id": "tema-013",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-014",
+      "destino_id": "macro-midias",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-midias",
+      "destino_id": "tema-014",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-015",
+      "destino_id": "macro-006",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-006",
+      "destino_id": "tema-015",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-016",
+      "destino_id": "macro-001",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-001",
+      "destino_id": "tema-016",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-016",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "tema-016",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-017",
+      "destino_id": "macro-007",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-007",
+      "destino_id": "tema-017",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-018",
+      "destino_id": "macro-cultura",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-cultura",
+      "destino_id": "tema-018",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-019",
+      "destino_id": "macro-001",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-001",
+      "destino_id": "tema-019",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-020",
+      "destino_id": "tema-010",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-010",
+      "destino_id": "tema-020",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "conceito-001",
+      "destino_id": "tema-001",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-001",
+      "destino_id": "conceito-001",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "conceito-002",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "conceito-002",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "metodo-001",
+      "destino_id": "tema-002",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-002",
+      "destino_id": "metodo-001",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1275",
+      "destino_id": "macro-001",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-001",
+      "destino_id": "termo-wp-1275",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-737",
+      "destino_id": "macro-001",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-001",
+      "destino_id": "termo-wp-737",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-856",
+      "destino_id": "macro-001",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-001",
+      "destino_id": "termo-wp-856",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1209",
+      "destino_id": "macro-001",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-001",
+      "destino_id": "termo-wp-1209",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1897",
+      "destino_id": "macro-001",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-001",
+      "destino_id": "termo-wp-1897",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-301",
+      "destino_id": "macro-001",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-001",
+      "destino_id": "termo-wp-301",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-402",
+      "destino_id": "macro-001",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-001",
+      "destino_id": "termo-wp-402",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-308",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-308",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-974",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-974",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-152",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-152",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-2079",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-2079",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-805",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-805",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-437",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-437",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-25",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-25",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-2177",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-2177",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-16",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-16",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-2075",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-2075",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1581",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-1581",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-947",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-947",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-2794",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-2794",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-852",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-852",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-722",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-722",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-671",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-671",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1253",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-1253",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-498",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-498",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-637",
+      "destino_id": "macro-comportamento",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-comportamento",
+      "destino_id": "termo-wp-637",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-259",
+      "destino_id": "macro-003",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-003",
+      "destino_id": "termo-wp-259",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-185",
+      "destino_id": "macro-003",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-003",
+      "destino_id": "termo-wp-185",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1576",
+      "destino_id": "macro-003",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-003",
+      "destino_id": "termo-wp-1576",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-720",
+      "destino_id": "macro-003",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-003",
+      "destino_id": "termo-wp-720",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-2432",
+      "destino_id": "macro-003",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-003",
+      "destino_id": "termo-wp-2432",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-651",
+      "destino_id": "macro-003",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-003",
+      "destino_id": "termo-wp-651",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-132",
+      "destino_id": "macro-003",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-003",
+      "destino_id": "termo-wp-132",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-776",
+      "destino_id": "macro-003",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-003",
+      "destino_id": "termo-wp-776",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-655",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-655",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-650",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-650",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-227",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-227",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-118",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-118",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-178",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-178",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-654",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-654",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-816",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-816",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-13",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-13",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-101",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-101",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-657",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-657",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-667",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-667",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-531",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-531",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-4457",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-4457",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-869",
+      "destino_id": "macro-politica",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-politica",
+      "destino_id": "termo-wp-869",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-3975",
+      "destino_id": "macro-005",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-005",
+      "destino_id": "termo-wp-3975",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-2158",
+      "destino_id": "macro-005",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-005",
+      "destino_id": "termo-wp-2158",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1075",
+      "destino_id": "macro-005",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-005",
+      "destino_id": "termo-wp-1075",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-3171",
+      "destino_id": "macro-005",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-005",
+      "destino_id": "termo-wp-3171",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-2842",
+      "destino_id": "macro-005",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-005",
+      "destino_id": "termo-wp-2842",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-4",
+      "destino_id": "macro-cultura",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-cultura",
+      "destino_id": "termo-wp-4",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-817",
+      "destino_id": "macro-cultura",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-cultura",
+      "destino_id": "termo-wp-817",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1696",
+      "destino_id": "macro-cultura",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-cultura",
+      "destino_id": "termo-wp-1696",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-863",
+      "destino_id": "macro-cultura",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-cultura",
+      "destino_id": "termo-wp-863",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-632",
+      "destino_id": "macro-cultura",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-cultura",
+      "destino_id": "termo-wp-632",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-786",
+      "destino_id": "macro-cultura",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-cultura",
+      "destino_id": "termo-wp-786",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-222",
+      "destino_id": "macro-midias",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-midias",
+      "destino_id": "termo-wp-222",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-773",
+      "destino_id": "macro-midias",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-midias",
+      "destino_id": "termo-wp-773",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1178",
+      "destino_id": "macro-midias",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-midias",
+      "destino_id": "termo-wp-1178",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-2529",
+      "destino_id": "macro-midias",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-midias",
+      "destino_id": "termo-wp-2529",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-221",
+      "destino_id": "macro-midias",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-midias",
+      "destino_id": "termo-wp-221",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1617",
+      "destino_id": "macro-midias",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-midias",
+      "destino_id": "termo-wp-1617",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-4879",
+      "destino_id": "macro-midias",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-midias",
+      "destino_id": "termo-wp-4879",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-3391",
+      "destino_id": "macro-midias",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-midias",
+      "destino_id": "termo-wp-3391",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-179",
+      "destino_id": "macro-economia",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-economia",
+      "destino_id": "termo-wp-179",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1294",
+      "destino_id": "macro-economia",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-economia",
+      "destino_id": "termo-wp-1294",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1116",
+      "destino_id": "macro-economia",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-economia",
+      "destino_id": "termo-wp-1116",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1744",
+      "destino_id": "macro-economia",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-economia",
+      "destino_id": "termo-wp-1744",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1777",
+      "destino_id": "macro-economia",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-economia",
+      "destino_id": "termo-wp-1777",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-880",
+      "destino_id": "macro-economia",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-economia",
+      "destino_id": "termo-wp-880",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-546",
+      "destino_id": "macro-economia",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-economia",
+      "destino_id": "termo-wp-546",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-879",
+      "destino_id": "macro-economia",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-economia",
+      "destino_id": "termo-wp-879",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1278",
+      "destino_id": "macro-economia",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-economia",
+      "destino_id": "termo-wp-1278",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-547",
+      "destino_id": "macro-economia",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-economia",
+      "destino_id": "termo-wp-547",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1708",
+      "destino_id": "macro-economia",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-economia",
+      "destino_id": "termo-wp-1708",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-846",
+      "destino_id": "macro-006",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-006",
+      "destino_id": "termo-wp-846",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1307",
+      "destino_id": "macro-006",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-006",
+      "destino_id": "termo-wp-1307",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-692",
+      "destino_id": "macro-007",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-007",
+      "destino_id": "termo-wp-692",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-1427",
+      "destino_id": "macro-007",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-007",
+      "destino_id": "termo-wp-1427",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "termo-wp-2127",
+      "destino_id": "macro-007",
+      "tipo": "broader",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "macro-007",
+      "destino_id": "termo-wp-2127",
+      "tipo": "narrower",
+      "estado": "candidato",
+      "evidencia": "hierarquia V1.1"
+    },
+    {
+      "origem_id": "tema-009",
+      "destino_id": "tema-001",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        38,
+        50,
+        152,
+        0.622956
+      ]
+    },
+    {
+      "origem_id": "tema-001",
+      "destino_id": "tema-009",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        38,
+        50,
+        152,
+        0.622956
+      ]
+    },
+    {
+      "origem_id": "tema-008",
+      "destino_id": "lugar-001",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        40,
+        245,
+        83,
+        0.310533
+      ]
+    },
+    {
+      "origem_id": "lugar-001",
+      "destino_id": "tema-008",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        40,
+        245,
+        83,
+        0.310533
+      ]
+    },
+    {
+      "origem_id": "tema-008",
+      "destino_id": "termo-ambiguo-001",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        40,
+        317,
+        81,
+        0.450445
+      ]
+    },
+    {
+      "origem_id": "termo-ambiguo-001",
+      "destino_id": "tema-008",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        40,
+        317,
+        81,
+        0.450445
+      ]
+    },
+    {
+      "origem_id": "tema-004",
+      "destino_id": "tema-012",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        182,
+        184,
+        54,
+        0.789352
+      ]
+    },
+    {
+      "origem_id": "tema-012",
+      "destino_id": "tema-004",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        182,
+        184,
+        54,
+        0.789352
+      ]
+    },
+    {
+      "origem_id": "tema-014",
+      "destino_id": "tema-013",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        93,
+        1023,
+        39,
+        0.62418
+      ]
+    },
+    {
+      "origem_id": "tema-013",
+      "destino_id": "tema-014",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        93,
+        1023,
+        39,
+        0.62418
+      ]
+    },
+    {
+      "origem_id": "tema-007",
+      "destino_id": "tema-016",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        706,
+        3145,
+        1,
+        0.113228
+      ]
+    },
+    {
+      "origem_id": "tema-016",
+      "destino_id": "tema-007",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        706,
+        3145,
+        1,
+        0.113228
+      ]
+    },
+    {
+      "origem_id": "tema-005",
+      "destino_id": "tema-020",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        90,
+        3799,
+        22,
+        0.379198
+      ]
+    },
+    {
+      "origem_id": "tema-020",
+      "destino_id": "tema-005",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": [
+        90,
+        3799,
+        22,
+        0.379198
+      ]
+    },
+    {
+      "origem_id": "tema-018",
+      "destino_id": "tema-005",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": "Comunicação e música podem ser analisadas como práticas relacionadas quando há evidência do papel comunicacional."
+    },
+    {
+      "origem_id": "tema-005",
+      "destino_id": "tema-018",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": "Comunicação e música podem ser analisadas como práticas relacionadas quando há evidência do papel comunicacional."
+    },
+    {
+      "origem_id": "tema-003",
+      "destino_id": "metodo-001",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": "O método aplica noções de antifragilidade ao planejamento; relação conceitual, não identidade."
+    },
+    {
+      "origem_id": "metodo-001",
+      "destino_id": "tema-003",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": "O método aplica noções de antifragilidade ao planejamento; relação conceitual, não identidade."
+    },
+    {
+      "origem_id": "tema-006",
+      "destino_id": "tema-014",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": "A atenção pode aparecer em discussões sobre mídias; a vinculação de cada conteúdo depende de evidência."
+    },
+    {
+      "origem_id": "tema-014",
+      "destino_id": "tema-006",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": "A atenção pode aparecer em discussões sobre mídias; a vinculação de cada conteúdo depende de evidência."
+    },
+    {
+      "origem_id": "conceito-002",
+      "destino_id": "conceito-001",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": "Construções de nomes semelhantes e aplicação interpessoal; evolução e equivalência documental pendentes."
+    },
+    {
+      "origem_id": "conceito-001",
+      "destino_id": "conceito-002",
+      "tipo": "related",
+      "estado": "candidato",
+      "evidencia": "Construções de nomes semelhantes e aplicação interpessoal; evolução e equivalência documental pendentes."
+    },
+    {
+      "origem_id": "wp-cb-62371",
+      "destino_id": "tema-008",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/a-escatologia-no-jogo-politico/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          40
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95515",
+      "destino_id": "tema-007",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1056-lidando-com-extremistas/",
+        "base": [
+          "revisao_previa_lote_004"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-95515",
+      "destino_id": "tema-008",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1056-lidando-com-extremistas/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          40
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95515",
+      "destino_id": "termo-wp-869",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1056-lidando-com-extremistas/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          869
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95515",
+      "destino_id": "termo-wp-951",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1056-lidando-com-extremistas/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          951
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95515",
+      "destino_id": "termo-wp-956",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1056-lidando-com-extremistas/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          956
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95525",
+      "destino_id": "termo-wp-221",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/",
+        "base": [
+          "descricao",
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          221
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95525",
+      "destino_id": "tema-005",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          90
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95525",
+      "destino_id": "tema-004",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          182
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95525",
+      "destino_id": "tema-012",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          184
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95525",
+      "destino_id": "tema-013",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1023
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95525",
+      "destino_id": "tema-014",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          93
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95460",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          50
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95460",
+      "destino_id": "tema-009",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          38
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95460",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1886
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95460",
+      "destino_id": "tema-016",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+        "base": [
+          "revisao_previa_lote_004"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-95460",
+      "destino_id": "termo-wp-1275",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1275
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95460",
+      "destino_id": "nec-008",
+      "tipo": "aplicacao_candidata",
+      "estado": "pendente",
+      "evidencia": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/"
+    },
+    {
+      "origem_id": "wp-cb-86284",
+      "destino_id": "termo-wp-3975",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/trivium-capitulo-7-utilidade-ou-valor-do-silogismo-parte-8/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          3975
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-86284",
+      "destino_id": "tema-020",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/trivium-capitulo-7-utilidade-ou-valor-do-silogismo-parte-8/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          3799
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-89864",
+      "destino_id": "tema-007",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-939-pensamento-critico/",
+        "base": [
+          "descricao",
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          706
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-89864",
+      "destino_id": "tema-016",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-939-pensamento-critico/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          3145
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-89864",
+      "destino_id": "termo-wp-1576",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-939-pensamento-critico/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1576
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-89864",
+      "destino_id": "termo-wp-773",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-939-pensamento-critico/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          773
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-89864",
+      "destino_id": "nec-003",
+      "tipo": "aplicacao_candidata",
+      "estado": "pendente",
+      "evidencia": "https://portal.lucianopires.com.br/cafe-brasil-939-pensamento-critico/"
+    },
+    {
+      "origem_id": "wp-cb-88468",
+      "destino_id": "metodo-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+        "base": [
+          "descricao",
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-88468",
+      "destino_id": "tema-002",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          1304
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-88468",
+      "destino_id": "tema-003",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          4063
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-88468",
+      "destino_id": "nec-011",
+      "tipo": "aplicacao_candidata",
+      "estado": "pendente",
+      "evidencia": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/"
+    },
+    {
+      "origem_id": "wp-cb-59390",
+      "destino_id": "tema-005",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/",
+        "base": [
+          "revisao_previa_lote_004"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-59390",
+      "destino_id": "nec-012",
+      "tipo": "aplicacao_candidata",
+      "estado": "pendente",
+      "evidencia": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/"
+    },
+    {
+      "origem_id": "wp-cb-22444",
+      "destino_id": "tema-018",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/quando-o-morro-descer-e-nao-for-carnaval/",
+        "base": [
+          "revisao_previa_lote_004"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-94871",
+      "destino_id": "conceito-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          6011
+        ]
+      }
+    },
+    {
+      "origem_id": "rss-lc-fc778d0b-e836-4de5-bef5-b4c000d20635",
+      "destino_id": "tema-015",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-429-antonio-da-luz-economia-do-agroneg-cio",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-lc-fc778d0b-e836-4de5-bef5-b4c000d20635",
+      "destino_id": "termo-wp-179",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-429-antonio-da-luz-economia-do-agroneg-cio",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cz-3d7ebed9-ca8e-4080-84f8-b501015b79f8",
+      "destino_id": "tema-017",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafezinho/cafezinho-753-quando-a-intelig-ncia-est-na-ferramenta",
+        "base": [
+          "descricao",
+          "revisao_previa_lote_004"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cz-3d7ebed9-ca8e-4080-84f8-b501015b79f8",
+      "destino_id": "termo-wp-2794",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafezinho/cafezinho-753-quando-a-intelig-ncia-est-na-ferramenta",
+        "base": [
+          "descricao",
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cz-3d7ebed9-ca8e-4080-84f8-b501015b79f8",
+      "destino_id": "termo-wp-1427",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafezinho/cafezinho-753-quando-a-intelig-ncia-est-na-ferramenta",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cm-6a57ef56-cde6-49de-96be-b0dc00bb8725",
+      "destino_id": "tema-018",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/caf-brasil-905-music-and-me",
+        "base": [
+          "descricao",
+          "revisao_previa_lote_004"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "obra-diario-lider",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/quem-e-esse-cara/escritor/",
+        "base": [
+          "revisao_previa_lote_004"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-lideranca-nutritiva",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/lideranca-nutritiva/",
+        "base": [
+          "categoria_oficial_da_palestra",
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-lideranca-nutritiva",
+      "destino_id": "conceito-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/lideranca-nutritiva/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-lideranca-nutritiva",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/lideranca-nutritiva/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-lideranca-nutritiva",
+      "destino_id": "nec-001",
+      "tipo": "aplicacao_candidata",
+      "estado": "pendente",
+      "evidencia": "https://lucianopires.com.br/palestras/lideranca-nutritiva/"
+    },
+    {
+      "origem_id": "palestra-planejamento-antifragil-2",
+      "destino_id": "metodo-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/planejamento-antifragil-2/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-planejamento-antifragil-2",
+      "destino_id": "tema-002",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/planejamento-antifragil-2/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-planejamento-antifragil-2",
+      "destino_id": "tema-003",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/planejamento-antifragil-2/",
+        "base": [
+          "revisao_previa_lote_004"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-planejamento-antifragil-2",
+      "destino_id": "tema-019",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/planejamento-antifragil-2/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-17862",
+      "destino_id": "termo-wp-402",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/acabativa-fazer-acontecer/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-18312",
+      "destino_id": "conceito-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lideranca-nutritiva/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-18312",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lideranca-nutritiva/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-22354",
+      "destino_id": "conceito-002",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/gente-nutritiva/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          104
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-22544",
+      "destino_id": "tema-004",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/o-eticometro/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          182
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-22544",
+      "destino_id": "tema-012",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/o-eticometro/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          184
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-22544",
+      "destino_id": "termo-wp-185",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/o-eticometro/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          185
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-22544",
+      "destino_id": "nec-013",
+      "tipo": "aplicacao_candidata",
+      "estado": "pendente",
+      "evidencia": "https://portal.lucianopires.com.br/o-eticometro/"
+    },
+    {
+      "origem_id": "wp-cb-71964",
+      "destino_id": "tema-003",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-671-antifragil/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          4063
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-71964",
+      "destino_id": "termo-wp-805",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-671-antifragil/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          805
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-81486",
+      "destino_id": "tema-002",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/palestra-planejamento-antifragil/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          1304
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-81486",
+      "destino_id": "metodo-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/palestra-planejamento-antifragil/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-95424",
+      "destino_id": "termo-wp-2127",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/uma-trilogia-cientifica-sobre-fractais-cidades-e-mente-humana-2/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          2127
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91803",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-business-362-dario-perez/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          50
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91803",
+      "destino_id": "tema-009",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-business-362-dario-perez/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          38
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91803",
+      "destino_id": "termo-wp-1275",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-business-362-dario-perez/",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-91803",
+      "destino_id": "termo-wp-846",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-business-362-dario-perez/",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-85156",
+      "destino_id": "termo-wp-227",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-860-liberdade-igualdade-fraternidade/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          227
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95408",
+      "destino_id": "termo-wp-2432",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-750-tudo-bem-se-me-convem/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          2432
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95408",
+      "destino_id": "termo-wp-720",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-750-tudo-bem-se-me-convem/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          720
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93346",
+      "destino_id": "termo-wp-1178",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-com-leite-o-cerebro-em-alerta/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1178
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-65014",
+      "destino_id": "tema-008",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/como-ser-um-diabo-da-tasmania/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          40
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-59757",
+      "destino_id": "termo-wp-2529",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/615-fake-news-procure-o-vies/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-94798",
+      "destino_id": "termo-wp-1178",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-413-nuno-vancetto-neuropsicologia-combatendo-as-telas/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1178
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93137",
+      "destino_id": "termo-wp-437",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1011-to-vivo-porra/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          437
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-24360",
+      "destino_id": "tema-008",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/433-minha-ideia-minha-obra/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          40
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-24360",
+      "destino_id": "termo-wp-178",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/433-minha-ideia-minha-obra/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          178
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-24360",
+      "destino_id": "termo-wp-773",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/433-minha-ideia-minha-obra/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          773
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-26491",
+      "destino_id": "termo-wp-1209",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/voce-quer-mesmo-mudar-de-emprego/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          1209
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-94753",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/isca-intelectual-o-mestre-da-adaptacao/",
+        "base": [
+          "descricao",
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1886
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91384",
+      "destino_id": "termo-wp-1075",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/dica-de-leitura-the-god-that-failed/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-91384",
+      "destino_id": "termo-wp-1278",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/dica-de-leitura-the-god-that-failed/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1278
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-88668",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/a-formula-da-inovacao/",
+        "base": [
+          "descricao",
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          1886
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-88668",
+      "destino_id": "termo-wp-1897",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/a-formula-da-inovacao/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1897
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-84550",
+      "destino_id": "termo-wp-227",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-535-milhoes-de-mortos/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          227
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-84550",
+      "destino_id": "termo-wp-869",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-535-milhoes-de-mortos/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          869
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-82967",
+      "destino_id": "tema-015",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-227-leticia-zamperlini-e-cristian-lohbauer/",
+        "base": [
+          "descricao",
+          "metadados_editoriais"
+        ],
+        "tags": [
+          715
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-82967",
+      "destino_id": "tema-010",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-227-leticia-zamperlini-e-cristian-lohbauer/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          42
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-63871",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-133-dennis-campos-e-claudio-alves/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          50
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-63871",
+      "destino_id": "tema-009",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-133-dennis-campos-e-claudio-alves/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          38
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-59141",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-086-gustavo-succi/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          50
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-59141",
+      "destino_id": "tema-009",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-086-gustavo-succi/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          38
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-59141",
+      "destino_id": "termo-wp-737",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-086-gustavo-succi/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          737
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-27142",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-40-leo-lins/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          50
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-27142",
+      "destino_id": "tema-009",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-40-leo-lins/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          38
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-27142",
+      "destino_id": "termo-wp-863",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-40-leo-lins/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          863
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-89753",
+      "destino_id": "termo-wp-2794",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-com-leite-especial-os-tres-bodes-da-montanha/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          2794
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92065",
+      "destino_id": "termo-wp-227",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-com-leite-097-liberdade-de-expressao/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          227
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92065",
+      "destino_id": "termo-wp-531",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-com-leite-097-liberdade-de-expressao/",
+        "base": [
+          "descricao",
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-93065",
+      "destino_id": "tema-009",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-208-alon-lavi-ex-consul-de-israel-em-sao-paulo-revisitado/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          38
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92295",
+      "destino_id": "tema-008",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/o-imperio-contra-ataca/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          40
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92295",
+      "destino_id": "termo-wp-816",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/o-imperio-contra-ataca/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          816
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-90954",
+      "destino_id": "tema-005",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-345-especial-andav-ricardo-nicodemos/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          90
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-90954",
+      "destino_id": "tema-015",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-345-especial-andav-ricardo-nicodemos/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          715
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-90954",
+      "destino_id": "termo-wp-846",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-345-especial-andav-ricardo-nicodemos/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          846
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92661",
+      "destino_id": "tema-010",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-999-nosso-eterno-7-x-1/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          42
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92661",
+      "destino_id": "termo-wp-2158",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-999-nosso-eterno-7-x-1/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          2158
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93388",
+      "destino_id": "tema-005",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-181-christian-gurtner-revisitado/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          90
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92230",
+      "destino_id": "termo-wp-179",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-374-ewertton-gonzaga-economia-comportamental/",
+        "base": [
+          "descricao",
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          179
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92230",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-374-ewertton-gonzaga-economia-comportamental/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1886
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92230",
+      "destino_id": "termo-wp-1275",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-374-ewertton-gonzaga-economia-comportamental/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1275
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92230",
+      "destino_id": "termo-wp-308",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-374-ewertton-gonzaga-economia-comportamental/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          308
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93231",
+      "destino_id": "tema-010",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-712-a-ia-e-a-educacao/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          42
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92914",
+      "destino_id": "tema-008",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-702-vou-embora-daqui/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          40
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92914",
+      "destino_id": "termo-wp-1275",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-702-vou-embora-daqui/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1275
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91722",
+      "destino_id": "termo-wp-179",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-360-nanda-guardian/",
+        "base": [
+          "descricao",
+          "metadados_editoriais"
+        ],
+        "tags": [
+          179
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91722",
+      "destino_id": "termo-wp-1777",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-360-nanda-guardian/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1777
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-94960",
+      "destino_id": "termo-wp-1178",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-734-pra-quem-voce-aponta-o-dedo/",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-77799",
+      "destino_id": "termo-wp-227",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/sobre-liberdade/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          227
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-77799",
+      "destino_id": "termo-wp-531",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/sobre-liberdade/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          531
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-94722",
+      "destino_id": "tema-010",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-726-na-maior-feira-de-educacao-da-america-latina/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          42
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93003",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-396-bruno-portnoi-inovacao-sem-parar/",
+        "base": [
+          "descricao",
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          1886
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-58314",
+      "destino_id": "tema-010",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/a-colheita-2/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          42
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91515",
+      "destino_id": "tema-009",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-354-maucir-nascimento/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          38
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91515",
+      "destino_id": "termo-wp-692",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-354-maucir-nascimento/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          692
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91293",
+      "destino_id": "termo-wp-222",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-960-mergulho-no-deep-state/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          222
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91293",
+      "destino_id": "termo-wp-655",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-960-mergulho-no-deep-state/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          655
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-23866",
+      "destino_id": "termo-wp-152",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/a-escolha/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          152
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-23866",
+      "destino_id": "tema-004",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/a-escolha/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          182
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-23866",
+      "destino_id": "tema-012",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/a-escolha/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          184
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-23866",
+      "destino_id": "termo-wp-185",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/a-escolha/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          185
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95536",
+      "destino_id": "termo-wp-951",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-754-manual-para-lidar-com-extremistas/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          951
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92417",
+      "destino_id": "termo-wp-1696",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-991-a-arrogancia-fatal-podemos-controlar-tudo/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1696
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-59489",
+      "destino_id": "tema-009",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/licercast-100-neide-santos/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          38
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-59489",
+      "destino_id": "termo-wp-1897",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/licercast-100-neide-santos/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1897
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-22530",
+      "destino_id": "termo-wp-179",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/pobreza-e-riqueza/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          179
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95224",
+      "destino_id": "termo-wp-817",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-com-leite-especial-o-menino-que-queria-voar/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          817
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-81281",
+      "destino_id": "tema-005",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-762-a-agro-e-pop/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          90
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-81281",
+      "destino_id": "tema-015",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-762-a-agro-e-pop/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          715
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-81281",
+      "destino_id": "termo-wp-222",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-762-a-agro-e-pop/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          222
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93212",
+      "destino_id": "conceito-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/isca-intelectual-grandeza-que-nao-disputa/",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-93212",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/isca-intelectual-grandeza-que-nao-disputa/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          50
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93212",
+      "destino_id": "tema-018",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/isca-intelectual-grandeza-que-nao-disputa/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          123
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-83546",
+      "destino_id": "termo-wp-816",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-com-leite-4-voto-e-democracia/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          816
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-83546",
+      "destino_id": "termo-wp-655",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-com-leite-4-voto-e-democracia/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          655
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-83546",
+      "destino_id": "termo-wp-657",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-com-leite-4-voto-e-democracia/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          657
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-94814",
+      "destino_id": "termo-wp-632",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-com-leite-especial-a-copa-do-mundo/",
+        "base": [
+          "descricao",
+          "metadados_editoriais"
+        ],
+        "tags": [
+          632
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93007",
+      "destino_id": "tema-018",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-705-a-aristocracia-dos-algoritmos-os-idiotas-dominaram-o-mundo/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          123
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91449",
+      "destino_id": "tema-008",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-659-o-deus-que-falhou/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          40
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91449",
+      "destino_id": "termo-wp-1278",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-659-o-deus-que-falhou/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1278
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91449",
+      "destino_id": "termo-wp-178",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-659-o-deus-que-falhou/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          178
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-80931",
+      "destino_id": "tema-008",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/os-malandroes/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          40
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92386",
+      "destino_id": "termo-wp-222",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-990-bem-vindo-ao-tecnofeudalismo-onde-o-produto-e-voce/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          222
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-92386",
+      "destino_id": "termo-wp-692",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-990-bem-vindo-ao-tecnofeudalismo-onde-o-produto-e-voce/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          692
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93273",
+      "destino_id": "tema-017",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-1017-idiocracy-o-risco-de-parar-de-pensar/",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-93273",
+      "destino_id": "termo-wp-3171",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-1017-idiocracy-o-risco-de-parar-de-pensar/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          3171
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95255",
+      "destino_id": "tema-015",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-430-especial-andav-marcelo-pimenta-risco-credito-e-mudancas-no-campo/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          715
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-95255",
+      "destino_id": "tema-017",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-430-especial-andav-marcelo-pimenta-risco-credito-e-mudancas-no-campo/",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-95255",
+      "destino_id": "termo-wp-179",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-430-especial-andav-marcelo-pimenta-risco-credito-e-mudancas-no-campo/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          179
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-84271",
+      "destino_id": "termo-wp-132",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-518-a-bencao-da-ignorancia/",
+        "base": [
+          "metadados_editoriais",
+          "titulo"
+        ],
+        "tags": [
+          132
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-84271",
+      "destino_id": "termo-wp-1576",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-518-a-bencao-da-ignorancia/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          1576
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-84271",
+      "destino_id": "termo-wp-2127",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafezinho-518-a-bencao-da-ignorancia/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          2127
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93336",
+      "destino_id": "tema-008",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-404-gustavo-maia-conectando-cidadaos-com-o-governo/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          40
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93336",
+      "destino_id": "tema-017",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-404-gustavo-maia-conectando-cidadaos-com-o-governo/",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-93336",
+      "destino_id": "termo-wp-1275",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-404-gustavo-maia-conectando-cidadaos-com-o-governo/",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-93336",
+      "destino_id": "termo-wp-654",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-404-gustavo-maia-conectando-cidadaos-com-o-governo/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          654
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93149",
+      "destino_id": "termo-wp-178",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-1012-rules-for-radicals-quando-a-critica-vira-artificio/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          178
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-93149",
+      "destino_id": "termo-wp-222",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-1012-rules-for-radicals-quando-a-critica-vira-artificio/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          222
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-94957",
+      "destino_id": "termo-wp-722",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-418-rafael-barbosa-coragem-de-empreender/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-95380",
+      "destino_id": "termo-wp-846",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-433-especial-andav-vivian-lima-os-desafios-do-marketing-no-agro/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-18040",
+      "destino_id": "termo-wp-101",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/causa-e-consequeencia/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          101
+        ]
+      }
+    },
+    {
+      "origem_id": "wp-cb-91394",
+      "destino_id": "tema-010",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://portal.lucianopires.com.br/lidercast-220-ilona-becskehazy-revisitado/",
+        "base": [
+          "metadados_editoriais"
+        ],
+        "tags": [
+          42
+        ]
+      }
+    },
+    {
+      "origem_id": "rss-lc-f1f2a8e9-8375-4e65-b036-b01800cd7160",
+      "destino_id": "termo-wp-308",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/lidercast-cafebrasil/l-dercast-277-eugenio-mussak",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-lc-ae477428-d3e4-4832-8f0d-b2ad00da024d",
+      "destino_id": "termo-wp-1275",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/l-dercast-business-362-dario-perez",
+        "base": [
+          "descricao",
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-lc-ae477428-d3e4-4832-8f0d-b2ad00da024d",
+      "destino_id": "termo-wp-846",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/l-dercast-business-362-dario-perez",
+        "base": [
+          "descricao",
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-lc-ae477428-d3e4-4832-8f0d-b2ad00da024d",
+      "destino_id": "tema-009",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/l-dercast-business-362-dario-perez",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-lc-ae477428-d3e4-4832-8f0d-b2ad00da024d",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/l-dercast-business-362-dario-perez",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-lc-ae477428-d3e4-4832-8f0d-b2ad00da024d",
+      "destino_id": "termo-wp-1178",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/l-dercast-business-362-dario-perez",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-lc-ae477428-d3e4-4832-8f0d-b2ad00da024d",
+      "destino_id": "termo-wp-1427",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/l-dercast-business-362-dario-perez",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-lc-ae477428-d3e4-4832-8f0d-b2ad00da024d",
+      "destino_id": "termo-wp-856",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/l-dercast-business-362-dario-perez",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-lc-http://lucianopires.podbean.com/mf/feed/67qx8k/LiderCast_056_Paula_Miraglia.m4a",
+      "destino_id": "tema-013",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/lidercast-cafebrasil/lidercast-056-paula-miraglia",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cb-http://lucianopires.podbean.com/mf/feed/9jkqqh/278-iniciativa-e-acabativa.mp3",
+      "destino_id": "termo-wp-402",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/278-iniciativa-e-acabativa",
+        "base": [
+          "descricao",
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cb-http://lucianopires.podbean.com/mf/feed/geaxqz/358-respeito.mp3",
+      "destino_id": "termo-wp-776",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/358-respeito",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cz-http://lucianopires.podbean.com/mf/feed/723v8u/Cafezinho_97_-_Os_ciclos.mp3",
+      "destino_id": "termo-wp-2075",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/cafezinho-97-os-ciclos",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cz-9d7f66d4-fc9f-459b-9b9b-b11800d1d537",
+      "destino_id": "termo-wp-227",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/cafezinho-611-o-funk-no-bus-o",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cz-5fcfe194-ae51-4a0c-8f6b-b34800fea03a",
+      "destino_id": "termo-wp-1178",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/cafezinho-691-o-sal-rio-emocional",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cz-d2323a5d-3d3f-453d-84c8-b4b401076117",
+      "destino_id": "termo-wp-179",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafezinho/cafezinho-742-independ-ncia-no-seu-bolso",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cz-7398586f-f292-4af3-a0e9-ac4e0133a3fe",
+      "destino_id": "termo-wp-227",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/cafezinho-323-liberdade-nao-tem-preco",
+        "base": [
+          "descricao",
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cl-95e2b1f5-267d-46fa-a643-b0810158c8d2",
+      "destino_id": "termo-wp-650",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-58-falando-sobre-corrup-o",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cl-3fbede4f-1e7b-4e78-a15c-aee401867b1e",
+      "destino_id": "termo-wp-185",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-com-leite-cafe-brasil/caf-com-leite-12-princ-pios-e-valores",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cm-http://lucianopires.podbean.com/mf/feed/z9zzzs/Cafe_Brasil_044_-_Musica_e_ditadura.mp3",
+      "destino_id": "tema-018",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/044-m-sica-e-ditadura",
+        "base": [
+          "descricao",
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cm-http://lucianopires.podbean.com/mf/feed/3bn4eh/Cafe_Brasil_139_-_Eme_pe_be.mp3",
+      "destino_id": "tema-018",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/139-eme-p-b",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cm-http://lucianopires.podbean.com/mf/feed/975nzh/339-die-gedanken-sind-frei.mp3",
+      "destino_id": "termo-wp-227",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/339-die-gedanken-sind-frei",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "rss-cm-http://lucianopires.podbean.com/mf/feed/975nzh/339-die-gedanken-sind-frei.mp3",
+      "destino_id": "termo-wp-531",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://omny.fm/shows/cafe-brasil/339-die-gedanken-sind-frei",
+        "base": [
+          "descricao"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-acontabilidade-360",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/acontabilidade-360/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-acontabilidade-360",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/acontabilidade-360/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-assedio-moral-no-trabalho",
+      "destino_id": "termo-wp-737",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/assedio-moral-no-trabalho/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-formula-inovacao",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/a-formula-da-inovacao-2/",
+        "base": [
+          "categoria_oficial_da_palestra",
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-formula-inovacao",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/a-formula-da-inovacao-2/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-geracao-t",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/geracao-t/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-geracao-t",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/geracao-t/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-geracao-t",
+      "destino_id": "tema-019",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/geracao-t/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-lideranca-em-tempos-velozes-e-furiosos",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/lideranca-em-tempos-velozes-e-furiosos/",
+        "base": [
+          "categoria_oficial_da_palestra",
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-lideranca-em-tempos-velozes-e-furiosos",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/lideranca-em-tempos-velozes-e-furiosos/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-lideranca-servico-publico",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/lideranca-e-transformacao-no-servico-publico/",
+        "base": [
+          "categoria_oficial_da_palestra",
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-lideranca-servico-publico",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/lideranca-e-transformacao-no-servico-publico/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-mallory-everest-sonho-e-tragedia",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/mallory-everest-sonho-e-tragedia/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-mallory-everest-sonho-e-tragedia",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/mallory-everest-sonho-e-tragedia/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-merdades-e-ventiras",
+      "destino_id": "tema-005",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/merdades-e-ventiras/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-merdades-e-ventiras",
+      "destino_id": "termo-wp-2794",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/merdades-e-ventiras/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-o-meu-everest",
+      "destino_id": "tema-001",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/o-meu-everest/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-o-meu-everest",
+      "destino_id": "tema-011",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/o-meu-everest/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-quanto-voce-vale",
+      "destino_id": "tema-019",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/quanto-voce-vale/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-temponomia-como-entender-e-usar-melhor-o-seu-tempo",
+      "destino_id": "tema-019",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/temponomia-como-entender-e-usar-melhor-o-seu-tempo/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-tudo-bem-se-me-convem",
+      "destino_id": "tema-004",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/tudo-bem-se-me-convem/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-tudo-bem-se-me-convem",
+      "destino_id": "tema-012",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/tudo-bem-se-me-convem/",
+        "base": [
+          "titulo"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "palestra-vender-para-o-cerebro-2-0-o-que-a-neurociencia-revela-sobre-o-consumidor-moderno",
+      "destino_id": "tema-005",
+      "tipo": "aborda_candidato",
+      "estado": "provisorio",
+      "evidencia": {
+        "url": "https://lucianopires.com.br/palestras/vender-para-o-cerebro-2-0-o-que-a-neurociencia-revela-sobre-o-consumidor-moderno/",
+        "base": [
+          "categoria_oficial_da_palestra"
+        ],
+        "tags": []
+      }
+    },
+    {
+      "origem_id": "wp-cb-95525",
+      "destino_id": "ent-candidata-1b582052bb2ff378bd237912",
+      "tipo": "entrevista",
+      "estado": "documentado_no_registro",
+      "evidencia": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "origem_id": "wp-cb-95460",
+      "destino_id": "ent-candidata-08ca682ede6c37cec5679501",
+      "tipo": "entrevista",
+      "estado": "documentado_no_registro",
+      "evidencia": "https://portal.lucianopires.com.br/lidercast-435-ricardo-voltan-organizacao-estruturacao-e-decisao/"
+    },
+    {
+      "origem_id": "wp-cb-95525",
+      "destino_id": "ent-org-004-01",
+      "tipo": "menciona",
+      "estado": "documentado_no_registro",
+      "evidencia": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "origem_id": "wp-cb-95525",
+      "destino_id": "ent-org-004-02",
+      "tipo": "menciona",
+      "estado": "documentado_no_registro",
+      "evidencia": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "origem_id": "wp-cb-95525",
+      "destino_id": "ent-org-004-03",
+      "tipo": "menciona",
+      "estado": "documentado_no_registro",
+      "evidencia": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "origem_id": "wp-cb-95525",
+      "destino_id": "ent-org-004-04",
+      "tipo": "menciona",
+      "estado": "documentado_no_registro",
+      "evidencia": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "origem_id": "wp-cb-95525",
+      "destino_id": "ent-org-004-05",
+      "tipo": "menciona",
+      "estado": "documentado_no_registro",
+      "evidencia": "https://portal.lucianopires.com.br/lidercast-438-caio-tulio-costa-jornalismo-e-comunicacao-na-veia/"
+    },
+    {
+      "origem_id": "wp-cb-95515",
+      "destino_id": "ent-pessoa-004-01",
+      "tipo": "menciona",
+      "estado": "documentado_no_registro",
+      "evidencia": "https://portal.lucianopires.com.br/cafe-brasil-expresso-1056-lidando-com-extremistas/"
+    },
+    {
+      "origem_id": "wp-cb-94871",
+      "destino_id": "ent-pessoa-004-02",
+      "tipo": "menciona",
+      "estado": "documentado_no_registro",
+      "evidencia": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/"
+    },
+    {
+      "origem_id": "wp-cb-94871",
+      "destino_id": "ent-pessoa-004-03",
+      "tipo": "menciona",
+      "estado": "documentado_no_registro",
+      "evidencia": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/"
+    },
+    {
+      "origem_id": "wp-cb-94871",
+      "destino_id": "ent-pessoa-004-04",
+      "tipo": "menciona",
+      "estado": "documentado_no_registro",
+      "evidencia": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/"
+    },
+    {
+      "origem_id": "wp-cb-18312",
+      "destino_id": "conceito-001",
+      "tipo": "documenta_uso_ou_atribuicao",
+      "estado": "documentado_no_registro",
+      "evidencia": {
+        "registro_id": "wp-cb-18312",
+        "url": "https://portal.lucianopires.com.br/lideranca-nutritiva/",
+        "data": "2013-02-21",
+        "localizador": "Fim da publicação, com assinatura de Luciano Pires e anúncio do projeto.",
+        "fase": "recorte_publico"
+      }
+    },
+    {
+      "origem_id": "wp-cb-94871",
+      "destino_id": "conceito-001",
+      "tipo": "documenta_uso_ou_atribuicao",
+      "estado": "documentado_no_registro",
+      "evidencia": {
+        "registro_id": "wp-cb-94871",
+        "url": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/",
+        "data": "2026-06-14",
+        "localizador": "Parágrafo que começa com Liderança Nutritiva e contém a declaração de criação.",
+        "fase": "recorte_publico"
+      }
+    },
+    {
+      "origem_id": "wp-cb-22354",
+      "destino_id": "conceito-002",
+      "tipo": "documenta_uso_ou_atribuicao",
+      "estado": "documentado_no_registro",
+      "evidencia": {
+        "registro_id": "wp-cb-22354",
+        "url": "https://portal.lucianopires.com.br/gente-nutritiva/",
+        "data": "2006-10-31",
+        "localizador": "Transcrição, bloco após o crédito a Sérgio Sá; passagem da palestra e da convivência.",
+        "fase": "recorte_publico"
+      }
+    },
+    {
+      "origem_id": "wp-cb-81486",
+      "destino_id": "metodo-001",
+      "tipo": "documenta_uso_ou_atribuicao",
+      "estado": "documentado_no_registro",
+      "evidencia": {
+        "registro_id": "wp-cb-81486",
+        "url": "https://portal.lucianopires.com.br/palestra-planejamento-antifragil/",
+        "data": "2021-05-04",
+        "localizador": "Registro editorial da palestra.",
+        "fase": "recorte_publico"
+      }
+    },
+    {
+      "origem_id": "wp-cb-88468",
+      "destino_id": "metodo-001",
+      "tipo": "documenta_uso_ou_atribuicao",
+      "estado": "documentado_no_registro",
+      "evidencia": {
+        "registro_id": "wp-cb-88468",
+        "url": "https://portal.lucianopires.com.br/planejamento-antifragil-como-acertr-em-cenarios-de-grande-incerteza/",
+        "data": "2023-12-07",
+        "localizador": "Apresentação da abordagem para aumentar as chances de acerto na incerteza.",
+        "fase": "recorte_publico"
+      }
+    },
+    {
+      "origem_id": "wp-cb-71964",
+      "destino_id": "tema-003",
+      "tipo": "documenta_uso_ou_atribuicao",
+      "estado": "documentado_no_registro",
+      "evidencia": {
+        "registro_id": "wp-cb-71964",
+        "url": "https://portal.lucianopires.com.br/cafe-brasil-671-antifragil/",
+        "data": "2019-06-26",
+        "localizador": "Trecho que identifica o livro Antifrágil e seu autor.",
+        "fase": "recorte_publico"
+      }
+    },
+    {
+      "origem_id": "wp-cb-17862",
+      "destino_id": "termo-wp-402",
+      "tipo": "documenta_uso_ou_atribuicao",
+      "estado": "documentado_no_registro",
+      "evidencia": {
+        "registro_id": "wp-cb-17862",
+        "url": "https://portal.lucianopires.com.br/acabativa-fazer-acontecer/",
+        "data": "2010-12-23",
+        "localizador": "Trecho que credita o encontro da palavra em texto de Stephen Kanitz.",
+        "fase": "recorte_publico"
+      }
+    },
+    {
+      "origem_id": "wp-cb-22544",
+      "destino_id": "referencia-eticometro",
+      "tipo": "documenta_uso_ou_atribuicao",
+      "estado": "documentado_no_registro",
+      "evidencia": {
+        "registro_id": "wp-cb-22544",
+        "url": "https://portal.lucianopires.com.br/o-eticometro/",
+        "data": "2008-12-05",
+        "localizador": "Descrição do episódio, na passagem que atribui a proposta a Alexandre Possendoro.",
+        "fase": "recorte_publico"
+      }
+    },
+    {
+      "origem_id": "wp-cb-59390",
+      "destino_id": "termo-wp-3391",
+      "tipo": "documenta_uso_ou_atribuicao",
+      "estado": "documentado_no_registro",
+      "evidencia": {
+        "registro_id": "wp-cb-59390",
+        "url": "https://portal.lucianopires.com.br/cafezinho-39-como-fazer-criticas-nutritivas/",
+        "data": "2018-01-22",
+        "localizador": "Título e descrição do episódio que anuncia dicas para fazer críticas.",
+        "fase": "recorte_publico"
+      }
+    },
+    {
+      "origem_id": "wp-cb-94871",
+      "destino_id": "tese-preparo-oportunidade",
+      "tipo": "documenta_uso_ou_atribuicao",
+      "estado": "documentado_no_registro",
+      "evidencia": {
+        "registro_id": "wp-cb-94871",
+        "url": "https://portal.lucianopires.com.br/isca-intelectual-sobre-preparo-e-oportunidade/",
+        "data": "2026-06-14",
+        "localizador": "Passagem que relaciona preparação e oportunidade na narrativa sobre Tracy Chapman.",
+        "fase": "recorte_publico"
+      }
+    },
+    {
+      "origem_id": "wp-cb-22544",
+      "destino_id": "tema-004",
+      "tipo": "documenta_uso_ou_atribuicao",
+      "estado": "documentado_no_registro",
+      "evidencia": {
+        "registro_id": "wp-cb-22544",
+        "url": "https://portal.lucianopires.com.br/o-eticometro/",
+        "data": "2008-12-05",
+        "localizador": "Descrição que separa a importância da ética da tarefa de identificar o que é certo.",
+        "fase": "recorte_publico"
+      }
+    },
+    {
+      "origem_id": "obra-brasileiros-pocoto",
+      "destino_id": "isbn-9788587537737",
+      "tipo": "possui_edicao",
+      "estado": "isbn_e_obra_documentados",
+      "evidencia": "https://www.travessa.com.br/brasileiros-pocoto-reflexoes-sobre-a-mediocridade-que-assola-o-brasil/artigo/adc5b317-4e9d-41b3-9cd3-4c9f5345782b"
+    },
+    {
+      "origem_id": "obra-brasileiros-pocoto",
+      "destino_id": "isbn-9788589821018",
+      "tipo": "possui_edicao",
+      "estado": "isbn_e_obra_documentados",
+      "evidencia": "https://www.travessa.com.br/brasileiros-pocoto-reflexao-sobre-a-mediocridade-que-assola-o-brasil/artigo/a9b7e4b5-c486-4332-84c7-3ea07ff8708b"
+    },
+    {
+      "origem_id": "obra-meu-everest",
+      "destino_id": "isbn-9788575090527",
+      "tipo": "possui_edicao",
+      "estado": "isbn_e_obra_documentados",
+      "evidencia": "https://www.kalapalo.com.br/bibliot/o-meu-everest/"
+    },
+    {
+      "origem_id": "obra-meu-everest",
+      "destino_id": "isbn-9788578551445",
+      "tipo": "possui_edicao",
+      "estado": "isbn_e_obra_documentados",
+      "evidencia": "https://www.touchelivros.com.br/meu-everest/"
+    },
+    {
+      "origem_id": "obra-meu-everest",
+      "destino_id": "isbn-9786550070137",
+      "tipo": "possui_edicao",
+      "estado": "isbn_e_obra_documentados",
+      "evidencia": "https://www.touchelivros.com.br/meu-everest-2/"
+    },
+    {
+      "origem_id": "obra-diario-lider",
+      "destino_id": "isbn-9788562900099",
+      "tipo": "possui_edicao",
+      "estado": "isbn_e_obra_documentados",
+      "evidencia": "https://www.travessa.com.br/ProdutoAmp.aspx?CodArtigo=34d9a4e3-9699-4983-aaec-fb3d911a2e33"
+    },
+    {
+      "origem_id": "obra-me-engana-que-eu-gosto",
+      "destino_id": "isbn-9788563249715",
+      "tipo": "possui_edicao",
+      "estado": "isbn_e_obra_documentados",
+      "evidencia": "https://www.touchelivros.com.br/me-engana-que-eu-gosto-dois-meio-brasis-jamais-somarao-um-brasil-inteiro/"
+    },
+    {
+      "origem_id": "obra-reflexoes-sobre-o-podcast",
+      "destino_id": "isbn-9788566293067",
+      "tipo": "possui_edicao",
+      "estado": "isbn_e_obra_documentados",
+      "evidencia": "https://portal2015.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/extensao-e-cultura/thaumacast/thaumacast_ep002"
+    },
+    {
+      "origem_id": "obra-meu-everest",
+      "destino_id": "wp-lp-produto-20295",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/kit-25-exemplares-meu-everest/"
+    },
+    {
+      "origem_id": "obra-merdades-e-ventiras",
+      "destino_id": "wp-lp-produto-18985",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/merdades-e-ventiras-e-book/"
+    },
+    {
+      "origem_id": "obra-merdades-e-ventiras",
+      "destino_id": "wp-lp-produto-18981",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/merdades-e-ventiras-capa-dura/"
+    },
+    {
+      "origem_id": "obra-cafezinho-livro",
+      "destino_id": "wp-lp-produto-11412",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/combo-cafezinho-livro-e-book/"
+    },
+    {
+      "origem_id": "obra-cafezinho-livro",
+      "destino_id": "wp-lp-produto-1244",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/e-book-cafezinho/"
+    },
+    {
+      "origem_id": "obra-meu-everest",
+      "destino_id": "wp-lp-produto-1081",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/meu-everest-ebook/"
+    },
+    {
+      "origem_id": "obra-brasileiros-pocoto",
+      "destino_id": "wp-lp-produto-1049",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/livro-brasileiros-pocoto/"
+    },
+    {
+      "origem_id": "obra-brasileiros-pocoto",
+      "destino_id": "wp-lp-produto-1085",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/e-book-brasileiros-pocoto/"
+    },
+    {
+      "origem_id": "obra-diario-lider",
+      "destino_id": "wp-lp-produto-1055",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/diario-de-um-lider/"
+    },
+    {
+      "origem_id": "obra-leadership-diaries",
+      "destino_id": "wp-lp-produto-1116",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/e-book-leadership-diaries/"
+    },
+    {
+      "origem_id": "obra-diario-lider",
+      "destino_id": "wp-lp-produto-1088",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/e-book-o-diario-de-um-lider/"
+    },
+    {
+      "origem_id": "obra-diario-lider",
+      "destino_id": "wp-lp-produto-1076",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/podbook-diario-de-um-lider/"
+    },
+    {
+      "origem_id": "obra-me-engana-que-eu-gosto",
+      "destino_id": "wp-lp-produto-1034",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/e-book-me-engana-que-eu-gosto/"
+    },
+    {
+      "origem_id": "obra-me-engana-que-eu-gosto",
+      "destino_id": "wp-lp-produto-1075",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/podbook-me-engana-que-eu-gosto/"
+    },
+    {
+      "origem_id": "obra-me-engana-que-eu-gosto",
+      "destino_id": "wp-lp-produto-1140",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/combo-me-engana-que-eu-gosto/"
+    },
+    {
+      "origem_id": "obra-nois-qui-invertemo",
+      "destino_id": "wp-lp-produto-1097",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/e-book-nois-que-invertemo-as-coisa/"
+    },
+    {
+      "origem_id": "obra-cafe-brasil-10-anos",
+      "destino_id": "wp-lp-produto-1087",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/e-book-cafe-brasil-10-anos/"
+    },
+    {
+      "origem_id": "obra-cafe-brasil-10-anos",
+      "destino_id": "wp-lp-produto-1077",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/podbook-cafe-brasil-10-anos/"
+    },
+    {
+      "origem_id": "obra-cafe-brasil-10-anos",
+      "destino_id": "wp-lp-produto-1110",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/combo-cafe-brasil-10-anos/"
+    },
+    {
+      "origem_id": "obra-reflexoes-sobre-o-podcast",
+      "destino_id": "wp-lp-produto-1125",
+      "tipo": "possui_oferta",
+      "estado": "obra_referenciada_na_oferta",
+      "evidencia": "https://lucianopires.com.br/produto/reflexoes-sobre-o-podcast/"
+    }
+  ]
+}

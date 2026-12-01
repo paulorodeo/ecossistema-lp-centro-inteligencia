@@ -1,0 +1,48 @@
+# Conteúdos candidatos · ignorância
+
+<!-- LOTE 009: inicio gerado -->
+Classificações temáticas candidatas com curadoria pendente.
+[[09 - Temas e Subtemas/Vocabulário/termo-wp-132|Voltar ao índice]]
+
+- [[05 - Artigos e Reflexões/2018/wp-cb-60264|A burocracia e a Ignorância Artificial]]
+- [[05 - Artigos e Reflexões/2022/wp-cb-83788|A ignorância como motor do conhecimento e da ciência]]
+- [[05 - Artigos e Reflexões/2015/wp-cb-25984|A Lei da Santa Ignorância]]
+- [[03 - Episódios/Canal Café Brasil/2006/rss-cb-http---lucianopire-62ec44fc3a8a7176|Café Brasil 003 – O Livro]]
+- [[03 - Episódios/Canal Café Brasil/2007/rss-cb-http---lucianopire-2c7968302f642460|Café Brasil 052 – A Certeza da Ignorância]]
+- [[03 - Episódios/Canal Café Brasil/2007/rss-cb-http---lucianopire-388951e3be433076|Café Brasil 057 – Das vantagens de ser bobo]]
+- [[03 - Episódios/Canal Café Brasil/2007/rss-cb-http---lucianopire-ddfddbb64b47d01e|Café Brasil 067 – A Ignorância Política]]
+- [[03 - Episódios/Canal Café Brasil/2008/rss-cb-http---lucianopire-4c9d2609d6848d86|Café Brasil 078 – O Elogio da Ignorância]]
+- [[05 - Artigos e Reflexões/2026/wp-cb-95267|Café Brasil 1049 – Sapere aude – Ouse saber]]
+- [[03 - Episódios/Canal Café Brasil/2009/rss-cb-http---lucianopire-f7ae29a530451c43|Café Brasil 150 – A Ignorância ao Alcance de Todos]]
+- [[03 - Episódios/Canal Café Brasil/2014/rss-cb-http---lucianopire-7f54bcffa896bb5d|Café Brasil 423 – Non ducor duco]]
+- [[03 - Episódios/Canal Café Brasil/2024/rss-cb-52b42554-389a-4897-9d29-b107011c8e80|Café Brasil 911 - Idioters fazem influencers]]
+- [[03 - Episódios/Canal Café Brasil/2025/rss-cb-d5a67d5e-736a-4900-b196-b32100de7a59|Café Brasil 988 – A Arte de Fabricar Ignorância: Como a Agnotologia Explica o Mundo em Que Vivemos]]
+- [[03 - Episódios/Canal Café Brasil/2025/rss-cb-0fad5f87-3f0e-44db-81da-b327015b6288|Café Brasil 989 - A infância sequestrada - Como Fabricar a Ignorância em Cores Vibrantes]]
+- [[05 - Artigos e Reflexões/2025/wp-cb-92344|Café Brasil 989 – A Infância Sequestrada: Como Se Fabrica a Ignorância em Cores Vibrantes]]
+- [[03 - Episódios/Canal Café Brasil/2026/rss-cb-b3d2141f-a98f-486a-ad7a-b4bd0136fe8b|Café Brasil Expresso 1046 - O emigrante interno]]
+- [[03 - Episódios/Canal Café Brasil/2026/rss-cb-0f9d70af-62a3-472e-8377-b4c5010bf26a|Café Brasil Expresso 1049 - Sapere aude - Ouse saber.]]
+- [[05 - Artigos e Reflexões/2023/wp-cb-85904|Café Com Leite 48 – Desenvolvendo a inteligência]]
+- [[03 - Episódios/Cafezinho/2017/rss-cb-http---lucianopire-5371e1f1c9105622|Cafezinho 1 – Sobre falar bobagens]]
+- [[03 - Episódios/Cafezinho/2019/rss-cb-http---lucianopire-3adbb072d0da52ae|Cafezinho 175 – Não use sua ignorância]]
+- [[03 - Episódios/Cafezinho/2019/rss-cb-http---lucianopire-30813da46425f988|Cafezinho 218 – Ignorância Pluralística]]
+- [[03 - Episódios/Cafezinho/2019/rss-cb-http---lucianopire-375734c74701d4df|Cafezinho 241 – Não entendo.]]
+- [[03 - Episódios/Cafezinho/2020/rss-cb-4537bf35-acd0-4bbc-af74-ac1900ecbc31|Cafezinho 308 – O Crachá do Bozó]]
+- [[03 - Episódios/Cafezinho/2020/rss-cb-10b44721-0fde-4387-844a-ac5100f27bdb|Cafezinho 324- A regra das 48 horas]]
+- [[03 - Episódios/Cafezinho/2021/rss-cb-e2fa465c-e349-4ac4-9e2d-acc9013b2855|Cafezinho 358 – Só sei que nada sei]]
+- [[03 - Episódios/Cafezinho/2021/rss-cb-a9cf4394-649c-44dd-9b59-acf700f392f5|Cafezinho 371 – Infantilize o debate]]
+- [[03 - Episódios/Cafezinho/2022/rss-cb-bc42d9b6-51a7-4ff2-a9b4-aeff00da49a2|Cafezinho 518 - A bênção da ignorância]]
+- [[03 - Episódios/Cafezinho/2022/rss-cb-bdc4a394-e3d2-48cf-9051-af3100fef519|Cafezinho 534 – No caminho tem um inf*rno]]
+- [[03 - Episódios/Cafezinho/2023/rss-cb-97fbbb02-df9f-4cb2-9b6c-b00000fda713|Cafezinho 571 – Ovelha Negra]]
+- [[03 - Episódios/Cafezinho/2023/rss-cb-0294cb89-6116-48d6-b2a4-b0cb012a34a7|Cafezinho 600 – Falando merda]]
+- [[03 - Episódios/Cafezinho/2023/rss-cb-91c6356d-c141-4064-a3f1-b0e00103d4fa|Cafezinho 603 - O ignorante]]
+- [[03 - Episódios/Cafezinho/2024/rss-cb-36fdc8c3-46fd-4950-b6fb-b10400dca2cc|Cafezinho 608 - Ignorância é poder]]
+- [[03 - Episódios/Cafezinho/2025/rss-cb-2ca8ae8b-34b0-4bd8-97d2-b299011483b7|Cafezinho 666 ¦ A Besta: Ignorância, Manipulação e o Sistema que nos Devora]]
+- [[05 - Artigos e Reflexões/2025/wp-cb-91696|Cafezinho 666 – A besta]]
+- [[03 - Episódios/Cafezinho/2025/rss-cb-1798b252-7b5c-446d-b54c-b2ee00033eee|Cafezinho 678 - O Doisladismo - Canalhice ou ignorância?]]
+- [[05 - Artigos e Reflexões/2025/wp-cb-92085|Cafezinho 678 – Doisladismo – Canalhice ou ignorância?]]
+- [[05 - Artigos e Reflexões/2015/wp-cb-25928|De ignorância e prepotência sobre o Brasil]]
+- [[05 - Artigos e Reflexões/2020/wp-cb-79357|Leitura cafezinho 303 – Cérebro médio]]
+- [[05 - Artigos e Reflexões/2015/wp-cb-25856|Puxa-sacos]]
+<!-- LOTE 009: fim gerado -->
+
+## Anotações pessoais

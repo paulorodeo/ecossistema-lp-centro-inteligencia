@@ -1,0 +1,73 @@
+{
+  "contagens": {
+    "manifestacoes": 14731,
+    "unidades": 11192,
+    "wordpress_posts": 6430,
+    "wordpress_paginas": 34,
+    "feeds": 5,
+    "rss_ocorrencias": 3885,
+    "rss_guid_distintos": 2440,
+    "lidercast_episodios": 465,
+    "participacoes": 443,
+    "portal_rss_equivalencias": 2094,
+    "youtube_ids_referenciados": 4255,
+    "youtube_referencias": 5406,
+    "tags": 6476,
+    "categorias": 15,
+    "assuntos": 8,
+    "post_taxonomia": 23594,
+    "obras": 10,
+    "isbns": 8,
+    "ofertas": 27,
+    "palestras": 18,
+    "premium_vitrine": 32,
+    "premium_total": 34,
+    "termos": 131,
+    "areas": 5,
+    "macrocategorias": 10,
+    "conceitos": 12,
+    "candidatos": 2792,
+    "principal_candidato": 320,
+    "evidencia_insuficiente": 8303,
+    "catalogados_natureza": 97,
+    "necessidades": 17,
+    "facetas": 68,
+    "necessidade_tema": 28,
+    "aplicacoes_candidatas": 31,
+    "aplicacoes_pendentes": 55,
+    "grafo_nos": 8114,
+    "grafo_relacoes": 10336
+  },
+  "diferencas": {},
+  "dimensoes": [
+    "6.430 posts e 34 páginas WordPress são conjuntos editoriais distintos.",
+    "3.885 ocorrências de feed têm 2.440 GUIDs distintos. O Lote 007 também consolida equivalências Portal–RSS e concordâncias de manifestação.",
+    "4.255 IDs referenciados e 5.406 ocorrências contam destinos e ligações, respectivamente. Há 542 ocorrências para outras superfícies.",
+    "O recorte do Lote 007 contém 4.257 unidades audiovisuais: 4.255 IDs referenciados mais dois títulos observados no índice histórico fora do recorte.",
+    "Premium: 32 cartões da vitrine e duas referências do menu Cursos, totalizando 34 fichas limitadas a metadados.",
+    "Ocorrências de participação não equivalem a pessoas distintas. O LíderCast 433 mantém versões separadas.",
+    "5.193 tags apresentam diferença entre contagem informada pela API e vínculos observados no recorte. Ambas seguem preservadas no Lote 003.",
+    "Edições identificadas, kits e ofertas não equivalem a obras.",
+    "Os estados do Lote 007 são preservados e os 31 vínculos do Lote 008 seguem candidatos."
+  ],
+  "rss_por_feed": {
+    "cb": 2439,
+    "cz": 755,
+    "lc": 465,
+    "cl": 163,
+    "cm": 63
+  },
+  "post_taxonomia_por_tipo": {
+    "categories": 6625,
+    "assuntos": 735,
+    "tags": 16234
+  },
+  "representacao": {
+    "modelagem_apresentada_na_ficha_da_necessidade": 17,
+    "ficha_markdown": 7698,
+    "indice_segmentado": 16159,
+    "manifestacao_em_ficha_compartilhada": 3539
+  },
+  "notas_ficha": 7698,
+  "notas_markdown": 8651
+}

@@ -1,0 +1,94 @@
+{
+  "lote": "005",
+  "data": "2026-12-01",
+  "metodo": "prova_de_conceito_aprovada_pelo_usuario",
+  "validacao_estrutural": "verificada",
+  "validacao_semantica_integral": "pendente",
+  "totais": {
+    "termos": 131,
+    "areas": 5,
+    "macrocategorias": 10,
+    "fichas_lote_004_revisadas": 18,
+    "total": 263,
+    "particoes": {
+      "desenvolvimento": 216,
+      "reserva": 47
+    },
+    "formatos": {
+      "wordpress": 145,
+      "podcast": 90,
+      "livro": 10,
+      "palestra": 18
+    },
+    "feeds": {
+      "lc": 18,
+      "cz": 18,
+      "cl": 18,
+      "cm": 18,
+      "cb": 18
+    },
+    "categorias_wp": [
+      2,
+      10,
+      12,
+      17,
+      26,
+      31,
+      36,
+      293,
+      1793,
+      2499,
+      4948,
+      5054
+    ],
+    "assuntos_wp": [
+      5860,
+      5861,
+      5862,
+      5863,
+      5864,
+      5865,
+      5866
+    ],
+    "datas_wp": [
+      "1970-01-01",
+      "2026-11-26"
+    ],
+    "estados_semanticos": {
+      "provisoria": 110,
+      "sem_evidencia_suficiente": 106,
+      "reservada_nao_avaliada": 47
+    },
+    "sem_tema_principal_em_desenvolvimento": 178,
+    "descricoes_publicas_consultadas": 192,
+    "falhas_descricao": {},
+    "datas_wp_sem_data_tecnica": [
+      "2006-10-31",
+      "2026-11-26"
+    ],
+    "qualidade": {
+      "nivel_evidencia": {
+        "descricao": 192,
+        "metadados_editoriais": 114,
+        "titulo": 216,
+        "texto_integral": 5
+      },
+      "registros_multitematicos": 57,
+      "tema_principal_candidato_inferido": 38,
+      "registros_ambiguos_selecionados": 33
+    },
+    "grafo_nos": 555,
+    "grafo_relacoes": 523,
+    "conceitos_e_formulacoes": 9
+  },
+  "fontes_preservadas": [
+    "Checkpoints - Lote 004.json",
+    "Checkpoints - Lote 003.json",
+    "Checkpoints - Lote 002.json",
+    "Checkpoints.json",
+    "../FONTES.json"
+  ],
+  "checkpoint_premium": "preservado",
+  "checkpoint_youtube": "preservado",
+  "proxima_operacao": "Lote 006: validar arestas e resolver entidades prioritárias; revisar a reserva de 47 fichas sem promover automaticamente os rótulos."
+}
