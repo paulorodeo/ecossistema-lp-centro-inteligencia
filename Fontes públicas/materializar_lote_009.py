@@ -142,6 +142,10 @@ class Vault:
         else:
             front = f"---\n# LOTE 009: inicio propriedades\n{yaml_lines(props)}\n# LOTE 009: fim propriedades\n---\n<!-- LOTE 009: ficha -->\n\n" if props else ""
             result = front + f"# {text(title)}\n\n" + block + "\n\n## Anotações pessoais\n"
+        if path == "00 - Meu Acervo" and first:
+            original = "\n\n## Índice das 18 áreas\n\nCofre piloto com seis registros editoriais e 18 áreas de navegação.\n"
+            updated = "\n\n## Índice das 18 áreas\n\nO acervo de Luciano Pires está organizado em 18 áreas para explorar obras, episódios, pessoas, temas e necessidades.\n"
+            result = result.replace(original, updated, 1)
         write(file, result)
 
     def add(self, key, title, folder, source, **fields):

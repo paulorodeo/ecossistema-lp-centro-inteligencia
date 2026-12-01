@@ -60,7 +60,7 @@
   ],
   "cofre": "Luciano Pires — Knowledge Vault",
   "primeira_nota": "00 - Meu Acervo.md",
-  "zip": "Luciano-Pires-Knowledge-Vault-V2.zip",
+  "zip": "Vault-V2.zip",
   "documentacao": [
     "Guia para Luciano.md",
     "Continuidade técnica.md",
@@ -71,5 +71,6 @@
   "curadoria_semantica": "pendente",
   "direitos_reutilizacao": "conforme_registro",
   "proxima_operacao": "Arquitetura Semântica V3, mediante autorização",
-  "lote_010": "adiado_para_depois_da_V3"
+  "lote_010": "adiado_para_depois_da_V3",
+  "homologacao": "hom/check.md"
 }

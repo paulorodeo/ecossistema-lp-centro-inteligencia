@@ -25,7 +25,7 @@
 
 ## Índice das 18 áreas
 
-Cofre piloto com seis registros editoriais e 18 áreas de navegação.
+O acervo de Luciano Pires está organizado em 18 áreas para explorar obras, episódios, pessoas, temas e necessidades.
 
 [[Roteiro de acompanhamento|Acompanhar os oito marcos do acervo]]
 
