@@ -12,7 +12,7 @@
     "dev:api": "node scripts/api.ts",
     "build": "vite build --configLoader runner",
     "typecheck": "tsc --noEmit",
-    "test": "node tests/core.test.ts",
+    "test": "node tests/core.test.ts && node tests/access.test.ts && node tests/mcp.test.ts",
     "test:ssr": "node scripts/test-ssr.ts",
     "scan:public": "node scripts/scan-public.ts",
     "check": "node scripts/check.ts",
@@ -25,12 +25,14 @@
     "build:homologation": "vite build --config vite.workers.config.ts --configLoader runner --mode homologation"
   },
   "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
     "@tanstack/react-router": "1.170.41",
     "@tanstack/react-start": "1.168.60",
     "jose": "6.2.17",
     "react": "19.2.8",
     "react-dom": "19.2.8",
-    "zod": "3.25.76"
+    "zod": "3.25.76",
+    "zod4": "npm:zod@4.6.7"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "2.0.0-beta.v.15",

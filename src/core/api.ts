@@ -1,7 +1,7 @@
 import { Store,DomainError } from './store.ts';
 import { idSchema } from './model.ts';
 import { openapi } from './openapi.ts';
-export type AuthConfig={reader?:string;client?:string;writer?:string;verifier?:string;reviewer?:string};
+export type AuthConfig={reader?:string;client?:string;writer?:string;verifier?:string;reviewer?:string;reviewerIdentity?:(request:Request)=>Promise<string|null>};
 const headers={'content-type':'application/json; charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff','referrer-policy':'no-referrer','x-frame-options':'DENY'};
 function json(data:unknown,status=200){return new Response(JSON.stringify(data),{status,headers});}
 async function equal(a:string,b:string){if(!a||!b)return false;const encode=(s:string)=>crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));const [x,y]=await Promise.all([encode(a),encode(b)]);const left=new Uint8Array(x),right=new Uint8Array(y);let n=0;for(let i=0;i<left.length;i++)n|=left[i]^right[i];return n===0;}
@@ -27,12 +27,21 @@ export function createApi(store:Store,auth:AuthConfig={}){
     const res=json({ok:true});res.headers.set('set-cookie',`intel_session=${body.token}; HttpOnly; SameSite=Strict; Path=/; Max-Age=3600${url.protocol==='https:'?'; Secure':''}`);return res;
    }
    if(path.startsWith('/internal/')){
-    const isVerify=path==='/internal/evidence',isApproval=/^\/internal\/events\/[^/]+\/approve$/.test(path),expected=isVerify?auth.verifier:isApproval?auth.reviewer:auth.writer;
-    if(!await equal(bearer,expected??''))return json({error:'Não autorizado'},401);
+    const isQueue=path==='/internal/reviews';
+    const isApproval=/^\/internal\/events\/[^/]+\/approve$/.test(path);
+    if(isQueue||isApproval){
+     const reviewer=auth.reviewerIdentity
+      ?await auth.reviewerIdentity(request)
+      :await equal(bearer,auth.reviewer??'')?'reviewer':null;
+     if(!reviewer)return json({error:'Não autorizado'},401);
+     if(request.method!==(isQueue?'GET':'POST'))return json({error:'Método não permitido'},405);
+     return isQueue?json({items:await store.pendingApprovals()}):json(await store.approve(idSchema.parse(path.split('/')[3]),reviewer));
+    }
+    const isVerify=path==='/internal/evidence';
+    if(!await equal(bearer,(isVerify?auth.verifier:auth.writer)??''))return json({error:'Não autorizado'},401);
     if(request.method!=='POST')return json({error:'Método não permitido'},405);
     if(path==='/internal/events')return json(await store.append(await bodyJson(request),'writer'),201);
     if(isVerify)return json(await store.addEvidence(await bodyJson(request),'verifier'),201);
-    if(isApproval)return json(await store.approve(idSchema.parse(path.split('/')[3]),'reviewer'));
     return json({error:'Não encontrado'},404);
    }
    if(!['GET','HEAD'].includes(request.method))return json({error:'API de agentes é somente leitura'},405);

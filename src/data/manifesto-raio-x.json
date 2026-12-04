@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "registeredAt": "2026-12-01",
+  "scope": "Inventário local de documentos recebidos para análise; sem aceite, publicação ou entrega a terceiros inferidos.",
+  "documents": [
+    {"id":"raio-x-negocio","title":"Raio X do Negócio","relativePath":"Entregas/Raio-X-do-Negocio-Luciano-Pires-Cafe-Brasil.pdf","sha256":"863b40b406164ac93323f1162f23c75a7a2ad67ebe7b685ff6dc032d70faab3f"},
+    {"id":"estudo-mercado-audiencia","title":"Estudo de Mercado e Audiência","relativePath":"Entregas/Estudo-de-Mercado-e-Audiencia-Luciano-Pires-Cafe-Brasil.pdf","sha256":"6ff4addf970456a6b67dc6f181408f202e9af97633e8d5705e5edf62758611b5"},
+    {"id":"raio-x-04","title":"Raio X 04 - Assinaturas e Comunidade","relativePath":"Entregas/Raio-X-04-Assinaturas-e-Comunidade-Luciano-Pires-Cafe-Brasil.pdf","sha256":"c8e7b12a585400afc68f09c4cca221978610201fbad7780d6f229e3bbe2fc5db"},
+    {"id":"raio-x-05","title":"Raio X 05 - Publicidade e Patrocínios","relativePath":"Entregas/Raio-X-05-Publicidade-e-Patrocinios-Luciano-Pires-Cafe-Brasil.pdf","sha256":"4d357a474a44c6d65cf35c11621609cdbf5f99de4aa4f0764248529217932f6d"},
+    {"id":"raio-x-07","title":"Raio X 07 - Podcasts e Vídeo","relativePath":"Raio-X-07-Podcasts-e-Video-Luciano-Pires-Cafe-Brasil.pdf","sha256":"ec000c6e5626c16538090bce84718e94c48d8d2183d33351b300272bf44503b6"},
+    {"id":"raio-x-10","title":"Raio X 10 - Negócios com Empresas","relativePath":"Entregas/Raio-X-10-Negocios-com-Empresas-Luciano-Pires-Cafe-Brasil.pdf","sha256":"5e98402271f60ced28ffd1d35364775b5f0bd7df5e0c242bb9de3211a74be26a"}
+  ],
+  "preliminaryMaterials": "Proposta executiva e guias de projeto e técnico são fontes de ideias e não substituem versões oficiais."
+}

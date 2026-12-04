@@ -4,24 +4,22 @@ export type AccessEnv = {
  INTEL_HOSTNAME?: string;
  INTEL_ACCESS_ISSUER?: string;
  INTEL_ACCESS_AUD?: string;
+ INTEL_ACCESS_EMAILS?: string;
  INTEL_RATE_LIMIT?: {limit(input:{key:string}):Promise<{success:boolean}>};
  ASSETS?: {fetch(request:Request):Promise<Response>};
 };
-const denied=(status:number)=>new Response(status===429?'Too many requests':'Access denied',{status,headers:{'cache-control':'no-store','x-content-type-options':'nosniff','x-robots-tag':'noindex, nofollow',...(status===429?{'retry-after':'60'}:{})}});
-export async function protectRequest(request:Request,env:AccessEnv):Promise<Response|null>{
- if(!env.INTEL_DEPLOYMENT)return null;
- const url=new URL(request.url);
- if(env.INTEL_DEPLOYMENT!=='homologation'||url.hostname!==env.INTEL_HOSTNAME||url.protocol!=='https:')return denied(403);
- if(!env.INTEL_ACCESS_ISSUER||!env.INTEL_ACCESS_AUD||!env.INTEL_RATE_LIMIT)return denied(503);
- const token=request.headers.get('cf-access-jwt-assertion');
- if(!token)return denied(401);
+export async function accessReviewerEmail(request:Request,env:AccessEnv):Promise<string|null>{
+ if(!env.INTEL_ACCESS_ISSUER||!env.INTEL_ACCESS_AUD||!env.INTEL_ACCESS_EMAILS||!env.INTEL_RATE_LIMIT)return null;
  try{
   const issuer=new URL(env.INTEL_ACCESS_ISSUER);
-  if(issuer.protocol!=='https:'||!issuer.hostname.endsWith('.cloudflareaccess.com')||issuer.pathname!=='/')return denied(503);
+  if(issuer.protocol!=='https:'||!issuer.hostname.endsWith('.cloudflareaccess.com')||issuer.pathname!=='/')return null;
+  const token=request.headers.get('cf-access-jwt-assertion');
+  if(!token)return null;
   const keys=createRemoteJWKSet(new URL('/cdn-cgi/access/certs',issuer),{timeoutDuration:5000});
   const {payload}=await jwtVerify(token,keys,{issuer:issuer.origin,audience:env.INTEL_ACCESS_AUD,algorithms:['RS256'],requiredClaims:['exp','iat','sub']});
-  if(typeof payload.sub!=='string'||!payload.sub)return denied(401);
-  if(!(await env.INTEL_RATE_LIMIT.limit({key:payload.sub})).success)return denied(429);
- }catch{return denied(401);}
- return null;
+  const email=typeof payload.email==='string'?payload.email.trim().toLowerCase():'';
+  const allowed=env.INTEL_ACCESS_EMAILS.split(',').map(x=>x.trim().toLowerCase()).filter(Boolean);
+  if(!email||!allowed.includes(email)||typeof payload.sub!=='string'||!payload.sub)return null;
+  return (await env.INTEL_RATE_LIMIT.limit({key:payload.sub})).success?email:null;
+ }catch{return null;}
 }
